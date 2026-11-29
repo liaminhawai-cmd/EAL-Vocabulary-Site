@@ -137029,7 +137029,7 @@
       },
       {
        "id": "unit-2-aos-2a",
-       "name": "Unit 2 AOS 2a — The changing labour market",
+       "name": "Unit 2 AOS 2 — Applied economic analysis",
        "interactive": true,
        "words": [
         {
@@ -138979,15 +138979,7 @@
           "zh-Hans": "移民（移入）",
           "zh-Hant": "移民（移入）"
          }
-        }
-       ],
-       "path": "vce/economics/unit-2-aos-2a"
-      },
-      {
-       "id": "unit-2-aos-2b",
-       "name": "Unit 2 AOS 2b — The economics of international trade",
-       "interactive": true,
-       "words": [
+        },
         {
          "word": "international trade",
          "parts": [
@@ -140692,7 +140684,10 @@
          }
         }
        ],
-       "path": "vce/economics/unit-2-aos-2b"
+       "path": "vce/economics/unit-2-aos-2a",
+       "aliases": [
+        "vce/economics/unit-2-aos-2b"
+       ]
       },
       {
        "id": "unit-3-aos-1",
@@ -928018,7 +928013,7 @@
     ],
     [
      "absolute advantage",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "ab"
     ],
     [
@@ -928951,12 +928946,12 @@
     ],
     [
      "absolute advantage",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "ad"
     ],
     [
      "comparative advantage",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "ad"
     ],
     [
@@ -929778,12 +929773,12 @@
     ],
     [
      "absolute advantage",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "age"
     ],
     [
      "comparative advantage",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "age"
     ],
     [
@@ -930929,7 +930924,7 @@
     ],
     [
      "international trade",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "al"
     ],
     [
@@ -935681,7 +935676,7 @@
     ],
     [
      "appreciation",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "ap"
     ],
     [
@@ -939891,17 +939886,17 @@
     ],
     [
      "appreciation",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "ation"
     ],
     [
      "depreciation",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "ation"
     ],
     [
      "specialisation",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "ation"
     ],
     [
@@ -941916,7 +941911,7 @@
     ],
     [
      "globalisation",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "ation"
     ],
     [
@@ -942964,7 +942959,7 @@
     ],
     [
      "comparative advantage",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "ative"
     ],
     [
@@ -944899,7 +944894,7 @@
     ],
     [
      "balance of trade",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "balanc"
     ],
     [
@@ -948658,7 +948653,7 @@
     ],
     [
      "exchange rate",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "chang"
     ],
     [
@@ -951272,7 +951267,7 @@
     ],
     [
      "comparative advantage",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "com"
     ],
     [
@@ -957907,7 +957902,7 @@
     ],
     [
      "depreciation",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "de"
     ],
     [
@@ -970064,12 +970059,12 @@
     ],
     [
      "exchange rate",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "ex"
     ],
     [
      "exports",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "ex"
     ],
     [
@@ -970927,7 +970922,7 @@
     ],
     [
      "balance of trade",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "e"
     ],
     [
@@ -975705,7 +975700,7 @@
     ],
     [
      "free trade",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "free"
     ],
     [
@@ -977004,7 +976999,7 @@
     ],
     [
      "globalisation",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "global"
     ],
     [
@@ -985294,12 +985289,12 @@
     ],
     [
      "import quota",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "im"
     ],
     [
      "imports",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "im"
     ]
    ]
@@ -988076,7 +988071,7 @@
     ],
     [
      "international trade",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "inter"
     ],
     [
@@ -994528,7 +994523,7 @@
     ],
     [
      "international trade",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "ion"
     ]
    ]
@@ -995447,7 +995442,7 @@
     ],
     [
      "globalisation",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "ise"
     ],
     [
@@ -997331,7 +997326,7 @@
     ],
     [
      "specialisation",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "is"
     ],
     [
@@ -1012706,7 +1012701,7 @@
     ],
     [
      "international trade",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "nat"
     ],
     [
@@ -1018624,7 +1018619,7 @@
     ],
     [
      "comparative advantage",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "par"
     ],
     [
@@ -1022583,7 +1022578,7 @@
    "words": [
     [
      "trade surplus",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "plus"
     ],
     [
@@ -1023450,17 +1023445,17 @@
     ],
     [
      "exports",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "port"
     ],
     [
      "import quota",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "port"
     ],
     [
      "imports",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "port"
     ],
     [
@@ -1024574,12 +1024569,12 @@
     ],
     [
      "appreciation",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "preci"
     ],
     [
      "depreciation",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "preci"
     ],
     [
@@ -1037817,7 +1037812,7 @@
     ],
     [
      "absolute advantage",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "solut"
     ],
     [
@@ -1038628,7 +1038623,7 @@
     ],
     [
      "specialisation",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "special"
     ]
    ]
@@ -1042394,7 +1042389,7 @@
     ],
     [
      "trade surplus",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "sur"
     ],
     [
@@ -1044017,12 +1044012,12 @@
    "words": [
     [
      "exports",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "s"
     ],
     [
      "imports",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "s"
     ]
    ]
@@ -1044713,7 +1044708,7 @@
    "words": [
     [
      "tariff",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "tariff"
     ],
     [
@@ -1047964,12 +1047959,12 @@
     ],
     [
      "free trade",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "trade"
     ],
     [
      "trade deficit",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "trade"
     ],
     [
@@ -1052519,12 +1052514,12 @@
     ],
     [
      "absolute advantage",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "vant"
     ],
     [
      "comparative advantage",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "vant"
     ],
     [
@@ -1062923,7 +1062918,7 @@
     ],
     [
      "absolute advantage",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "ab"
     ],
     [
@@ -1063979,7 +1063974,7 @@
     ],
     [
      "appreciation",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "ap"
     ],
     [
@@ -1065254,12 +1065249,12 @@
     ],
     [
      "absolute advantage",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "ad"
     ],
     [
      "comparative advantage",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "ad"
     ],
     [
@@ -1065959,12 +1065954,12 @@
     ],
     [
      "absolute advantage",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "age"
     ],
     [
      "comparative advantage",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "age"
     ],
     [
@@ -1067586,7 +1067581,7 @@
     ],
     [
      "international trade",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "al"
     ],
     [
@@ -1075811,7 +1075806,7 @@
     ],
     [
      "appreciation",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "ation"
     ],
     [
@@ -1075991,7 +1075986,7 @@
     ],
     [
      "globalisation",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "ation"
     ],
     [
@@ -1076241,7 +1076236,7 @@
     ],
     [
      "specialisation",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "ation"
     ],
     [
@@ -1076321,7 +1076316,7 @@
     ],
     [
      "depreciation",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "ation"
     ],
     [
@@ -1078866,7 +1078861,7 @@
     ],
     [
      "globalisation",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "ation"
     ],
     [
@@ -1079713,7 +1079708,7 @@
     ],
     [
      "comparative advantage",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "ative"
     ],
     [
@@ -1082284,7 +1082279,7 @@
     ],
     [
      "balance of trade",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "balanc"
     ],
     [
@@ -1088368,7 +1088363,7 @@
    "words": [
     [
      "exchange rate",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "chang"
     ],
     [
@@ -1093572,7 +1093567,7 @@
     ],
     [
      "comparative advantage",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "com"
     ],
     [
@@ -1100503,7 +1100498,7 @@
     ],
     [
      "depreciation",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "de"
     ],
     [
@@ -1114816,7 +1114811,7 @@
     ],
     [
      "exports",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "ex"
     ],
     [
@@ -1115166,7 +1115161,7 @@
     ],
     [
      "exchange rate",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "ex"
     ],
     [
@@ -1116599,7 +1116594,7 @@
     ],
     [
      "balance of trade",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "e"
     ],
     [
@@ -1122371,7 +1122366,7 @@
     ],
     [
      "free trade",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "free"
     ],
     [
@@ -1124517,7 +1124512,7 @@
     ],
     [
      "globalisation",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "global"
     ],
     [
@@ -1138083,7 +1138078,7 @@
     ],
     [
      "international trade",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "inter"
     ],
     [
@@ -1139179,7 +1139174,7 @@
     ],
     [
      "imports",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "im"
     ],
     [
@@ -1139369,7 +1139364,7 @@
     ],
     [
      "import quota",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "im"
     ],
     [
@@ -1141697,7 +1141692,7 @@
     ],
     [
      "protectionism",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "ion"
     ],
     [
@@ -1142602,7 +1142597,7 @@
     ],
     [
      "international trade",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "ion"
     ],
     [
@@ -1146475,7 +1146470,7 @@
     ],
     [
      "globalisation",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "ise"
     ],
     [
@@ -1146903,7 +1146898,7 @@
     ],
     [
      "protectionism",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "ism"
     ],
     [
@@ -1148616,12 +1148611,12 @@
     ],
     [
      "globalisation",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "is"
     ],
     [
      "specialisation",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "is"
     ],
     [
@@ -1168418,7 +1168413,7 @@
     ],
     [
      "international trade",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "nat"
     ],
     [
@@ -1176503,7 +1176498,7 @@
     ],
     [
      "comparative advantage",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "par"
     ],
     [
@@ -1182016,7 +1182011,7 @@
    "words": [
     [
      "trade surplus",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "plus"
     ],
     [
@@ -1183543,7 +1183538,7 @@
     ],
     [
      "exports",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "port"
     ],
     [
@@ -1183553,7 +1183548,7 @@
     ],
     [
      "imports",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "port"
     ],
     [
@@ -1183588,7 +1183583,7 @@
     ],
     [
      "import quota",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "port"
     ],
     [
@@ -1184386,7 +1184381,7 @@
     ],
     [
      "appreciation",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "preci"
     ],
     [
@@ -1184396,7 +1184391,7 @@
     ],
     [
      "depreciation",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "preci"
     ],
     [
@@ -1186644,7 +1186639,7 @@
    "words": [
     [
      "protectionism",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "protect"
     ]
    ],
@@ -1201911,7 +1201906,7 @@
     ],
     [
      "absolute advantage",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "solut"
     ],
     [
@@ -1202910,7 +1202905,7 @@
    "words": [
     [
      "specialisation",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "special"
     ],
     [
@@ -1208402,7 +1208397,7 @@
     ],
     [
      "trade surplus",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "sur"
     ],
     [
@@ -1209261,7 +1209256,7 @@
     ],
     [
      "exports",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "s"
     ],
     [
@@ -1209281,7 +1209276,7 @@
     ],
     [
      "imports",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "s"
     ],
     [
@@ -1210818,7 +1210813,7 @@
    "words": [
     [
      "tariff",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "tariff"
     ],
     [
@@ -1215554,12 +1215549,12 @@
     ],
     [
      "trade deficit",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "trade"
     ],
     [
      "free trade",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "trade"
     ],
     [
@@ -1221569,12 +1221564,12 @@
     ],
     [
      "absolute advantage",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "vant"
     ],
     [
      "comparative advantage",
-     "vce/economics/unit-2-aos-2b",
+     "vce/economics/unit-2-aos-2a",
      "vant"
     ],
     [
