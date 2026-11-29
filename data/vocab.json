@@ -264884,6 +264884,2522 @@
      },
      "units": [
       {
+       "id": "unit-1-aos-1",
+       "name": "Unit 1 AOS 1 — Power and national political actors",
+       "interactive": true,
+       "words": [
+        {
+         "word": "coercion",
+         "parts": [
+          {
+           "surface": "coerc",
+           "type": "root",
+           "meaning": "force",
+           "translations": {
+            "zh-Hans": "迫",
+            "zh-Hant": "迫",
+            "ja": "強いる",
+            "ko": "강요",
+            "vi": "ép",
+            "ar": "إجبار",
+            "fa": "اجبار",
+            "ur": "جبر",
+            "am": "ማስገደድ",
+            "ml": "നിർബന്ധം",
+            "ta": "கட்டாயம்",
+            "tl": "pilit",
+            "ps": "زور",
+            "ro": "forță",
+            "ru": "принуждать",
+            "fr": "contrainte",
+            "hi": "बल",
+            "es": "forzar"
+           }
+          },
+          {
+           "surface": "ion",
+           "type": "suffix",
+           "meaning": "act/process",
+           "translations": {
+            "fa": "فرایند/عمل",
+            "am": "ሂደት/ድርጊት",
+            "ar": "عملية/فعل",
+            "es": "proceso/acción",
+            "fr": "processus/action",
+            "hi": "प्रक्रिया/क्रिया",
+            "ja": "過程/作用",
+            "ko": "과정/작용",
+            "ml": "പ്രക്രിയ/പ്രവർത്തനം",
+            "ps": "بهیر/کړنه",
+            "ro": "proces/acțiune",
+            "ru": "процесс/действие",
+            "ta": "செயல்முறை/செயல்",
+            "tl": "proseso/kilos",
+            "ur": "عمل/فعل",
+            "vi": "quá trình/hành động",
+            "zh-Hans": "过程/动作",
+            "zh-Hant": "過程/動作"
+           }
+          }
+         ],
+         "root": "coerc",
+         "meaning": "the use of force or threats to make people obey. It is used when people do not agree freely.",
+         "example": "",
+         "translations": {
+          "zh-Hans": "强迫",
+          "zh-Hant": "強制",
+          "ja": "強制",
+          "ko": "강압",
+          "vi": "sự cưỡng chế",
+          "ar": "الإكراه",
+          "fa": "اجبار",
+          "ur": "جبر",
+          "am": "ማስገደድ",
+          "ml": "നിർബന്ധം",
+          "ta": "கட்டாயப்படுத்துதல்",
+          "tl": "pamimilit",
+          "ps": "زور",
+          "ro": "constrângere",
+          "ru": "принуждение",
+          "fr": "coercition",
+          "hi": "जबरदस्ती",
+          "es": "coerción"
+         }
+        },
+        {
+         "word": "popular sovereignty",
+         "parts": [
+          {
+           "surface": "popul",
+           "type": "root",
+           "meaning": "people",
+           "translations": {
+            "am": "ህዝብ",
+            "ar": "الشعب",
+            "es": "el pueblo",
+            "fa": "مردم",
+            "fr": "le peuple",
+            "hi": "जनता",
+            "ja": "人々",
+            "ko": "민중",
+            "ml": "ജനങ്ങൾ",
+            "ps": "خلک",
+            "ro": "poporul",
+            "ru": "народ",
+            "ta": "மக்கள்",
+            "tl": "ang mamamayan",
+            "ur": "عوام",
+            "vi": "nhân dân",
+            "zh-Hans": "人民",
+            "zh-Hant": "人民"
+           }
+          },
+          {
+           "surface": "ar",
+           "type": "suffix",
+           "meaning": "relating to",
+           "translations": {
+            "fa": "مربوط",
+            "am": "የሚመለከት",
+            "ar": "متعلق بـ",
+            "es": "relacionado con",
+            "fr": "relatif à",
+            "hi": "से संबंधित",
+            "ja": "～の",
+            "ko": "관련된",
+            "ml": "സംബന്ധിച്ച",
+            "ps": "اړوند",
+            "ro": "referitor la",
+            "ru": "относящийся к",
+            "ta": "தொடர்பான",
+            "tl": "may kaugnayan sa",
+            "ur": "سے متعلق",
+            "vi": "thuộc về",
+            "zh-Hans": "与…有关的",
+            "zh-Hant": "與…有關的"
+           }
+          },
+          {
+           "surface": "sovereign",
+           "type": "root",
+           "meaning": "supreme ruler/independent power",
+           "translations": {
+            "am": "የበላይ ገዢ / ነፃ ሥልጣን",
+            "ar": "حاكم أعلى / سلطة مستقلة",
+            "es": "gobernante supremo",
+            "fa": "حاکم عالی / قدرت مستقل",
+            "fr": "souverain / pouvoir indépendant",
+            "hi": "सर्वोच्च शासक / स्वतंत्र सत्ता",
+            "ja": "最高統治者 / 独立権力",
+            "ko": "최고 통치자 / 독립 권력",
+            "ml": "പരമോന്നത ഭരണാധികാരി / സ്വതന്ത്ര അധികാരം",
+            "ps": "لوړ واکمن / خپلواک واک",
+            "ro": "conducător suprem / putere independentă",
+            "ru": "верховный правитель / независимая власть",
+            "ta": "உச்ச ஆட்சியாளர் / சுதந்திர அதிகாரம்",
+            "tl": "pinakamataas na pinuno / malayang kapangyarihan",
+            "ur": "اعلیٰ حکمران / آزاد اقتدار",
+            "vi": "người cai trị tối cao / quyền lực độc lập",
+            "zh-Hans": "最高统治者／独立权力",
+            "zh-Hant": "最高統治者／獨立權力"
+           }
+          },
+          {
+           "surface": "ty",
+           "type": "suffix",
+           "meaning": "state of",
+           "translations": {
+            "am": "ሁኔታ",
+            "ar": "حالة",
+            "es": "estado de",
+            "fa": "حالت",
+            "fr": "état de",
+            "hi": "अवस्था",
+            "ja": "状態",
+            "ko": "상태",
+            "ml": "അവസ്ഥ",
+            "ps": "حالت",
+            "ro": "stare de",
+            "ru": "состояние",
+            "ta": "நிலை",
+            "tl": "kalagayan",
+            "ur": "حالت",
+            "vi": "trạng thái",
+            "zh-Hans": "状态",
+            "zh-Hant": "狀態"
+           }
+          }
+         ],
+         "root": "popul",
+         "meaning": "the idea that final political power belongs to the people, who give it to the government by voting.",
+         "example": "",
+         "translations": {
+          "zh-Hans": "人民主权",
+          "zh-Hant": "人民主權",
+          "ja": "人民主権",
+          "ko": "국민주권",
+          "vi": "chủ quyền nhân dân",
+          "ar": "السيادة الشعبية",
+          "fa": "حاکمیت مردم",
+          "ur": "عوامی خودمختاری",
+          "am": "የሕዝብ ሉዓላዊነት",
+          "ml": "ജനകീയ പരമാധികാരം",
+          "ta": "மக்கள் இறையாண்மை",
+          "tl": "soberanya ng mamamayan",
+          "ps": "د خلکو حاکمیت",
+          "ro": "suveranitate populară",
+          "ru": "народный суверенитет",
+          "fr": "souveraineté populaire",
+          "hi": "लोकप्रिय संप्रभुता",
+          "es": "soberanía popular"
+         }
+        },
+        {
+         "word": "parliamentary sovereignty",
+         "parts": [
+          {
+           "surface": "sovereign",
+           "type": "root",
+           "meaning": "supreme ruler/independent power",
+           "translations": {
+            "am": "የበላይ ገዢ / ነፃ ሥልጣን",
+            "ar": "حاكم أعلى / سلطة مستقلة",
+            "es": "gobernante supremo",
+            "fa": "حاکم عالی / قدرت مستقل",
+            "fr": "souverain / pouvoir indépendant",
+            "hi": "सर्वोच्च शासक / स्वतंत्र सत्ता",
+            "ja": "最高統治者 / 独立権力",
+            "ko": "최고 통치자 / 독립 권력",
+            "ml": "പരമോന്നത ഭരണാധികാരി / സ്വതന്ത്ര അധികാരം",
+            "ps": "لوړ واکمن / خپلواک واک",
+            "ro": "conducător suprem / putere independentă",
+            "ru": "верховный правитель / независимая власть",
+            "ta": "உச்ச ஆட்சியாளர் / சுதந்திர அதிகாரம்",
+            "tl": "pinakamataas na pinuno / malayang kapangyarihan",
+            "ur": "اعلیٰ حکمران / آزاد اقتدار",
+            "vi": "người cai trị tối cao / quyền lực độc lập",
+            "zh-Hans": "最高统治者／独立权力",
+            "zh-Hant": "最高統治者／獨立權力"
+           }
+          },
+          {
+           "surface": "ty",
+           "type": "suffix",
+           "meaning": "state of",
+           "translations": {
+            "am": "ሁኔታ",
+            "ar": "حالة",
+            "es": "estado de",
+            "fa": "حالت",
+            "fr": "état de",
+            "hi": "अवस्था",
+            "ja": "状態",
+            "ko": "상태",
+            "ml": "അവസ്ഥ",
+            "ps": "حالت",
+            "ro": "stare de",
+            "ru": "состояние",
+            "ta": "நிலை",
+            "tl": "kalagayan",
+            "ur": "حالت",
+            "vi": "trạng thái",
+            "zh-Hans": "状态",
+            "zh-Hant": "狀態"
+           }
+          }
+         ],
+         "root": "sovereign",
+         "meaning": "the idea that parliament is the highest law-making body. Courts and others must accept its laws.",
+         "example": "",
+         "translations": {
+          "zh-Hans": "议会主权",
+          "zh-Hant": "議會主權",
+          "ja": "議会主権",
+          "ko": "의회주권",
+          "vi": "chủ quyền nghị viện",
+          "ar": "سيادة البرلمان",
+          "fa": "حاکمیت پارلمان",
+          "ur": "پارلیمانی بالادستی",
+          "am": "የፓርላማ ሉዓላዊነት",
+          "ml": "പാർലമെന്ററി പരമാധികാരം",
+          "ta": "நாடாளுமன்ற இறையாண்மை",
+          "tl": "soberanya ng parlamento",
+          "ps": "د پارلمان حاکمیت",
+          "ro": "suveranitate parlamentară",
+          "ru": "парламентский суверенитет",
+          "fr": "souveraineté parlementaire",
+          "hi": "संसदीय संप्रभुता",
+          "es": "soberanía parlamentaria"
+         }
+        },
+        {
+         "word": "separation of powers",
+         "parts": [
+          {
+           "surface": "separ",
+           "type": "root",
+           "meaning": "divide",
+           "translations": {
+            "zh-Hans": "分开",
+            "zh-Hant": "分開",
+            "ja": "分ける",
+            "ko": "나누다",
+            "vi": "chia",
+            "ar": "يقسم",
+            "fa": "تقسیم کردن",
+            "ur": "تقسیم کرنا",
+            "am": "መከፋፈል",
+            "ml": "വിഭജിക്കുക",
+            "ta": "பிரித்தல்",
+            "tl": "hatiin",
+            "ps": "ویشل",
+            "ro": "a diviza",
+            "ru": "делить",
+            "fr": "diviser",
+            "hi": "विभाजित करना",
+            "es": "dividir"
+           }
+          },
+          {
+           "surface": "ation",
+           "type": "suffix",
+           "meaning": "process of",
+           "translations": {
+            "am": "ሂደት",
+            "ar": "عملية",
+            "es": "proceso de",
+            "fa": "فرآیند",
+            "fr": "processus",
+            "hi": "प्रक्रिया",
+            "ja": "過程",
+            "ko": "과정",
+            "ml": "പ്രക്രിയ",
+            "ps": "پروسه",
+            "ro": "proces",
+            "ru": "процесс",
+            "ta": "செயல்முறை",
+            "tl": "proseso",
+            "ur": "عمل",
+            "vi": "quá trình",
+            "zh-Hans": "过程",
+            "zh-Hant": "過程"
+           }
+          },
+          {
+           "surface": "power",
+           "type": "root",
+           "meaning": "authority/ability",
+           "translations": {
+            "zh-Hans": "权力 / 能力",
+            "zh-Hant": "權力 / 能力",
+            "ja": "権力 / 能力",
+            "am": "ስልጣን/ችሎታ",
+            "ar": "سلطة/قدرة",
+            "es": "autoridad / capacidad",
+            "fa": "قدرت/توانایی",
+            "fr": "pouvoir/capacité",
+            "hi": "शक्ति/क्षमता",
+            "ko": "권력/능력",
+            "ml": "അധികാരം/കഴിവ്",
+            "ps": "واک/وړتیا",
+            "ro": "putere/capacitate",
+            "ru": "власть/способность",
+            "ta": "அதிகாரம்/திறன்",
+            "tl": "kapangyarihan/kakayahan",
+            "ur": "اختیار/صلاحیت",
+            "vi": "quyền lực/khả năng"
+           }
+          },
+          {
+           "surface": "s",
+           "type": "suffix",
+           "meaning": "plural",
+           "translations": {
+            "fa": "جمع",
+            "am": "ብዙ ቁጥር",
+            "ar": "جمع",
+            "es": "plural",
+            "fr": "pluriel",
+            "hi": "बहुवचन",
+            "ja": "複数",
+            "ko": "복수",
+            "ml": "ബഹുവചനം",
+            "ps": "جمع",
+            "ro": "plural",
+            "ru": "множественное число",
+            "ta": "பன்மை",
+            "tl": "maramihan",
+            "ur": "جمع",
+            "vi": "số nhiều",
+            "zh-Hans": "复数",
+            "zh-Hant": "複數"
+           }
+          }
+         ],
+         "root": "separ",
+         "meaning": "the division of government power into separate branches so that no one group controls everything.",
+         "example": "",
+         "translations": {
+          "zh-Hans": "三权分立",
+          "zh-Hant": "三權分立",
+          "ja": "三権分立",
+          "ko": "삼권분립",
+          "vi": "phân quyền",
+          "ar": "فصل السلطات",
+          "fa": "تفکیک قوا",
+          "ur": "اختیارات کی علیحدگی",
+          "am": "የሥልጣን ክፍፍል",
+          "ml": "അധികാര വിഭജനം",
+          "ta": "அதிகாரப் பிரிப்பு",
+          "tl": "paghihiwalay ng mga kapangyarihan",
+          "ps": "د واکونو بېلتون",
+          "ro": "separarea puterilor",
+          "ru": "разделение властей",
+          "fr": "séparation des pouvoirs",
+          "hi": "शक्तियों का पृथक्करण",
+          "es": "separación de poderes"
+         }
+        },
+        {
+         "word": "executive",
+         "parts": [
+          {
+           "surface": "ex",
+           "type": "prefix",
+           "meaning": "out",
+           "translations": {
+            "am": "ውጭ",
+            "ar": "خارج",
+            "es": "fuera",
+            "fa": "بیرون",
+            "fr": "hors de",
+            "hi": "बाहर",
+            "ja": "外へ",
+            "ko": "밖으로",
+            "ml": "പുറത്തേക്ക്",
+            "ps": "بهر",
+            "ro": "afară",
+            "ru": "из",
+            "ta": "வெளியே",
+            "tl": "palabas",
+            "ur": "باہر",
+            "vi": "ra",
+            "zh-Hans": "向外",
+            "zh-Hant": "向外",
+            "other": "خارج"
+           }
+          },
+          {
+           "surface": "ecut",
+           "type": "root",
+           "meaning": "carry out",
+           "translations": {
+            "zh-Hans": "执行",
+            "zh-Hant": "執行",
+            "ja": "実行する",
+            "am": "መፈጸም",
+            "ar": "ينفذ",
+            "es": "ejecutar",
+            "fa": "اجرا کردن",
+            "fr": "exécuter",
+            "hi": "निष्पादित करना",
+            "ko": "실행하다",
+            "ml": "നടപ്പാക്കുക",
+            "ps": "اجرا کول",
+            "ro": "a executa",
+            "ru": "выполнять",
+            "ta": "செயல்படுத்துதல்",
+            "tl": "isagawa",
+            "ur": "انجام دینا",
+            "vi": "thực hiện"
+           }
+          },
+          {
+           "surface": "ive",
+           "type": "suffix",
+           "meaning": "tending to",
+           "translations": {
+            "am": "ዝንባሌ",
+            "ar": "ذو",
+            "es": "que tiende a",
+            "fa": "گرایش به",
+            "fr": "tendance à",
+            "hi": "प्रवृत्ति",
+            "ja": "的な",
+            "ko": "경향",
+            "ml": "പ്രവണത",
+            "ps": "لرونکی",
+            "ro": "care are",
+            "ru": "склонный к",
+            "ta": "போக்கு",
+            "tl": "hilig",
+            "ur": "رجحان",
+            "vi": "có xu hướng",
+            "zh-Hans": "有…性质的",
+            "zh-Hant": "有…性質的"
+           }
+          }
+         ],
+         "root": "ecut",
+         "meaning": "the branch of government that carries out laws and runs the country. In Australia it is the prime minister and ministers.",
+         "example": "",
+         "translations": {
+          "zh-Hans": "行政机关",
+          "zh-Hant": "行政部門",
+          "ja": "行政府",
+          "ko": "행정부",
+          "vi": "cơ quan hành pháp",
+          "ar": "السلطة التنفيذية",
+          "fa": "قوه مجریه",
+          "ur": "انتظامیہ",
+          "am": "አስፈጻሚ",
+          "ml": "കാര്യനിർവാഹക വിഭാഗം",
+          "ta": "நிர்வாகத்துறை",
+          "tl": "ehekutibo",
+          "ps": "اجرائیه",
+          "ro": "executiv",
+          "ru": "исполнительная власть",
+          "fr": "pouvoir exécutif",
+          "hi": "कार्यपालिका",
+          "es": "poder ejecutivo"
+         }
+        },
+        {
+         "word": "legislative",
+         "parts": [
+          {
+           "surface": "legis",
+           "type": "root",
+           "meaning": "law",
+           "translations": {
+            "zh-Hans": "法律",
+            "zh-Hant": "法律",
+            "ja": "法律",
+            "am": "ህግ",
+            "ar": "قانون",
+            "es": "ley",
+            "fa": "قانون",
+            "fr": "loi",
+            "hi": "कानून",
+            "ko": "법",
+            "ml": "നിയമം",
+            "ps": "قانون",
+            "ro": "lege",
+            "ru": "закон",
+            "ta": "சட்டம்",
+            "tl": "batas",
+            "ur": "قانون",
+            "vi": "luật"
+           }
+          },
+          {
+           "surface": "lat",
+           "type": "root",
+           "meaning": "carry",
+           "translations": {
+            "am": "መሸከም",
+            "ar": "حمل / نقل",
+            "es": "llevar/portar",
+            "fa": "حمل کردن / بردن",
+            "fr": "porter",
+            "hi": "ले जाना / वहन करना",
+            "ja": "運ぶ",
+            "ko": "나르다 / 운반하다",
+            "ml": "വഹിക്കുക",
+            "ps": "وړل",
+            "ro": "a purta / a transporta",
+            "ru": "нести / переносить",
+            "ta": "சுமத்தல் / தாங்குதல்",
+            "tl": "magdala / dalhin",
+            "ur": "لے جانا / اٹھانا",
+            "vi": "mang / chuyên chở",
+            "zh-Hans": "携带 / 运送",
+            "zh-Hant": "攜帶 / 運送"
+           }
+          },
+          {
+           "surface": "ive",
+           "type": "suffix",
+           "meaning": "tending to",
+           "translations": {
+            "am": "ዝንባሌ",
+            "ar": "ذو",
+            "es": "que tiende a",
+            "fa": "گرایش به",
+            "fr": "tendance à",
+            "hi": "प्रवृत्ति",
+            "ja": "的な",
+            "ko": "경향",
+            "ml": "പ്രവണത",
+            "ps": "لرونکی",
+            "ro": "care are",
+            "ru": "склонный к",
+            "ta": "போக்கு",
+            "tl": "hilig",
+            "ur": "رجحان",
+            "vi": "có xu hướng",
+            "zh-Hans": "有…性质的",
+            "zh-Hant": "有…性質的"
+           }
+          }
+         ],
+         "root": "legis",
+         "meaning": "the branch of government that makes and changes laws. In Australia this is parliament.",
+         "example": "",
+         "translations": {
+          "zh-Hans": "立法机关",
+          "zh-Hant": "立法部門",
+          "ja": "立法府",
+          "ko": "입법부",
+          "vi": "cơ quan lập pháp",
+          "ar": "السلطة التشريعية",
+          "fa": "قوه مقننه",
+          "ur": "مقننہ",
+          "am": "ሕግ አውጪ",
+          "ml": "നിയമനിർമാണ വിഭാഗം",
+          "ta": "சட்டமியற்றும் துறை",
+          "tl": "lehislatibo",
+          "ps": "مقننه",
+          "ro": "legislativ",
+          "ru": "законодательная власть",
+          "fr": "pouvoir législatif",
+          "hi": "विधायिका",
+          "es": "poder legislativo"
+         }
+        },
+        {
+         "word": "judicial",
+         "parts": [
+          {
+           "surface": "judic",
+           "type": "root",
+           "meaning": "judge",
+           "translations": {
+            "am": "መፍረድ",
+            "ar": "حكم",
+            "es": "juzgar",
+            "fa": "قضاوت",
+            "fr": "juger",
+            "hi": "आंकना",
+            "ja": "判断",
+            "ko": "판단",
+            "ml": "വിധിക്കുക",
+            "ps": "قضاوت",
+            "ro": "a judeca",
+            "ru": "судить",
+            "ta": "தீர்ப்பு",
+            "tl": "humatol",
+            "ur": "فیصلہ کرنا",
+            "vi": "phán đoán",
+            "zh-Hans": "判断",
+            "zh-Hant": "判斷"
+           }
+          },
+          {
+           "surface": "ial",
+           "type": "suffix",
+           "meaning": "relating to",
+           "translations": {
+            "zh-Hans": "与……有关的",
+            "zh-Hant": "與……有關的",
+            "vi": "liên quan",
+            "am": "የ… ያለ",
+            "ar": "متعلق بـ",
+            "es": "relativo a",
+            "fa": "مربوط به",
+            "fr": "relatif à",
+            "hi": "से संबंधित",
+            "ja": "～の",
+            "ko": "관련된",
+            "ml": "ബന്ധപ്പെട്ട",
+            "ps": "اړوند",
+            "ro": "referitor la",
+            "ru": "относящийся к",
+            "ta": "தொடர்பான",
+            "tl": "kaugnay sa",
+            "ur": "سے متعلق"
+           }
+          }
+         ],
+         "root": "judic",
+         "meaning": "relating to the courts and judges, who decide what the law means and settle legal disputes.",
+         "example": "",
+         "translations": {
+          "zh-Hans": "司法机关",
+          "zh-Hant": "司法部門",
+          "ja": "司法府",
+          "ko": "사법부",
+          "vi": "cơ quan tư pháp",
+          "ar": "السلطة القضائية",
+          "fa": "قوه قضائیه",
+          "ur": "عدلیہ",
+          "am": "የዳኝነት አካል",
+          "ml": "നീതിന്യായ വിഭാഗം",
+          "ta": "நீதித்துறை",
+          "tl": "hudikatura",
+          "ps": "قضائیه",
+          "ro": "judiciar",
+          "ru": "судебная власть",
+          "fr": "pouvoir judiciaire",
+          "hi": "न्यायपालिका",
+          "es": "poder judicial"
+         }
+        },
+        {
+         "word": "referendum",
+         "parts": [
+          {
+           "surface": "re",
+           "type": "prefix",
+           "meaning": "back",
+           "translations": {
+            "am": "ወደኋላ",
+            "ar": "إلى الخلف",
+            "es": "atrás",
+            "fa": "دوباره",
+            "fr": "arrière",
+            "hi": "पीछे",
+            "ja": "後ろ",
+            "ko": "뒤로",
+            "ml": "പിന്നിൽ",
+            "ps": "شاته",
+            "ro": "înapoi",
+            "ru": "назад",
+            "ta": "பின்னால்",
+            "tl": "pabalik",
+            "ur": "پیچھے",
+            "vi": "lùi",
+            "zh-Hans": "回",
+            "zh-Hant": "回"
+           }
+          },
+          {
+           "surface": "fer",
+           "type": "root",
+           "meaning": "carry",
+           "translations": {
+            "am": "መሸከም",
+            "ar": "حمل / نقل",
+            "es": "llevar/portar",
+            "fa": "حمل کردن / بردن",
+            "fr": "porter",
+            "hi": "ले जाना / वहन करना",
+            "ja": "運ぶ",
+            "ko": "나르다 / 운반하다",
+            "ml": "വഹിക്കുക",
+            "ps": "وړل",
+            "ro": "a purta / a transporta",
+            "ru": "нести / переносить",
+            "ta": "சுமத்தல் / தாங்குதல்",
+            "tl": "magdala / dalhin",
+            "ur": "لے جانا / اٹھانا",
+            "vi": "mang / chuyên chở",
+            "zh-Hans": "携带 / 运送",
+            "zh-Hant": "攜帶 / 運送"
+           }
+          },
+          {
+           "surface": "endum",
+           "type": "suffix",
+           "meaning": "thing that must be done",
+           "translations": {
+            "am": "መደረግ ያለበት ነገር",
+            "ar": "أمر يجب فعله",
+            "es": "lo que debe hacerse",
+            "fa": "چیزی که باید انجام شود",
+            "fr": "chose qui doit être faite",
+            "hi": "वह चीज़ जो करनी है",
+            "ja": "なされるべきこと",
+            "ko": "해야 할 일",
+            "ml": "ചെയ്യേണ്ട കാര്യം",
+            "ps": "هغه شی چې باید ترسره شي",
+            "ro": "lucru care trebuie făcut",
+            "ru": "то, что должно быть сделано",
+            "ta": "செய்யப்பட வேண்டிய விஷயம்",
+            "tl": "bagay na dapat gawin",
+            "ur": "وہ چیز جو کرنی ہے",
+            "vi": "điều phải làm",
+            "zh-Hans": "必须做的事",
+            "zh-Hant": "必須做的事"
+           }
+          }
+         ],
+         "root": "fer",
+         "meaning": "a vote where all voters answer yes or no to one question, such as a change to the constitution.",
+         "example": "",
+         "translations": {
+          "zh-Hans": "全民公决",
+          "zh-Hant": "公民投票",
+          "ja": "国民投票",
+          "ko": "국민투표",
+          "vi": "trưng cầu dân ý",
+          "ar": "استفتاء",
+          "fa": "همه‌پرسی",
+          "ur": "ریفرنڈم",
+          "am": "ሕዝበ ውሳኔ",
+          "ml": "ഹിതപരിശോധന",
+          "ta": "சர்வஜன வாக்கெடுப்பு",
+          "tl": "referendum",
+          "ps": "ټولپوښتنه",
+          "ro": "referendum",
+          "ru": "референдум",
+          "fr": "référendum",
+          "hi": "जनमत संग्रह",
+          "es": "referéndum"
+         }
+        },
+        {
+         "word": "social movement",
+         "parts": [
+          {
+           "surface": "social",
+           "type": "root",
+           "meaning": "society/relationships",
+           "translations": {
+            "am": "ማህበራዊ",
+            "ar": "اجتماعي",
+            "es": "social",
+            "fa": "اجتماعی",
+            "fr": "social",
+            "hi": "सामाजिक",
+            "ja": "社会的",
+            "ko": "사회적",
+            "ml": "സാമൂഹികം",
+            "ps": "ټولنیز",
+            "ro": "social",
+            "ru": "социальный",
+            "ta": "சமூக",
+            "tl": "panlipunan",
+            "ur": "سماجی",
+            "vi": "xã hội",
+            "zh-Hans": "社会/关系",
+            "zh-Hant": "社會/關係"
+           }
+          },
+          {
+           "surface": "move",
+           "type": "root",
+           "meaning": "move",
+           "translations": {
+            "am": "መንቀሳቀስ",
+            "ar": "يتحرك",
+            "es": "mover",
+            "fa": "حرکت",
+            "fr": "bouger",
+            "hi": "हिलना",
+            "ja": "動く",
+            "ko": "움직이다",
+            "ml": "ചലിക്കുക",
+            "ps": "خوځېدل",
+            "ro": "mișcare",
+            "ru": "двигаться",
+            "ta": "நகர்தல்",
+            "tl": "gumalaw",
+            "ur": "حرکت",
+            "vi": "di chuyển",
+            "zh-Hans": "移动",
+            "zh-Hant": "移動"
+           }
+          },
+          {
+           "surface": "ment",
+           "type": "suffix",
+           "meaning": "result of",
+           "translations": {
+            "am": "ውጤት",
+            "ar": "نتيجة",
+            "es": "resultado de",
+            "fa": "نتیجه",
+            "fr": "résultat de",
+            "hi": "परिणाम",
+            "ja": "結果",
+            "ko": "결과",
+            "ml": "ഫലം",
+            "ps": "پایله",
+            "ro": "rezultat",
+            "ru": "результат",
+            "ta": "விளைவு",
+            "tl": "resulta",
+            "ur": "نتیجہ",
+            "vi": "kết quả",
+            "zh-Hans": "结果",
+            "zh-Hant": "結果"
+           }
+          }
+         ],
+         "root": "social",
+         "meaning": "a large group of ordinary people who work together over time to push for political or social change.",
+         "example": "",
+         "translations": {
+          "zh-Hans": "社会运动",
+          "zh-Hant": "社會運動",
+          "ja": "社会運動",
+          "ko": "사회운동",
+          "vi": "phong trào xã hội",
+          "ar": "حركة اجتماعية",
+          "fa": "جنبش اجتماعی",
+          "ur": "سماجی تحریک",
+          "am": "ማኅበራዊ እንቅስቃሴ",
+          "ml": "സാമൂഹിക പ്രസ്ഥാനം",
+          "ta": "சமூக இயக்கம்",
+          "tl": "kilusang panlipunan",
+          "ps": "ټولنیز غورځنګ",
+          "ro": "mișcare socială",
+          "ru": "общественное движение",
+          "fr": "mouvement social",
+          "hi": "सामाजिक आंदोलन",
+          "es": "movimiento social"
+         }
+        },
+        {
+         "word": "special interest group",
+         "parts": [
+          {
+           "surface": "inter",
+           "type": "prefix",
+           "meaning": "between",
+           "translations": {
+            "am": "በ…መካከል",
+            "ar": "بين",
+            "es": "entre",
+            "fa": "میان",
+            "fr": "entre",
+            "hi": "बीच में",
+            "ja": "間",
+            "ko": "사이",
+            "ml": "ഇടയിൽ",
+            "ps": "ترمنځ",
+            "ro": "între",
+            "ru": "между",
+            "ta": "இடையே",
+            "tl": "pagitan",
+            "ur": "درمیان",
+            "vi": "giữa",
+            "zh-Hans": "之间",
+            "zh-Hant": "之間"
+           }
+          },
+          {
+           "surface": "est",
+           "type": "root",
+           "meaning": "to be",
+           "translations": {
+            "zh-Hans": "是/存在",
+            "zh-Hant": "是/存在",
+            "ja": "〜である",
+            "ko": "~이다",
+            "vi": "là/tồn tại",
+            "ar": "أن يكون",
+            "fa": "بودن",
+            "ur": "ہونا",
+            "am": "መሆን",
+            "ml": "ആയിരിക്കുക",
+            "ta": "இருத்தல்",
+            "tl": "maging",
+            "ps": "کیدل",
+            "ro": "a fi",
+            "ru": "быть",
+            "fr": "être",
+            "hi": "होना",
+            "es": "ser/estar"
+           }
+          },
+          {
+           "surface": "group",
+           "type": "root",
+           "meaning": "cluster",
+           "translations": {
+            "ro": "grup",
+            "ar": "مجموعة",
+            "ps": "ډله",
+            "zh-Hans": "组",
+            "zh-Hant": "組",
+            "ja": "グループ",
+            "am": "ቡድን",
+            "es": "grupo",
+            "fa": "گروه",
+            "fr": "groupe",
+            "hi": "समूह",
+            "ko": "집단",
+            "ml": "കൂട്ടം",
+            "ru": "группа",
+            "ta": "குழு",
+            "tl": "pangkat",
+            "ur": "گروہ",
+            "vi": "nhóm"
+           }
+          }
+         ],
+         "root": "est",
+         "meaning": "an organised group that tries to influence government decisions to help its own members or cause.",
+         "example": "",
+         "translations": {
+          "zh-Hans": "特殊利益集团",
+          "zh-Hant": "特殊利益團體",
+          "ja": "利益団体",
+          "ko": "이익집단",
+          "vi": "nhóm lợi ích đặc biệt",
+          "ar": "جماعة مصالح خاصة",
+          "fa": "گروه ذی‌نفع",
+          "ur": "مخصوص مفاداتی گروہ",
+          "am": "ልዩ ጥቅም ቡድን",
+          "ml": "പ്രത്യേക താൽപര്യ സംഘം",
+          "ta": "சிறப்பு நலன் குழு",
+          "tl": "espesyal na grupong may interes",
+          "ps": "ځانګړې ګټو ډله",
+          "ro": "grup de interese speciale",
+          "ru": "группа особых интересов",
+          "fr": "groupe d'intérêt particulier",
+          "hi": "विशेष हित समूह",
+          "es": "grupo de interés especial"
+         }
+        },
+        {
+         "word": "legitimising narrative",
+         "parts": [
+          {
+           "surface": "legitim",
+           "type": "root",
+           "meaning": "lawful",
+           "translations": {
+            "am": "ህጋዊ",
+            "ar": "شرعي / قانوني",
+            "es": "legal",
+            "fa": "قانونی/مشروع",
+            "fr": "légal",
+            "hi": "वैध",
+            "ja": "合法的な",
+            "ko": "합법적인",
+            "ml": "നിയമാനുസൃതം",
+            "ps": "قانوني",
+            "ro": "legal",
+            "ru": "законный",
+            "ta": "சட்டபூர்வமான",
+            "tl": "legal",
+            "ur": "جائز/قانونی",
+            "vi": "hợp pháp",
+            "zh-Hans": "合法",
+            "zh-Hant": "合法"
+           }
+          },
+          {
+           "surface": "ise",
+           "type": "suffix",
+           "meaning": "to make",
+           "translations": {
+            "am": "ማድረግ",
+            "ar": "جعل",
+            "es": "hacer",
+            "fa": "ساختن",
+            "fr": "rendre",
+            "hi": "बनाना",
+            "ja": "化する",
+            "ko": "화하다",
+            "ml": "ആക്കുക",
+            "ps": "جوړول",
+            "ro": "a face",
+            "ru": "делать",
+            "ta": "ஆக்குதல்",
+            "tl": "gawin",
+            "ur": "بنانا",
+            "vi": "làm cho",
+            "zh-Hans": "使成為 / 使成为",
+            "zh-Hant": "使成為 / 使成爲"
+           }
+          },
+          {
+           "surface": "ing",
+           "type": "suffix",
+           "meaning": "action/process",
+           "translations": {
+            "am": "ተግባር",
+            "ar": "فعل",
+            "es": "el acto de",
+            "fa": "عمل",
+            "fr": "action de",
+            "hi": "क्रिया",
+            "ja": "動作",
+            "ko": "행위",
+            "ml": "പ്രവൃത്തി",
+            "ps": "کړنه",
+            "ro": "acțiunea de",
+            "ru": "действие",
+            "ta": "செயல்",
+            "tl": "kilos",
+            "ur": "فعل",
+            "vi": "hành động",
+            "zh-Hans": "行为",
+            "zh-Hant": "行為"
+           }
+          },
+          {
+           "surface": "narrat",
+           "type": "root",
+           "meaning": "tell",
+           "translations": {
+            "am": "መተረክ",
+            "ar": "روى",
+            "es": "narrar, contar",
+            "fa": "روایت کردن",
+            "fr": "raconter",
+            "hi": "वर्णन करना",
+            "ja": "語る",
+            "ko": "이야기하다",
+            "ml": "വിവരിക്കുക",
+            "ps": "بیانول",
+            "ro": "a povesti",
+            "ru": "рассказывать",
+            "ta": "விவரித்தல்",
+            "tl": "isalaysay",
+            "ur": "بیان کرنا",
+            "vi": "kể",
+            "zh-Hans": "叙述",
+            "zh-Hant": "敘述"
+           }
+          },
+          {
+           "surface": "ive",
+           "type": "suffix",
+           "meaning": "tending to",
+           "translations": {
+            "am": "ዝንባሌ",
+            "ar": "ذو",
+            "es": "que tiende a",
+            "fa": "گرایش به",
+            "fr": "tendance à",
+            "hi": "प्रवृत्ति",
+            "ja": "的な",
+            "ko": "경향",
+            "ml": "പ്രവണത",
+            "ps": "لرونکی",
+            "ro": "care are",
+            "ru": "склонный к",
+            "ta": "போக்கு",
+            "tl": "hilig",
+            "ur": "رجحان",
+            "vi": "có xu hướng",
+            "zh-Hans": "有…性质的",
+            "zh-Hant": "有…性質的"
+           }
+          }
+         ],
+         "root": "legitim",
+         "meaning": "a story told by those in power to show that they have the right to rule.",
+         "example": "",
+         "translations": {
+          "zh-Hans": "合法性叙事",
+          "zh-Hant": "正當性敘事",
+          "ja": "正当化の物語",
+          "ko": "정당화 서사",
+          "vi": "lập luận hợp thức hoá",
+          "ar": "سردية الشرعنة",
+          "fa": "روایت مشروعیت‌بخش",
+          "ur": "جواز فراہم کرنے والا بیانیہ",
+          "am": "ሕጋዊነት የሚያጎናጽፍ ትርክት",
+          "ml": "നിയമസാധുത നൽകുന്ന ആഖ്യാനം",
+          "ta": "நியாயப்படுத்தும் விவரிப்பு",
+          "tl": "salaysay na nagpapalehitimo",
+          "ps": "د مشروعیت ورکوونکې کیسه",
+          "ro": "narațiune de legitimare",
+          "ru": "легитимирующий нарратив",
+          "fr": "récit de légitimation",
+          "hi": "वैधता देने वाला आख्यान",
+          "es": "relato legitimador"
+         }
+        },
+        {
+         "word": "domestic",
+         "parts": [
+          {
+           "surface": "domest",
+           "type": "root",
+           "meaning": "house/home",
+           "translations": {
+            "zh-Hans": "家/家庭",
+            "zh-Hant": "家/家庭",
+            "ja": "家/家庭",
+            "ko": "집/가정",
+            "vi": "nhà/gia đình",
+            "ar": "منزل",
+            "fa": "خانه",
+            "ur": "گھر",
+            "am": "ቤት",
+            "ml": "വീട്",
+            "ta": "வீடு",
+            "tl": "bahay",
+            "ps": "کور",
+            "ro": "casă",
+            "ru": "дом",
+            "fr": "maison",
+            "hi": "घर",
+            "es": "casa/hogar"
+           }
+          },
+          {
+           "surface": "ic",
+           "type": "suffix",
+           "meaning": "relating to",
+           "translations": {
+            "fa": "مربوط به",
+            "am": "ተያያዥ",
+            "ar": "متعلّق بـ",
+            "es": "relativo a",
+            "fr": "relatif à",
+            "hi": "संबंधी",
+            "ja": "～の",
+            "ko": "관련된",
+            "ml": "ബന്ധപ്പെട്ട",
+            "ps": "اړوند",
+            "ro": "legat de",
+            "ru": "относящийся",
+            "ta": "தொடர்பான",
+            "tl": "kaugnay sa",
+            "ur": "متعلق",
+            "vi": "thuộc về",
+            "zh-Hans": "……的",
+            "zh-Hant": "……的"
+           }
+          }
+         ],
+         "root": "domest",
+         "meaning": "inside one country. Domestic politics is about what happens within a state, not between states.",
+         "example": "",
+         "translations": {
+          "zh-Hans": "国内的",
+          "zh-Hant": "國內的",
+          "ja": "国内の",
+          "ko": "국내의",
+          "vi": "trong nước",
+          "ar": "محلي",
+          "fa": "داخلی",
+          "ur": "ملکی",
+          "am": "የሀገር ውስጥ",
+          "ml": "ആഭ്യന്തര",
+          "ta": "உள்நாட்டு",
+          "tl": "lokal",
+          "ps": "کورنی",
+          "ro": "intern",
+          "ru": "внутренний",
+          "fr": "intérieur",
+          "hi": "घरेलू",
+          "es": "interno"
+         }
+        }
+       ],
+       "path": "vce/politics/unit-1-aos-1"
+      },
+      {
+       "id": "unit-1-aos-2",
+       "name": "Unit 1 AOS 2 — Power and global political actors",
+       "interactive": true,
+       "words": [
+        {
+         "word": "global interconnectedness",
+         "parts": [
+          {
+           "surface": "global",
+           "type": "root",
+           "meaning": "worldwide",
+           "translations": {
+            "am": "ዓለም አቀፍ",
+            "ar": "عالمي",
+            "es": "mundial",
+            "fa": "جهانی",
+            "fr": "mondial",
+            "hi": "वैश्विक",
+            "ja": "世界的",
+            "ko": "세계적",
+            "ml": "ആഗോള",
+            "ps": "نړیوال",
+            "ro": "global",
+            "ru": "глобальный",
+            "ta": "உலகளாவிய",
+            "tl": "pandaigdig",
+            "ur": "عالمی",
+            "vi": "toàn cầu",
+            "zh-Hans": "全球",
+            "zh-Hant": "全球"
+           }
+          },
+          {
+           "surface": "inter",
+           "type": "prefix",
+           "meaning": "between",
+           "translations": {
+            "am": "በ…መካከል",
+            "ar": "بين",
+            "es": "entre",
+            "fa": "میان",
+            "fr": "entre",
+            "hi": "बीच में",
+            "ja": "間",
+            "ko": "사이",
+            "ml": "ഇടയിൽ",
+            "ps": "ترمنځ",
+            "ro": "între",
+            "ru": "между",
+            "ta": "இடையே",
+            "tl": "pagitan",
+            "ur": "درمیان",
+            "vi": "giữa",
+            "zh-Hans": "之间",
+            "zh-Hant": "之間"
+           }
+          },
+          {
+           "surface": "connect",
+           "type": "root",
+           "meaning": "join together",
+           "translations": {
+            "am": "አንድ ላይ ማገናኘት",
+            "ar": "وصل",
+            "es": "conectar",
+            "fa": "به هم پیوستن",
+            "fr": "relier",
+            "hi": "जोड़ना",
+            "ja": "結びつける",
+            "ko": "연결하다",
+            "ml": "ഒന്നിച്ചു ചേർക്കുക",
+            "ps": "یوځای کول",
+            "ro": "a uni",
+            "ru": "соединять",
+            "ta": "இணைத்தல்",
+            "tl": "pagsasama",
+            "ur": "جوڑنا",
+            "vi": "kết nối",
+            "zh-Hans": "连接",
+            "zh-Hant": "連接"
+           }
+          },
+          {
+           "surface": "ed",
+           "type": "suffix",
+           "meaning": "past",
+           "translations": {
+            "am": "(ያለፈ ጊዜ)",
+            "ar": "(صيغة الماضي)",
+            "es": "(tiempo pasado)",
+            "fa": "(زمان گذشته)",
+            "fr": "(passé)",
+            "hi": "(भूतकाल)",
+            "ja": "(過去形)",
+            "ko": "(과거형)",
+            "ml": "(ഭൂതകാലം)",
+            "ps": "(تېر مهال)",
+            "ro": "(timpul trecut)",
+            "ru": "(прошедшее время)",
+            "ta": "(இறந்த காலம்)",
+            "tl": "(nakaraang panahunan)",
+            "ur": "(ماضی کا صیغہ)",
+            "vi": "(thì quá khứ)",
+            "zh-Hans": "(过去式)",
+            "zh-Hant": "(過去式)"
+           }
+          },
+          {
+           "surface": "ness",
+           "type": "suffix",
+           "meaning": "state of",
+           "translations": {
+            "am": "ሁኔታ",
+            "ar": "حالة",
+            "es": "estado de",
+            "fa": "حالت",
+            "fr": "état de",
+            "hi": "अवस्था",
+            "ja": "状態",
+            "ko": "상태",
+            "ml": "അവസ്ഥ",
+            "ps": "حالت",
+            "ro": "stare de",
+            "ru": "состояние",
+            "ta": "நிலை",
+            "tl": "kalagayan",
+            "ur": "حالت",
+            "vi": "trạng thái",
+            "zh-Hans": "状态",
+            "zh-Hant": "狀態"
+           }
+          }
+         ],
+         "root": "global",
+         "meaning": "the growing links between countries and actors through trade, travel, technology and communication, so events in one place affect others.",
+         "example": "",
+         "translations": {
+          "zh-Hans": "全球相互联系",
+          "zh-Hant": "全球相互連結",
+          "ja": "世界の相互連結性",
+          "ko": "세계적 상호연결성",
+          "vi": "sự kết nối toàn cầu",
+          "ar": "الترابط العالمي",
+          "fa": "پیوستگی جهانی",
+          "ur": "عالمی باہمی ربط",
+          "am": "ዓለም አቀፍ ትስስር",
+          "ml": "ആഗോള പരസ്പരബന്ധം",
+          "ta": "உலகளாவிய ஒன்றோடொன்று இணைப்பு",
+          "tl": "pandaigdigang pagkakaugnay",
+          "ps": "نړیوال تړاو",
+          "ro": "interconectivitate globală",
+          "ru": "глобальная взаимосвязанность",
+          "fr": "interconnexion mondiale",
+          "hi": "वैश्विक अंतर्संबंध",
+          "es": "interconexión global"
+         }
+        },
+        {
+         "word": "nation",
+         "parts": [
+          {
+           "surface": "nation",
+           "type": "root",
+           "meaning": "country/people",
+           "translations": {
+            "ja": "国",
+            "am": "አገር",
+            "ar": "دولة / أمّة",
+            "es": "país",
+            "fa": "کشور",
+            "fr": "pays",
+            "hi": "देश / राष्ट्र",
+            "ko": "국가",
+            "ml": "രാജ്യം",
+            "ps": "هېواد",
+            "ro": "țară",
+            "ru": "страна",
+            "ta": "நாடு",
+            "tl": "bansa",
+            "ur": "ملک / قوم",
+            "vi": "quốc gia",
+            "zh-Hans": "国家",
+            "zh-Hant": "國家"
+           }
+          }
+         ],
+         "root": "nation",
+         "meaning": "a large group of people who share a history, culture or identity and feel they belong together. It may not have its own state.",
+         "example": "",
+         "translations": {
+          "zh-Hans": "民族",
+          "zh-Hant": "民族",
+          "ja": "民族",
+          "ko": "민족",
+          "vi": "dân tộc",
+          "ar": "أمة",
+          "fa": "ملت",
+          "ur": "قوم",
+          "am": "ብሔር",
+          "ml": "ജനത",
+          "ta": "தேசம்",
+          "tl": "bansa",
+          "ps": "ملت",
+          "ro": "națiune",
+          "ru": "нация",
+          "fr": "nation",
+          "hi": "राष्ट्र",
+          "es": "nación"
+         }
+        },
+        {
+         "word": "non-state actor",
+         "parts": [
+          {
+           "surface": "non",
+           "type": "prefix",
+           "meaning": "not",
+           "translations": {
+            "am": "ያልሆነ",
+            "ar": "غير",
+            "es": "no",
+            "fa": "غیر",
+            "fr": "non",
+            "hi": "गैर",
+            "ja": "非",
+            "ko": "비",
+            "ml": "അല്ലാത്ത",
+            "ps": "غیر",
+            "ro": "ne-",
+            "ru": "не-",
+            "ta": "இல்லாத",
+            "tl": "hindi",
+            "ur": "غیر",
+            "vi": "không",
+            "zh-Hans": "不",
+            "zh-Hant": "不"
+           }
+          },
+          {
+           "surface": "state",
+           "type": "root",
+           "meaning": "condition",
+           "translations": {
+            "zh-Hans": "状态",
+            "zh-Hant": "狀態",
+            "vi": "trạng thái",
+            "ar": "حالة",
+            "fa": "حالت",
+            "ml": "അവസ്ഥ",
+            "am": "ሁኔታ",
+            "es": "estado",
+            "fr": "état",
+            "hi": "अवस्था",
+            "ja": "状態",
+            "ko": "상태",
+            "ps": "حالت",
+            "ro": "stare",
+            "ru": "состояние",
+            "ta": "நிலை",
+            "tl": "kalagayan",
+            "ur": "حالت"
+           }
+          },
+          {
+           "surface": "act",
+           "type": "root",
+           "meaning": "do",
+           "translations": {
+            "vi": "hành động",
+            "am": "ማድረግ",
+            "ar": "يفعل",
+            "es": "hacer",
+            "fa": "انجام دادن",
+            "fr": "faire",
+            "hi": "करना",
+            "ja": "行う",
+            "ko": "하다",
+            "ml": "ചെയ്യുക",
+            "ps": "کول",
+            "ro": "a face",
+            "ru": "делать",
+            "ta": "செய்",
+            "tl": "gawin",
+            "ur": "کرنا",
+            "zh-Hans": "做",
+            "zh-Hant": "做"
+           }
+          },
+          {
+           "surface": "or",
+           "type": "suffix",
+           "meaning": "person/thing that",
+           "translations": {
+            "am": "የሚያደርግ",
+            "ar": "فاعل",
+            "es": "el que hace",
+            "fa": "انجام‌دهنده",
+            "fr": "celui qui fait",
+            "hi": "करने वाला",
+            "ja": "行う人・物",
+            "ko": "행하는 것",
+            "ml": "ചെയ്യുന്നയാൾ",
+            "ps": "کوونکی",
+            "ro": "cel care face",
+            "ru": "тот, кто делает",
+            "ta": "செய்பவர்",
+            "tl": "gumagawa",
+            "ur": "کرنے والا",
+            "vi": "người thực hiện",
+            "zh-Hans": "施动者",
+            "zh-Hant": "施動者",
+            "other": "کننده"
+           }
+          }
+         ],
+         "root": "state",
+         "meaning": "a person, group or organisation that acts in global politics but is not a government, such as a company or charity.",
+         "example": "",
+         "translations": {
+          "zh-Hans": "非国家行为体",
+          "zh-Hant": "非國家行為者",
+          "ja": "非国家主体",
+          "ko": "비국가 행위자",
+          "vi": "chủ thể phi nhà nước",
+          "ar": "فاعل من غير الدول",
+          "fa": "بازیگر غیردولتی",
+          "ur": "غیر ریاستی کردار",
+          "am": "መንግሥታዊ ያልሆነ ተዋናይ",
+          "ml": "രാഷ്ട്രേതര കർത്താവ്",
+          "ta": "அரசு சாரா செயற்பாட்டாளர்",
+          "tl": "aktor na hindi estado",
+          "ps": "غیر دولتي لوبغاړی",
+          "ro": "actor non-statal",
+          "ru": "негосударственный субъект",
+          "fr": "acteur non étatique",
+          "hi": "गैर-राज्य अभिकर्ता",
+          "es": "actor no estatal"
+         }
+        },
+        {
+         "word": "transnational corporation",
+         "parts": [
+          {
+           "surface": "trans",
+           "type": "prefix",
+           "meaning": "across",
+           "translations": {
+            "am": "አቋርጦ",
+            "ar": "عبر",
+            "es": "a través de",
+            "fa": "از میان",
+            "fr": "à travers",
+            "hi": "पार",
+            "ja": "横切る",
+            "ko": "가로질러",
+            "ml": "കുറുകെ",
+            "ps": "تېرېدنه",
+            "ro": "peste",
+            "ru": "через",
+            "ta": "குறுக்கே",
+            "tl": "kabila",
+            "ur": "پار",
+            "vi": "qua",
+            "zh-Hans": "穿过",
+            "zh-Hant": "穿過"
+           }
+          },
+          {
+           "surface": "nation",
+           "type": "root",
+           "meaning": "country/people",
+           "translations": {
+            "ja": "国",
+            "am": "አገር",
+            "ar": "دولة / أمّة",
+            "es": "país",
+            "fa": "کشور",
+            "fr": "pays",
+            "hi": "देश / राष्ट्र",
+            "ko": "국가",
+            "ml": "രാജ്യം",
+            "ps": "هېواد",
+            "ro": "țară",
+            "ru": "страна",
+            "ta": "நாடு",
+            "tl": "bansa",
+            "ur": "ملک / قوم",
+            "vi": "quốc gia",
+            "zh-Hans": "国家",
+            "zh-Hant": "國家"
+           }
+          },
+          {
+           "surface": "al",
+           "type": "suffix",
+           "meaning": "relating to",
+           "translations": {
+            "fa": "وابسته به",
+            "am": "ተያያዥ",
+            "ar": "متعلق بـ",
+            "es": "relativo a",
+            "fr": "relatif à",
+            "hi": "संबंधी",
+            "ja": "～の",
+            "ko": "관련된",
+            "ml": "ബന്ധപ്പെട്ട",
+            "ps": "اړوند",
+            "ro": "legat de",
+            "ru": "относящийся к",
+            "ta": "தொடர்பான",
+            "tl": "may kaugnayan sa",
+            "ur": "متعلق",
+            "vi": "thuộc về",
+            "zh-Hans": "……的",
+            "zh-Hant": "……的"
+           }
+          },
+          {
+           "surface": "corpor",
+           "type": "root",
+           "meaning": "body/organisation",
+           "translations": {
+            "vi": "tổ chức",
+            "am": "ድርጅት",
+            "ar": "هيئة",
+            "es": "cuerpo / organización",
+            "fa": "نهاد",
+            "fr": "organisation",
+            "hi": "निकाय",
+            "ja": "団体",
+            "ko": "단체",
+            "ml": "സ്ഥാപനം",
+            "ps": "اداره",
+            "ro": "organizație",
+            "ru": "организация",
+            "ta": "அமைப்பு",
+            "tl": "samahan",
+            "ur": "ادارہ",
+            "zh-Hans": "团体/机构",
+            "zh-Hant": "團體/機構"
+           }
+          },
+          {
+           "surface": "ation",
+           "type": "suffix",
+           "meaning": "process of",
+           "translations": {
+            "am": "ሂደት",
+            "ar": "عملية",
+            "es": "proceso de",
+            "fa": "فرآیند",
+            "fr": "processus",
+            "hi": "प्रक्रिया",
+            "ja": "過程",
+            "ko": "과정",
+            "ml": "പ്രക്രിയ",
+            "ps": "پروسه",
+            "ro": "proces",
+            "ru": "процесс",
+            "ta": "செயல்முறை",
+            "tl": "proseso",
+            "ur": "عمل",
+            "vi": "quá trình",
+            "zh-Hans": "过程",
+            "zh-Hant": "過程"
+           }
+          }
+         ],
+         "root": "nation",
+         "meaning": "a large company that runs business in many countries and can have great economic power over governments.",
+         "example": "",
+         "translations": {
+          "zh-Hans": "跨国公司",
+          "zh-Hant": "跨國公司",
+          "ja": "多国籍企業",
+          "ko": "초국적 기업",
+          "vi": "tập đoàn xuyên quốc gia",
+          "ar": "شركة عابرة للجنسيات",
+          "fa": "شرکت فراملیتی",
+          "ur": "کثیر القومی کمپنی",
+          "am": "ድንበር ተሻጋሪ ኮርፖሬሽን",
+          "ml": "ബഹുരാഷ്ട്ര കമ്പനി",
+          "ta": "நாடுகடந்த நிறுவனம்",
+          "tl": "transnasyonal na korporasyon",
+          "ps": "څو ملي شرکت",
+          "ro": "corporație transnațională",
+          "ru": "транснациональная корпорация",
+          "fr": "société transnationale",
+          "hi": "बहुराष्ट्रीय कंपनी",
+          "es": "corporación transnacional"
+         }
+        },
+        {
+         "word": "regional grouping",
+         "parts": [
+          {
+           "surface": "region",
+           "type": "root",
+           "meaning": "an area",
+           "translations": {
+            "am": "አካባቢ",
+            "ar": "منطقة",
+            "es": "un área",
+            "fa": "منطقه",
+            "fr": "zone",
+            "hi": "क्षेत्र",
+            "ja": "地域",
+            "ko": "지역",
+            "ml": "പ്രദേശം",
+            "ps": "سیمه",
+            "ro": "zonă",
+            "ru": "область",
+            "ta": "பகுதி",
+            "tl": "lugar",
+            "ur": "علاقہ",
+            "vi": "khu vực",
+            "zh-Hans": "地区",
+            "zh-Hant": "地區"
+           }
+          },
+          {
+           "surface": "al",
+           "type": "suffix",
+           "meaning": "relating to",
+           "translations": {
+            "fa": "وابسته به",
+            "am": "ተያያዥ",
+            "ar": "متعلق بـ",
+            "es": "relativo a",
+            "fr": "relatif à",
+            "hi": "संबंधी",
+            "ja": "～の",
+            "ko": "관련된",
+            "ml": "ബന്ധപ്പെട്ട",
+            "ps": "اړوند",
+            "ro": "legat de",
+            "ru": "относящийся к",
+            "ta": "தொடர்பான",
+            "tl": "may kaugnayan sa",
+            "ur": "متعلق",
+            "vi": "thuộc về",
+            "zh-Hans": "……的",
+            "zh-Hant": "……的"
+           }
+          },
+          {
+           "surface": "group",
+           "type": "root",
+           "meaning": "cluster",
+           "translations": {
+            "ro": "grup",
+            "ar": "مجموعة",
+            "ps": "ډله",
+            "zh-Hans": "组",
+            "zh-Hant": "組",
+            "ja": "グループ",
+            "am": "ቡድን",
+            "es": "grupo",
+            "fa": "گروه",
+            "fr": "groupe",
+            "hi": "समूह",
+            "ko": "집단",
+            "ml": "കൂട്ടം",
+            "ru": "группа",
+            "ta": "குழு",
+            "tl": "pangkat",
+            "ur": "گروہ",
+            "vi": "nhóm"
+           }
+          },
+          {
+           "surface": "ing",
+           "type": "suffix",
+           "meaning": "action/process",
+           "translations": {
+            "am": "ተግባር",
+            "ar": "فعل",
+            "es": "el acto de",
+            "fa": "عمل",
+            "fr": "action de",
+            "hi": "क्रिया",
+            "ja": "動作",
+            "ko": "행위",
+            "ml": "പ്രവൃത്തി",
+            "ps": "کړنه",
+            "ro": "acțiunea de",
+            "ru": "действие",
+            "ta": "செயல்",
+            "tl": "kilos",
+            "ur": "فعل",
+            "vi": "hành động",
+            "zh-Hans": "行为",
+            "zh-Hant": "行為"
+           }
+          }
+         ],
+         "root": "region",
+         "meaning": "a group of neighbouring states that join together to cooperate on trade, security or other shared goals.",
+         "example": "",
+         "translations": {
+          "zh-Hans": "区域组织",
+          "zh-Hant": "區域組織",
+          "ja": "地域統合の枠組み",
+          "ko": "지역 협력체",
+          "vi": "nhóm khu vực",
+          "ar": "تكتل إقليمي",
+          "fa": "گروه‌بندی منطقه‌ای",
+          "ur": "علاقائی گروہ بندی",
+          "am": "ክልላዊ ቡድን",
+          "ml": "പ്രാദേശിക കൂട്ടായ്മ",
+          "ta": "பிராந்தியக் குழு",
+          "tl": "panrehiyong grupo",
+          "ps": "سیمه‌ایز ګروپ",
+          "ro": "grupare regională",
+          "ru": "региональное объединение",
+          "fr": "groupement régional",
+          "hi": "क्षेत्रीय समूह",
+          "es": "agrupación regional"
+         }
+        },
+        {
+         "word": "realism",
+         "parts": [
+          {
+           "surface": "real",
+           "type": "root",
+           "meaning": "actual",
+           "translations": {
+            "am": "እውነተኛ",
+            "ar": "حقيقي",
+            "es": "real",
+            "fa": "واقعی",
+            "fr": "réel",
+            "hi": "वास्तविक",
+            "ja": "実際の",
+            "ko": "실제의",
+            "ml": "യഥാർത്ഥ",
+            "ps": "واقعي",
+            "ro": "real",
+            "ru": "реальный",
+            "ta": "உண்மையான",
+            "tl": "totoo",
+            "ur": "حقیقی",
+            "vi": "thực tế",
+            "zh-Hans": "真实的",
+            "zh-Hant": "真實的"
+           }
+          },
+          {
+           "surface": "ism",
+           "type": "suffix",
+           "meaning": "belief/system",
+           "translations": {
+            "am": "ስርዓት / እምነት",
+            "ar": "نظام / عقيدة",
+            "es": "sistema/creencia",
+            "fa": "نظام / عقیده",
+            "fr": "système / doctrine",
+            "hi": "प्रणाली / विचारधारा",
+            "ja": "制度・主義",
+            "ko": "제도·주의",
+            "ml": "സമ്പ്രദായം / വിശ്വാസം",
+            "ps": "نظام / عقیده",
+            "ro": "sistem / doctrină",
+            "ru": "система / учение",
+            "ta": "அமைப்பு / கொள்கை",
+            "tl": "sistema / paniniwala",
+            "ur": "نظام / عقیدہ",
+            "vi": "hệ thống / học thuyết",
+            "zh-Hans": "体系／信仰",
+            "zh-Hant": "體系／信仰"
+           }
+          }
+         ],
+         "root": "real",
+         "meaning": "a theory that says states act mainly to protect their own power and security, because no higher authority controls them.",
+         "example": "",
+         "translations": {
+          "zh-Hans": "现实主义",
+          "zh-Hant": "現實主義",
+          "ja": "現実主義",
+          "ko": "현실주의",
+          "vi": "chủ nghĩa hiện thực",
+          "ar": "الواقعية",
+          "fa": "واقع‌گرایی",
+          "ur": "حقیقت پسندی",
+          "am": "እውነታዊነት",
+          "ml": "യഥാർത്ഥവാദം",
+          "ta": "யதார்த்தவாதம்",
+          "tl": "realismo",
+          "ps": "واقع‌گرایي",
+          "ro": "realism",
+          "ru": "реализм",
+          "fr": "réalisme",
+          "hi": "यथार्थवाद",
+          "es": "realismo"
+         }
+        },
+        {
+         "word": "liberalism",
+         "parts": [
+          {
+           "surface": "liber",
+           "type": "root",
+           "meaning": "free",
+           "translations": {
+            "am": "ነፃ",
+            "ar": "حر",
+            "es": "libre",
+            "fa": "آزاد",
+            "fr": "libre",
+            "hi": "स्वतंत्र",
+            "ja": "自由",
+            "ko": "자유",
+            "ml": "സ്വതന്ത്ര",
+            "ps": "ازاد",
+            "ro": "liber",
+            "ru": "свободный",
+            "ta": "சுதந்திரமான",
+            "tl": "malaya",
+            "ur": "آزاد",
+            "vi": "tự do",
+            "zh-Hans": "自由",
+            "zh-Hant": "自由"
+           }
+          },
+          {
+           "surface": "al",
+           "type": "suffix",
+           "meaning": "relating to",
+           "translations": {
+            "fa": "وابسته به",
+            "am": "ተያያዥ",
+            "ar": "متعلق بـ",
+            "es": "relativo a",
+            "fr": "relatif à",
+            "hi": "संबंधी",
+            "ja": "～の",
+            "ko": "관련된",
+            "ml": "ബന്ധപ്പെട്ട",
+            "ps": "اړوند",
+            "ro": "legat de",
+            "ru": "относящийся к",
+            "ta": "தொடர்பான",
+            "tl": "may kaugnayan sa",
+            "ur": "متعلق",
+            "vi": "thuộc về",
+            "zh-Hans": "……的",
+            "zh-Hant": "……的"
+           }
+          },
+          {
+           "surface": "ism",
+           "type": "suffix",
+           "meaning": "belief/system",
+           "translations": {
+            "am": "ስርዓት / እምነት",
+            "ar": "نظام / عقيدة",
+            "es": "sistema/creencia",
+            "fa": "نظام / عقیده",
+            "fr": "système / doctrine",
+            "hi": "प्रणाली / विचारधारा",
+            "ja": "制度・主義",
+            "ko": "제도·주의",
+            "ml": "സമ്പ്രദായം / വിശ്വാസം",
+            "ps": "نظام / عقیده",
+            "ro": "sistem / doctrină",
+            "ru": "система / учение",
+            "ta": "அமைப்பு / கொள்கை",
+            "tl": "sistema / paniniwala",
+            "ur": "نظام / عقیدہ",
+            "vi": "hệ thống / học thuyết",
+            "zh-Hans": "体系／信仰",
+            "zh-Hant": "體系／信仰"
+           }
+          }
+         ],
+         "root": "liber",
+         "meaning": "a theory that says states can cooperate for shared benefit through trade, laws and international organisations.",
+         "example": "",
+         "translations": {
+          "zh-Hans": "自由主义",
+          "zh-Hant": "自由主義",
+          "ja": "自由主義",
+          "ko": "자유주의",
+          "vi": "chủ nghĩa tự do",
+          "ar": "الليبرالية",
+          "fa": "لیبرالیسم",
+          "ur": "لبرل ازم",
+          "am": "ሊበራሊዝም",
+          "ml": "ലിബറലിസം",
+          "ta": "தாராளவாதம்",
+          "tl": "liberalismo",
+          "ps": "لیبرالیزم",
+          "ro": "liberalism",
+          "ru": "либерализм",
+          "fr": "libéralisme",
+          "hi": "उदारवाद",
+          "es": "liberalismo"
+         }
+        },
+        {
+         "word": "nationalism",
+         "parts": [
+          {
+           "surface": "nation",
+           "type": "root",
+           "meaning": "country/people",
+           "translations": {
+            "ja": "国",
+            "am": "አገር",
+            "ar": "دولة / أمّة",
+            "es": "país",
+            "fa": "کشور",
+            "fr": "pays",
+            "hi": "देश / राष्ट्र",
+            "ko": "국가",
+            "ml": "രാജ്യം",
+            "ps": "هېواد",
+            "ro": "țară",
+            "ru": "страна",
+            "ta": "நாடு",
+            "tl": "bansa",
+            "ur": "ملک / قوم",
+            "vi": "quốc gia",
+            "zh-Hans": "国家",
+            "zh-Hant": "國家"
+           }
+          },
+          {
+           "surface": "al",
+           "type": "suffix",
+           "meaning": "relating to",
+           "translations": {
+            "fa": "وابسته به",
+            "am": "ተያያዥ",
+            "ar": "متعلق بـ",
+            "es": "relativo a",
+            "fr": "relatif à",
+            "hi": "संबंधी",
+            "ja": "～の",
+            "ko": "관련된",
+            "ml": "ബന്ധപ്പെട്ട",
+            "ps": "اړوند",
+            "ro": "legat de",
+            "ru": "относящийся к",
+            "ta": "தொடர்பான",
+            "tl": "may kaugnayan sa",
+            "ur": "متعلق",
+            "vi": "thuộc về",
+            "zh-Hans": "……的",
+            "zh-Hant": "……的"
+           }
+          },
+          {
+           "surface": "ism",
+           "type": "suffix",
+           "meaning": "belief/system",
+           "translations": {
+            "am": "ስርዓት / እምነት",
+            "ar": "نظام / عقيدة",
+            "es": "sistema/creencia",
+            "fa": "نظام / عقیده",
+            "fr": "système / doctrine",
+            "hi": "प्रणाली / विचारधारा",
+            "ja": "制度・主義",
+            "ko": "제도·주의",
+            "ml": "സമ്പ്രദായം / വിശ്വാസം",
+            "ps": "نظام / عقیده",
+            "ro": "sistem / doctrină",
+            "ru": "система / учение",
+            "ta": "அமைப்பு / கொள்கை",
+            "tl": "sistema / paniniwala",
+            "ur": "نظام / عقیدہ",
+            "vi": "hệ thống / học thuyết",
+            "zh-Hans": "体系／信仰",
+            "zh-Hant": "體系／信仰"
+           }
+          }
+         ],
+         "root": "nation",
+         "meaning": "strong loyalty to your own nation, and the belief that its interests should come first.",
+         "example": "",
+         "translations": {
+          "zh-Hans": "民族主义",
+          "zh-Hant": "民族主義",
+          "ja": "ナショナリズム",
+          "ko": "민족주의",
+          "vi": "chủ nghĩa dân tộc",
+          "ar": "القومية",
+          "fa": "ملی‌گرایی",
+          "ur": "قوم پرستی",
+          "am": "ብሔርተኝነት",
+          "ml": "ദേശീയത",
+          "ta": "தேசியவாதம்",
+          "tl": "nasyonalismo",
+          "ps": "ملتپالنه",
+          "ro": "naționalism",
+          "ru": "национализм",
+          "fr": "nationalisme",
+          "hi": "राष्ट्रवाद",
+          "es": "nacionalismo"
+         }
+        },
+        {
+         "word": "humanitarian",
+         "parts": [
+          {
+           "surface": "human",
+           "type": "root",
+           "meaning": "human being",
+           "translations": {
+            "am": "ሰው",
+            "ar": "إنسان",
+            "es": "ser humano",
+            "fa": "انسان",
+            "fr": "être humain",
+            "hi": "मानव",
+            "ja": "人間",
+            "ko": "인간",
+            "ml": "മനുഷ്യൻ",
+            "ps": "انسان",
+            "ro": "om",
+            "ru": "человек",
+            "ta": "மனிதன்",
+            "tl": "tao",
+            "ur": "انسان",
+            "vi": "con người",
+            "zh-Hans": "人类",
+            "zh-Hant": "人類"
+           }
+          },
+          {
+           "surface": "itarian",
+           "type": "suffix",
+           "meaning": "concerned with / believing in",
+           "translations": {
+            "am": "የሚያሳስብ/የሚያምንበት",
+            "ar": "مهتم بـ/يؤمن بـ",
+            "es": "relacionado con/que cree en",
+            "fa": "مرتبط با/معتقد به",
+            "fr": "concerné par/croyant en",
+            "hi": "से संबंधित/में विश्वास रखने वाला",
+            "ja": "関係する/信じる",
+            "ko": "관련된/믿는",
+            "ml": "ബന്ധപ്പെട്ട/വിശ്വസിക്കുന്ന",
+            "ps": "اړوند/باور لرونکی",
+            "ro": "preocupat de/care crede în",
+            "ru": "связанный с/верящий в",
+            "ta": "தொடர்புடைய/நம்பும்",
+            "tl": "may kinalaman sa/naniniwala sa",
+            "ur": "سے متعلق/پر یقین رکھنے والا",
+            "vi": "liên quan đến/tin vào",
+            "zh-Hans": "关心/信仰",
+            "zh-Hant": "關心/信仰"
+           }
+          }
+         ],
+         "root": "human",
+         "meaning": "concerned with reducing human suffering and protecting lives, for example by giving aid in a crisis.",
+         "example": "",
+         "translations": {
+          "zh-Hans": "人道主义的",
+          "zh-Hant": "人道主義的",
+          "ja": "人道主義の",
+          "ko": "인도주의적",
+          "vi": "nhân đạo",
+          "ar": "إنساني",
+          "fa": "بشردوستانه",
+          "ur": "انسان دوستانہ",
+          "am": "ሰብአዊ",
+          "ml": "മാനുഷിക",
+          "ta": "மனிதாபிமான",
+          "tl": "makatao",
+          "ps": "بشري",
+          "ro": "umanitar",
+          "ru": "гуманитарный",
+          "fr": "humanitaire",
+          "hi": "मानवतावादी",
+          "es": "humanitario"
+         }
+        },
+        {
+         "word": "territory",
+         "parts": [
+          {
+           "surface": "terr",
+           "type": "root",
+           "meaning": "earth/land",
+           "translations": {
+            "zh-Hans": "大地",
+            "zh-Hant": "大地",
+            "ja": "大地",
+            "ko": "대지",
+            "vi": "trái đất",
+            "ar": "أرض",
+            "fa": "زمین",
+            "ur": "زمین",
+            "am": "ምድር",
+            "ml": "ഭൂമി",
+            "ta": "பூமி",
+            "tl": "lupa",
+            "ps": "ځمکه",
+            "ro": "pământ",
+            "ru": "земля",
+            "fr": "terre",
+            "hi": "पृथ्वी",
+            "es": "tierra"
+           }
+          },
+          {
+           "surface": "ory",
+           "type": "suffix",
+           "meaning": "a place for",
+           "translations": {
+            "zh-Hans": "用于……的地方",
+            "zh-Hant": "用於……的地方",
+            "ja": "〜する場所",
+            "ko": "~하는 장소",
+            "vi": "nơi dùng để",
+            "ar": "مكان لـ",
+            "fa": "جایی برای",
+            "ur": "کے لیے جگہ",
+            "am": "ለ…የሚሆን ቦታ",
+            "ml": "…ന് വേണ്ടിയുള്ള സ്ഥലം",
+            "ta": "…க்கான இடம்",
+            "tl": "lugar para sa",
+            "ps": "د…ځای",
+            "ro": "loc pentru",
+            "ru": "место для",
+            "fr": "lieu pour",
+            "hi": "के लिए स्थान",
+            "es": "lugar para"
+           }
+          }
+         ],
+         "root": "terr",
+         "meaning": "the area of land, sea and sky that a state controls and defends as its own.",
+         "example": "",
+         "translations": {
+          "zh-Hans": "领土",
+          "zh-Hant": "領土",
+          "ja": "領土",
+          "ko": "영토",
+          "vi": "lãnh thổ",
+          "ar": "إقليم",
+          "fa": "قلمرو",
+          "ur": "علاقہ",
+          "am": "ግዛት",
+          "ml": "പ്രദേശം",
+          "ta": "நிலப்பரப்பு",
+          "tl": "teritoryo",
+          "ps": "قلمرو",
+          "ro": "teritoriu",
+          "ru": "территория",
+          "fr": "territoire",
+          "hi": "भू-भाग",
+          "es": "territorio"
+         }
+        },
+        {
+         "word": "global actor",
+         "parts": [
+          {
+           "surface": "global",
+           "type": "root",
+           "meaning": "worldwide",
+           "translations": {
+            "am": "ዓለም አቀፍ",
+            "ar": "عالمي",
+            "es": "mundial",
+            "fa": "جهانی",
+            "fr": "mondial",
+            "hi": "वैश्विक",
+            "ja": "世界的",
+            "ko": "세계적",
+            "ml": "ആഗോള",
+            "ps": "نړیوال",
+            "ro": "global",
+            "ru": "глобальный",
+            "ta": "உலகளாவிய",
+            "tl": "pandaigdig",
+            "ur": "عالمی",
+            "vi": "toàn cầu",
+            "zh-Hans": "全球",
+            "zh-Hant": "全球"
+           }
+          },
+          {
+           "surface": "act",
+           "type": "root",
+           "meaning": "do",
+           "translations": {
+            "vi": "hành động",
+            "am": "ማድረግ",
+            "ar": "يفعل",
+            "es": "hacer",
+            "fa": "انجام دادن",
+            "fr": "faire",
+            "hi": "करना",
+            "ja": "行う",
+            "ko": "하다",
+            "ml": "ചെയ്യുക",
+            "ps": "کول",
+            "ro": "a face",
+            "ru": "делать",
+            "ta": "செய்",
+            "tl": "gawin",
+            "ur": "کرنا",
+            "zh-Hans": "做",
+            "zh-Hant": "做"
+           }
+          },
+          {
+           "surface": "or",
+           "type": "suffix",
+           "meaning": "person/thing that",
+           "translations": {
+            "am": "የሚያደርግ",
+            "ar": "فاعل",
+            "es": "el que hace",
+            "fa": "انجام‌دهنده",
+            "fr": "celui qui fait",
+            "hi": "करने वाला",
+            "ja": "行う人・物",
+            "ko": "행하는 것",
+            "ml": "ചെയ്യുന്നയാൾ",
+            "ps": "کوونکی",
+            "ro": "cel care face",
+            "ru": "тот, кто делает",
+            "ta": "செய்பவர்",
+            "tl": "gumagawa",
+            "ur": "کرنے والا",
+            "vi": "người thực hiện",
+            "zh-Hans": "施动者",
+            "zh-Hant": "施動者",
+            "other": "کننده"
+           }
+          }
+         ],
+         "root": "global",
+         "meaning": "a state or organisation that can use power across national borders to pursue its interests.",
+         "example": "",
+         "translations": {
+          "zh-Hans": "全球行为体",
+          "zh-Hant": "全球行為者",
+          "ja": "世界的な行為主体",
+          "ko": "글로벌 행위자",
+          "vi": "chủ thể toàn cầu",
+          "ar": "فاعل عالمي",
+          "fa": "بازیگر جهانی",
+          "ur": "عالمی کردار",
+          "am": "ዓለም አቀፍ ተዋናይ",
+          "ml": "ആഗോള കർത്താവ്",
+          "ta": "உலகளாவிய செயற்பாட்டாளர்",
+          "tl": "pandaigdigang aktor",
+          "ps": "نړیوال لوبغاړی",
+          "ro": "actor global",
+          "ru": "глобальный субъект",
+          "fr": "acteur mondial",
+          "hi": "वैश्विक अभिकर्ता",
+          "es": "actor global"
+         }
+        },
+        {
+         "word": "globalisation",
+         "parts": [
+          {
+           "surface": "global",
+           "type": "root",
+           "meaning": "worldwide",
+           "translations": {
+            "am": "ዓለም አቀፍ",
+            "ar": "عالمي",
+            "es": "mundial",
+            "fa": "جهانی",
+            "fr": "mondial",
+            "hi": "वैश्विक",
+            "ja": "世界的",
+            "ko": "세계적",
+            "ml": "ആഗോള",
+            "ps": "نړیوال",
+            "ro": "global",
+            "ru": "глобальный",
+            "ta": "உலகளாவிய",
+            "tl": "pandaigdig",
+            "ur": "عالمی",
+            "vi": "toàn cầu",
+            "zh-Hans": "全球",
+            "zh-Hant": "全球"
+           }
+          },
+          {
+           "surface": "ise",
+           "type": "suffix",
+           "meaning": "to make",
+           "translations": {
+            "am": "ማድረግ",
+            "ar": "جعل",
+            "es": "hacer",
+            "fa": "ساختن",
+            "fr": "rendre",
+            "hi": "बनाना",
+            "ja": "化する",
+            "ko": "화하다",
+            "ml": "ആക്കുക",
+            "ps": "جوړول",
+            "ro": "a face",
+            "ru": "делать",
+            "ta": "ஆக்குதல்",
+            "tl": "gawin",
+            "ur": "بنانا",
+            "vi": "làm cho",
+            "zh-Hans": "使成為 / 使成为",
+            "zh-Hant": "使成為 / 使成爲"
+           }
+          },
+          {
+           "surface": "ation",
+           "type": "suffix",
+           "meaning": "process of",
+           "translations": {
+            "am": "ሂደት",
+            "ar": "عملية",
+            "es": "proceso de",
+            "fa": "فرآیند",
+            "fr": "processus",
+            "hi": "प्रक्रिया",
+            "ja": "過程",
+            "ko": "과정",
+            "ml": "പ്രക്രിയ",
+            "ps": "پروسه",
+            "ro": "proces",
+            "ru": "процесс",
+            "ta": "செயல்முறை",
+            "tl": "proseso",
+            "ur": "عمل",
+            "vi": "quá trình",
+            "zh-Hans": "过程",
+            "zh-Hant": "過程"
+           }
+          }
+         ],
+         "root": "global",
+         "meaning": "the process of the world becoming more connected, as trade, people, money and ideas move easily across borders.",
+         "example": "",
+         "translations": {
+          "zh-Hans": "全球化",
+          "zh-Hant": "全球化",
+          "ja": "グローバル化",
+          "ko": "세계화",
+          "vi": "toàn cầu hoá",
+          "ar": "العولمة",
+          "fa": "جهانی‌شدن",
+          "ur": "عالمگیریت",
+          "am": "ግሎባላይዜሽን",
+          "ml": "ആഗോളവൽക്കരണം",
+          "ta": "உலகமயமாக்கல்",
+          "tl": "globalisasyon",
+          "ps": "نړیوالیزم",
+          "ro": "globalizare",
+          "ru": "глобализация",
+          "fr": "mondialisation",
+          "hi": "वैश्वीकरण",
+          "es": "globalización"
+         }
+        }
+       ],
+       "path": "vce/politics/unit-1-aos-2"
+      },
+      {
        "id": "unit-2-aos-1",
        "name": "Unit 2 AOS 1 — Australia's democracy",
        "interactive": true,
@@ -267089,6 +269605,2070 @@
         }
        ],
        "path": "vce/politics/unit-2-aos-2"
+      },
+      {
+       "id": "unit-3-aos-1",
+       "name": "Unit 3 AOS 1 — Global issues, global responses",
+       "interactive": true,
+       "words": [
+        {
+         "word": "interdependence",
+         "parts": [
+          {
+           "surface": "inter",
+           "type": "prefix",
+           "meaning": "between",
+           "translations": {
+            "am": "በ…መካከል",
+            "ar": "بين",
+            "es": "entre",
+            "fa": "میان",
+            "fr": "entre",
+            "hi": "बीच में",
+            "ja": "間",
+            "ko": "사이",
+            "ml": "ഇടയിൽ",
+            "ps": "ترمنځ",
+            "ro": "între",
+            "ru": "между",
+            "ta": "இடையே",
+            "tl": "pagitan",
+            "ur": "درمیان",
+            "vi": "giữa",
+            "zh-Hans": "之间",
+            "zh-Hant": "之間"
+           }
+          },
+          {
+           "surface": "depend",
+           "type": "root",
+           "meaning": "rely on",
+           "translations": {
+            "am": "መደገፍ",
+            "ar": "يعتمد على",
+            "es": "depender de",
+            "fa": "وابسته بودن",
+            "fr": "dépendre de",
+            "hi": "निर्भर",
+            "ja": "依存する",
+            "ko": "의존",
+            "ml": "ആശ്രയിക്കുക",
+            "ps": "تکیه",
+            "ro": "a depinde de",
+            "ru": "зависеть",
+            "ta": "சார்ந்திருத்தல்",
+            "tl": "umasa",
+            "ur": "انحصار",
+            "vi": "phụ thuộc",
+            "zh-Hans": "依靠",
+            "zh-Hant": "依靠"
+           }
+          },
+          {
+           "surface": "ence",
+           "type": "suffix",
+           "meaning": "state of",
+           "translations": {
+            "am": "ሁኔታ",
+            "ar": "حالة",
+            "es": "estado de",
+            "fa": "حالت",
+            "fr": "état de",
+            "hi": "अवस्था",
+            "ja": "状態",
+            "ko": "상태",
+            "ml": "അവസ്ഥ",
+            "ps": "حالت",
+            "ro": "stare de",
+            "ru": "состояние",
+            "ta": "நிலை",
+            "tl": "kalagayan",
+            "ur": "حالت",
+            "vi": "trạng thái",
+            "zh-Hans": "状态",
+            "zh-Hant": "狀態"
+           }
+          }
+         ],
+         "root": "depend",
+         "meaning": "a relationship where each side needs the other, so a change for one affects the other.",
+         "example": "",
+         "translations": {
+          "zh-Hans": "相互依存",
+          "zh-Hant": "相互依賴",
+          "ja": "相互依存",
+          "ko": "상호 의존",
+          "vi": "sự phụ thuộc lẫn nhau",
+          "ar": "الاعتماد المتبادل",
+          "fa": "وابستگی متقابل",
+          "ur": "باہمی انحصار",
+          "am": "እርስ በርስ መደጋገፍ",
+          "ml": "പരസ്പരാശ്രിതത്വം",
+          "ta": "ஒன்றையொன்று சார்ந்திருத்தல்",
+          "tl": "pagkakaasa sa isa't isa",
+          "ps": "یو پر بل وابستګي",
+          "ro": "interdependență",
+          "ru": "взаимозависимость",
+          "fr": "interdépendance",
+          "hi": "परस्पर निर्भरता",
+          "es": "interdependencia"
+         }
+        },
+        {
+         "word": "multilateral",
+         "parts": [
+          {
+           "surface": "multi",
+           "type": "prefix",
+           "meaning": "many",
+           "translations": {
+            "am": "ብዙ",
+            "ar": "متعدد",
+            "es": "muchos",
+            "fa": "چند",
+            "fr": "beaucoup",
+            "hi": "कई",
+            "ja": "多く",
+            "ko": "많은",
+            "ml": "അനേകം",
+            "ps": "ډېر",
+            "ro": "multiplu",
+            "ru": "много",
+            "ta": "பல",
+            "tl": "marami",
+            "ur": "کئی",
+            "vi": "nhiều",
+            "zh-Hans": "多",
+            "zh-Hant": "多",
+            "other": "چند"
+           }
+          },
+          {
+           "surface": "later",
+           "type": "root",
+           "meaning": "side",
+           "translations": {
+            "am": "ጎን",
+            "ar": "جانب",
+            "es": "lado",
+            "fa": "طرف",
+            "fr": "côté",
+            "hi": "पक्ष",
+            "ja": "側",
+            "ko": "측",
+            "ml": "വശം",
+            "ps": "اړخ",
+            "ro": "parte",
+            "ru": "сторона",
+            "ta": "பக்கம்",
+            "tl": "panig",
+            "ur": "طرف",
+            "vi": "bên",
+            "zh-Hans": "侧",
+            "zh-Hant": "側"
+           }
+          },
+          {
+           "surface": "al",
+           "type": "suffix",
+           "meaning": "relating to",
+           "translations": {
+            "fa": "وابسته به",
+            "am": "ተያያዥ",
+            "ar": "متعلق بـ",
+            "es": "relativo a",
+            "fr": "relatif à",
+            "hi": "संबंधी",
+            "ja": "～の",
+            "ko": "관련된",
+            "ml": "ബന്ധപ്പെട്ട",
+            "ps": "اړوند",
+            "ro": "legat de",
+            "ru": "относящийся к",
+            "ta": "தொடர்பான",
+            "tl": "may kaugnayan sa",
+            "ur": "متعلق",
+            "vi": "thuộc về",
+            "zh-Hans": "……的",
+            "zh-Hant": "……的"
+           }
+          }
+         ],
+         "root": "later",
+         "meaning": "involving three or more states acting together, usually through an agreement or an organisation.",
+         "example": "",
+         "translations": {
+          "zh-Hans": "多边的",
+          "zh-Hant": "多邊的",
+          "ja": "多国間の",
+          "ko": "다자간의",
+          "vi": "đa phương",
+          "ar": "متعدد الأطراف",
+          "fa": "چندجانبه",
+          "ur": "کثیر فریقی",
+          "am": "ባለብዙ ወገን",
+          "ml": "ബഹുപക്ഷീയ",
+          "ta": "பலதரப்பு",
+          "tl": "maraming panig",
+          "ps": "څو اړخیز",
+          "ro": "multilateral",
+          "ru": "многосторонний",
+          "fr": "multilatéral",
+          "hi": "बहुपक्षीय",
+          "es": "multilateral"
+         }
+        },
+        {
+         "word": "bilateral",
+         "parts": [
+          {
+           "surface": "bi",
+           "type": "prefix",
+           "meaning": "two",
+           "translations": {
+            "fa": "دو",
+            "am": "ሁለት",
+            "ar": "اثنان",
+            "es": "dos",
+            "fr": "deux",
+            "hi": "दो",
+            "ja": "二",
+            "ko": "둘",
+            "ml": "രണ്ട്",
+            "ps": "دوه",
+            "ro": "doi",
+            "ru": "два",
+            "ta": "இரண்டு",
+            "tl": "dalawa",
+            "ur": "دو",
+            "vi": "hai",
+            "zh-Hans": "二",
+            "zh-Hant": "二"
+           }
+          },
+          {
+           "surface": "later",
+           "type": "root",
+           "meaning": "side",
+           "translations": {
+            "am": "ጎን",
+            "ar": "جانب",
+            "es": "lado",
+            "fa": "طرف",
+            "fr": "côté",
+            "hi": "पक्ष",
+            "ja": "側",
+            "ko": "측",
+            "ml": "വശം",
+            "ps": "اړخ",
+            "ro": "parte",
+            "ru": "сторона",
+            "ta": "பக்கம்",
+            "tl": "panig",
+            "ur": "طرف",
+            "vi": "bên",
+            "zh-Hans": "侧",
+            "zh-Hant": "側"
+           }
+          },
+          {
+           "surface": "al",
+           "type": "suffix",
+           "meaning": "relating to",
+           "translations": {
+            "fa": "وابسته به",
+            "am": "ተያያዥ",
+            "ar": "متعلق بـ",
+            "es": "relativo a",
+            "fr": "relatif à",
+            "hi": "संबंधी",
+            "ja": "～の",
+            "ko": "관련된",
+            "ml": "ബന്ധപ്പെട്ട",
+            "ps": "اړوند",
+            "ro": "legat de",
+            "ru": "относящийся к",
+            "ta": "தொடர்பான",
+            "tl": "may kaugnayan sa",
+            "ur": "متعلق",
+            "vi": "thuộc về",
+            "zh-Hans": "……的",
+            "zh-Hant": "……的"
+           }
+          }
+         ],
+         "root": "later",
+         "meaning": "involving two states only, such as an agreement or talks between two governments.",
+         "example": "",
+         "translations": {
+          "zh-Hans": "双边的",
+          "zh-Hant": "雙邊的",
+          "ja": "二国間の",
+          "ko": "양자 간의",
+          "vi": "song phương",
+          "ar": "ثنائي الأطراف",
+          "fa": "دوجانبه",
+          "ur": "دو طرفہ",
+          "am": "ሁለትዮሽ",
+          "ml": "ദ്വിപക്ഷീയ",
+          "ta": "இருதரப்பு",
+          "tl": "dalawang panig",
+          "ps": "دوه اړخیز",
+          "ro": "bilateral",
+          "ru": "двусторонний",
+          "fr": "bilatéral",
+          "hi": "द्विपक्षीय",
+          "es": "bilateral"
+         }
+        },
+        {
+         "word": "treaty",
+         "parts": [],
+         "root": "",
+         "meaning": "a written agreement between states that is legally binding on those that sign it.",
+         "example": "",
+         "translations": {
+          "zh-Hans": "条约",
+          "zh-Hant": "條約",
+          "ja": "条約",
+          "ko": "조약",
+          "vi": "hiệp ước",
+          "ar": "معاهدة",
+          "fa": "معاهده",
+          "ur": "معاہدہ",
+          "am": "ስምምነት",
+          "ml": "ഉടമ്പടി",
+          "ta": "ஒப்பந்தம்",
+          "tl": "kasunduan",
+          "ps": "تړون",
+          "ro": "tratat",
+          "ru": "договор",
+          "fr": "traité",
+          "hi": "संधि",
+          "es": "tratado"
+         }
+        },
+        {
+         "word": "mitigation",
+         "parts": [
+          {
+           "surface": "mitig",
+           "type": "root",
+           "meaning": "to soften/make mild",
+           "translations": {
+            "am": "ማለስለስ",
+            "ar": "تخفيف، تلطيف",
+            "es": "suavizar, mitigar",
+            "fa": "نرم کردن، ملایم کردن",
+            "fr": "adoucir, atténuer",
+            "hi": "नरम करना, हल्का करना",
+            "ja": "和らげる",
+            "ko": "완화하다, 부드럽게 하다",
+            "ml": "മയപ്പെടുത്തുക",
+            "ps": "نرموالی راوستل",
+            "ro": "a atenua, a îmblânzi",
+            "ru": "смягчать",
+            "ta": "மென்மையாக்குதல்",
+            "tl": "pagaanin, palambutin",
+            "ur": "نرم کرنا",
+            "vi": "làm dịu, làm nhẹ",
+            "zh-Hans": "缓和，减轻",
+            "zh-Hant": "緩和，減輕"
+           }
+          },
+          {
+           "surface": "ation",
+           "type": "suffix",
+           "meaning": "process of",
+           "translations": {
+            "am": "ሂደት",
+            "ar": "عملية",
+            "es": "proceso de",
+            "fa": "فرآیند",
+            "fr": "processus",
+            "hi": "प्रक्रिया",
+            "ja": "過程",
+            "ko": "과정",
+            "ml": "പ്രക്രിയ",
+            "ps": "پروسه",
+            "ro": "proces",
+            "ru": "процесс",
+            "ta": "செயல்முறை",
+            "tl": "proseso",
+            "ur": "عمل",
+            "vi": "quá trình",
+            "zh-Hans": "过程",
+            "zh-Hant": "過程"
+           }
+          }
+         ],
+         "root": "mitig",
+         "meaning": "action taken to make a harmful problem less severe, such as cutting emissions to slow climate change.",
+         "example": "",
+         "translations": {
+          "zh-Hans": "减缓",
+          "zh-Hant": "減緩",
+          "ja": "緩和",
+          "ko": "완화",
+          "vi": "giảm thiểu",
+          "ar": "التخفيف",
+          "fa": "کاهش اثرات",
+          "ur": "تخفیف",
+          "am": "ማቃለል",
+          "ml": "ലഘൂകരണം",
+          "ta": "தணிப்பு",
+          "tl": "pagpapagaan",
+          "ps": "کمول",
+          "ro": "atenuare",
+          "ru": "смягчение",
+          "fr": "atténuation",
+          "hi": "शमन",
+          "es": "mitigación"
+         }
+        },
+        {
+         "word": "sustainable development",
+         "parts": [
+          {
+           "surface": "sustain",
+           "type": "root",
+           "meaning": "keep going/support",
+           "translations": {
+            "zh-Hans": "维持/支持",
+            "zh-Hant": "維持/支持",
+            "ja": "維持する/支える",
+            "ko": "유지하다/지지하다",
+            "vi": "duy trì/hỗ trợ",
+            "ar": "يستمر/يدعم",
+            "fa": "ادامه دادن/حمایت کردن",
+            "ur": "جاری رکھنا/سہارا دینا",
+            "am": "መቀጠል/መደገፍ",
+            "ml": "തുടരുക/പിന്തുണയ്ക്കുക",
+            "ta": "தொடர்தல்/ஆதரவு",
+            "tl": "ipagpatuloy/suportahan",
+            "ps": "دوام ورکول/ملاتړ",
+            "ro": "a continua/a susține",
+            "ru": "продолжать/поддерживать",
+            "fr": "continuer/soutenir",
+            "hi": "जारी रखना/सहारा देना",
+            "es": "mantener/apoyar"
+           }
+          },
+          {
+           "surface": "able",
+           "type": "suffix",
+           "meaning": "can be",
+           "translations": {
+            "fa": "قابل",
+            "am": "የሚችል",
+            "ar": "قادر على",
+            "es": "capaz de",
+            "fr": "capable de",
+            "hi": "योग्य",
+            "ja": "できる",
+            "ko": "할 수 있는",
+            "ml": "കഴിയുന്ന",
+            "ps": "وړ",
+            "ro": "capabil",
+            "ru": "способный",
+            "ta": "முடியும்",
+            "tl": "kaya",
+            "ur": "قابل",
+            "vi": "có thể",
+            "zh-Hans": "能够",
+            "zh-Hant": "能夠"
+           }
+          },
+          {
+           "surface": "develop",
+           "type": "root",
+           "meaning": "grow and improve",
+           "translations": {
+            "zh-Hans": "发展",
+            "zh-Hant": "發展",
+            "ja": "発展",
+            "ko": "발전",
+            "vi": "phát triển",
+            "ar": "تطوير",
+            "fa": "رشد",
+            "ur": "ترقی",
+            "am": "እድገት",
+            "ml": "വളർച്ച",
+            "ta": "வளர்ச்சி",
+            "tl": "paglago",
+            "ps": "وده",
+            "ro": "dezvoltare",
+            "ru": "развитие",
+            "fr": "développer",
+            "hi": "विकास",
+            "es": "desarrollar"
+           }
+          },
+          {
+           "surface": "ment",
+           "type": "suffix",
+           "meaning": "result of",
+           "translations": {
+            "am": "ውጤት",
+            "ar": "نتيجة",
+            "es": "resultado de",
+            "fa": "نتیجه",
+            "fr": "résultat de",
+            "hi": "परिणाम",
+            "ja": "結果",
+            "ko": "결과",
+            "ml": "ഫലം",
+            "ps": "پایله",
+            "ro": "rezultat",
+            "ru": "результат",
+            "ta": "விளைவு",
+            "tl": "resulta",
+            "ur": "نتیجہ",
+            "vi": "kết quả",
+            "zh-Hans": "结果",
+            "zh-Hant": "結果"
+           }
+          }
+         ],
+         "root": "sustain",
+         "meaning": "growth that improves people's lives now without using up resources that future generations will need.",
+         "example": "",
+         "translations": {
+          "zh-Hans": "可持续发展",
+          "zh-Hant": "永續發展",
+          "ja": "持続可能な開発",
+          "ko": "지속 가능한 발전",
+          "vi": "phát triển bền vững",
+          "ar": "التنمية المستدامة",
+          "fa": "توسعه پایدار",
+          "ur": "پائیدار ترقی",
+          "am": "ዘላቂ ልማት",
+          "ml": "സുസ്ഥിര വികസനം",
+          "ta": "நிலையான வளர்ச்சி",
+          "tl": "napapanatiling kaunlaran",
+          "ps": "دوامدار پراختیا",
+          "ro": "dezvoltare durabilă",
+          "ru": "устойчивое развитие",
+          "fr": "développement durable",
+          "hi": "सतत विकास",
+          "es": "desarrollo sostenible"
+         }
+        },
+        {
+         "word": "inequality",
+         "parts": [
+          {
+           "surface": "in",
+           "type": "prefix",
+           "meaning": "not",
+           "translations": {
+            "am": "ያልሆነ",
+            "ar": "غير",
+            "es": "no / opuesto",
+            "fa": "غیر",
+            "fr": "non",
+            "hi": "अ-",
+            "ja": "不",
+            "ko": "비-",
+            "ml": "അല്ലാത്ത",
+            "ps": "نه",
+            "ro": "ne-",
+            "ru": "не-",
+            "ta": "இல்லாத",
+            "tl": "hindi",
+            "ur": "غیر",
+            "vi": "không",
+            "zh-Hans": "不/非",
+            "zh-Hant": "不/非",
+            "other": "نه"
+           }
+          },
+          {
+           "surface": "equal",
+           "type": "root",
+           "meaning": "equal",
+           "translations": {
+            "am": "እኩል",
+            "ar": "متساو",
+            "es": "igual",
+            "fa": "برابر",
+            "fr": "égal",
+            "hi": "समान",
+            "ja": "等しい",
+            "ko": "동등",
+            "ml": "തുല്യം",
+            "ps": "برابر",
+            "ro": "egal",
+            "ru": "равный",
+            "ta": "சமமான",
+            "tl": "pantay",
+            "ur": "برابر",
+            "vi": "bằng",
+            "zh-Hans": "相等",
+            "zh-Hant": "相等"
+           }
+          },
+          {
+           "surface": "ity",
+           "type": "suffix",
+           "meaning": "state of",
+           "translations": {
+            "am": "ሁኔታ",
+            "ar": "حالة",
+            "es": "estado de",
+            "fa": "حالت",
+            "fr": "état de",
+            "hi": "अवस्था",
+            "ja": "状態",
+            "ko": "상태",
+            "ml": "അവസ്ഥ",
+            "ps": "حالت",
+            "ro": "stare de",
+            "ru": "состояние",
+            "ta": "நிலை",
+            "tl": "kalagayan",
+            "ur": "حالت",
+            "vi": "trạng thái",
+            "zh-Hans": "…的状态",
+            "zh-Hant": "…的狀態",
+            "other": "حالت"
+           }
+          }
+         ],
+         "root": "equal",
+         "meaning": "an unfair gap between people or states in wealth, power or opportunity.",
+         "example": "",
+         "translations": {
+          "zh-Hans": "不平等",
+          "zh-Hant": "不平等",
+          "ja": "不平等",
+          "ko": "불평등",
+          "vi": "bất bình đẳng",
+          "ar": "عدم المساواة",
+          "fa": "نابرابری",
+          "ur": "عدم مساوات",
+          "am": "አለመመጣጠን",
+          "ml": "അസമത്വം",
+          "ta": "சமத்துவமின்மை",
+          "tl": "hindi pagkakapantay-pantay",
+          "ps": "نابرابري",
+          "ro": "inegalitate",
+          "ru": "неравенство",
+          "fr": "inégalité",
+          "hi": "असमानता",
+          "es": "desigualdad"
+         }
+        },
+        {
+         "word": "disarmament",
+         "parts": [
+          {
+           "surface": "dis",
+           "type": "prefix",
+           "meaning": "apart",
+           "translations": {
+            "fa": "جدا/نفی",
+            "am": "መለያየት/አይ",
+            "ar": "غير",
+            "es": "aparte/no",
+            "fr": "séparé/non",
+            "hi": "अलग/नहीं",
+            "ja": "分離",
+            "ko": "분리/부정",
+            "ml": "വേർപെട്ട്/അല്ല",
+            "ps": "بېل",
+            "ro": "des",
+            "ru": "раздельно/не",
+            "ta": "பிரி/இல்லை",
+            "tl": "hiwalay/hindi",
+            "ur": "الگ/نہیں",
+            "vi": "tách/không",
+            "zh-Hans": "分开",
+            "zh-Hant": "分開",
+            "other": "دو"
+           }
+          },
+          {
+           "surface": "arm",
+           "type": "root",
+           "meaning": "weapon",
+           "translations": {
+            "zh-Hans": "武器",
+            "zh-Hant": "武器",
+            "ja": "武器",
+            "ko": "무기",
+            "vi": "vũ khí",
+            "ar": "سلاح",
+            "fa": "سلاح",
+            "ur": "ہتھیار",
+            "am": "የጦር መሳሪያ",
+            "ml": "ആയുധം",
+            "ta": "ஆயுதம்",
+            "tl": "armas",
+            "ps": "وسله",
+            "ro": "armă",
+            "ru": "оружие",
+            "fr": "arme",
+            "hi": "हथियार",
+            "es": "arma"
+           }
+          },
+          {
+           "surface": "ment",
+           "type": "suffix",
+           "meaning": "result of",
+           "translations": {
+            "am": "ውጤት",
+            "ar": "نتيجة",
+            "es": "resultado de",
+            "fa": "نتیجه",
+            "fr": "résultat de",
+            "hi": "परिणाम",
+            "ja": "結果",
+            "ko": "결과",
+            "ml": "ഫലം",
+            "ps": "پایله",
+            "ro": "rezultat",
+            "ru": "результат",
+            "ta": "விளைவு",
+            "tl": "resulta",
+            "ur": "نتیجہ",
+            "vi": "kết quả",
+            "zh-Hans": "结果",
+            "zh-Hant": "結果"
+           }
+          }
+         ],
+         "root": "arm",
+         "meaning": "the reduction or removal of weapons, agreed between states to lower the risk of war.",
+         "example": "",
+         "translations": {
+          "zh-Hans": "裁军",
+          "zh-Hant": "裁軍",
+          "ja": "軍縮",
+          "ko": "군축",
+          "vi": "giải trừ quân bị",
+          "ar": "نزع السلاح",
+          "fa": "خلع سلاح",
+          "ur": "تخفیف اسلحہ",
+          "am": "ትጥቅ ማስፈታት",
+          "ml": "നിരായുധീകരണം",
+          "ta": "ஆயுதக் குறைப்பு",
+          "tl": "pagbabawas ng armas",
+          "ps": "بې وسلې کول",
+          "ro": "dezarmare",
+          "ru": "разоружение",
+          "fr": "désarmement",
+          "hi": "निरस्त्रीकरण",
+          "es": "desarme"
+         }
+        },
+        {
+         "word": "deterrence",
+         "parts": [
+          {
+           "surface": "de",
+           "type": "prefix",
+           "meaning": "down/away",
+           "translations": {
+            "am": "ወደ ታች",
+            "ar": "أسفل",
+            "es": "abajo/lejos",
+            "fa": "پایین",
+            "fr": "vers le bas",
+            "hi": "नीचे",
+            "ja": "下方へ",
+            "ko": "아래로",
+            "ml": "താഴേക്ക്",
+            "ps": "ښکته / لرې",
+            "ro": "în jos",
+            "ru": "вниз",
+            "ta": "கீழே",
+            "tl": "pababa",
+            "ur": "نیچے",
+            "vi": "giảm/ra khỏi",
+            "zh-Hans": "向下；去除",
+            "zh-Hant": "向下；去除"
+           }
+          },
+          {
+           "surface": "terr",
+           "type": "root",
+           "meaning": "frighten",
+           "translations": {
+            "zh-Hans": "使害怕",
+            "zh-Hant": "使害怕",
+            "ja": "怖がらせる",
+            "ko": "겁주다",
+            "vi": "làm sợ hãi",
+            "ar": "يخيف",
+            "fa": "ترساندن",
+            "ur": "ڈرانا",
+            "am": "ማስፈራራት",
+            "ml": "ഭയപ്പെടുത്തുക",
+            "ta": "பயமுறுத்துதல்",
+            "tl": "takutin",
+            "ps": "ویرول",
+            "ro": "a speria",
+            "ru": "пугать",
+            "fr": "effrayer",
+            "hi": "डराना",
+            "es": "asustar"
+           }
+          },
+          {
+           "surface": "ence",
+           "type": "suffix",
+           "meaning": "state of",
+           "translations": {
+            "am": "ሁኔታ",
+            "ar": "حالة",
+            "es": "estado de",
+            "fa": "حالت",
+            "fr": "état de",
+            "hi": "अवस्था",
+            "ja": "状態",
+            "ko": "상태",
+            "ml": "അവസ്ഥ",
+            "ps": "حالت",
+            "ro": "stare de",
+            "ru": "состояние",
+            "ta": "நிலை",
+            "tl": "kalagayan",
+            "ur": "حالت",
+            "vi": "trạng thái",
+            "zh-Hans": "状态",
+            "zh-Hant": "狀態"
+           }
+          }
+         ],
+         "root": "terr",
+         "meaning": "stopping an enemy from attacking by making it clear that the cost of attacking would be too high.",
+         "example": "",
+         "translations": {
+          "zh-Hans": "威慑",
+          "zh-Hant": "嚇阻",
+          "ja": "抑止",
+          "ko": "억지",
+          "vi": "răn đe",
+          "ar": "الردع",
+          "fa": "بازدارندگی",
+          "ur": "روک تھام",
+          "am": "ማስፈራራት",
+          "ml": "ഭയപ്പെടുത്തി തടയൽ",
+          "ta": "அச்சுறுத்தித் தடுத்தல்",
+          "tl": "pagpigil",
+          "ps": "ډارونه مخنیوی",
+          "ro": "descurajare",
+          "ru": "сдерживание",
+          "fr": "dissuasion",
+          "hi": "प्रतिरोध",
+          "es": "disuasión"
+         }
+        },
+        {
+         "word": "enforcement",
+         "parts": [
+          {
+           "surface": "en",
+           "type": "prefix",
+           "meaning": "make/put into",
+           "translations": {
+            "am": "ወደ ሁኔታ ማድረግ",
+            "ar": "جعل في حالة",
+            "es": "poner en un estado de",
+            "fa": "به حالتی درآوردن",
+            "fr": "mettre dans un état de",
+            "hi": "अवस्था में लाना",
+            "ja": "~の状態にする",
+            "ko": "~상태로 만들다",
+            "ml": "അവസ്ഥയിലാക്കുക",
+            "ps": "حالت ته اړول",
+            "ro": "a pune într-o stare de",
+            "ru": "приводить в состояние",
+            "ta": "நிலைக்கு கொண்டுவா",
+            "tl": "ilagay sa kalagayan",
+            "ur": "حالت میں لانا",
+            "vi": "đặt vào trạng thái",
+            "zh-Hans": "使处于…状态",
+            "zh-Hant": "使處於…狀態"
+           }
+          },
+          {
+           "surface": "force",
+           "type": "root",
+           "meaning": "strength",
+           "translations": {
+            "am": "ኃይል",
+            "ar": "قوة",
+            "es": "fuerza",
+            "fa": "نیرو",
+            "fr": "force",
+            "hi": "बल",
+            "ja": "力",
+            "ko": "힘",
+            "ml": "ബലം",
+            "ps": "ځواک",
+            "ro": "forță",
+            "ru": "сила",
+            "ta": "விசை",
+            "tl": "puwersa",
+            "ur": "قوت",
+            "vi": "lực",
+            "zh-Hans": "力",
+            "zh-Hant": "力"
+           }
+          },
+          {
+           "surface": "ment",
+           "type": "suffix",
+           "meaning": "result of",
+           "translations": {
+            "am": "ውጤት",
+            "ar": "نتيجة",
+            "es": "resultado de",
+            "fa": "نتیجه",
+            "fr": "résultat de",
+            "hi": "परिणाम",
+            "ja": "結果",
+            "ko": "결과",
+            "ml": "ഫലം",
+            "ps": "پایله",
+            "ro": "rezultat",
+            "ru": "результат",
+            "ta": "விளைவு",
+            "tl": "resulta",
+            "ur": "نتیجہ",
+            "vi": "kết quả",
+            "zh-Hans": "结果",
+            "zh-Hant": "結果"
+           }
+          }
+         ],
+         "root": "force",
+         "meaning": "making sure that rules or laws are obeyed, often by punishing those who break them.",
+         "example": "",
+         "translations": {
+          "zh-Hans": "执行",
+          "zh-Hant": "執行",
+          "ja": "執行",
+          "ko": "집행",
+          "vi": "thực thi",
+          "ar": "الإنفاذ",
+          "fa": "اجرا",
+          "ur": "نفاذ",
+          "am": "ማስፈጸም",
+          "ml": "നടപ്പാക്കൽ",
+          "ta": "அமலாக்கம்",
+          "tl": "pagpapatupad",
+          "ps": "پلي کول",
+          "ro": "aplicare",
+          "ru": "обеспечение исполнения",
+          "fr": "application",
+          "hi": "प्रवर्तन",
+          "es": "cumplimiento"
+         }
+        }
+       ],
+       "path": "vce/politics/unit-3-aos-1"
+      },
+      {
+       "id": "unit-3-aos-2",
+       "name": "Unit 3 AOS 2 — Contemporary crises: conflict, stability and change",
+       "interactive": true,
+       "words": [
+        {
+         "word": "persecution",
+         "parts": [
+          {
+           "surface": "per",
+           "type": "prefix",
+           "meaning": "thoroughly",
+           "translations": {
+            "am": "በ...በኩል / ሙሉ በሙሉ",
+            "ar": "عبر / تمامًا",
+            "es": "a través de/completamente",
+            "fa": "از میان / کاملاً",
+            "fr": "à travers / complètement",
+            "hi": "के माध्यम से / पूरी तरह",
+            "ja": "通して／徹底的に",
+            "ko": "~을 통하여 / 철저히",
+            "ml": "വഴി / പൂർണ്ണമായി",
+            "ps": "له لارې / بشپړ",
+            "ro": "prin / complet",
+            "ru": "через / полностью",
+            "ta": "வழியாக / முழுமையாக",
+            "tl": "sa pamamagitan / lubusan",
+            "ur": "کے ذریعے / مکمل طور پر",
+            "vi": "xuyên qua / triệt để",
+            "zh-Hans": "穿过／彻底",
+            "zh-Hant": "穿過／徹底",
+            "other": "در هر"
+           }
+          },
+          {
+           "surface": "secut",
+           "type": "root",
+           "meaning": "follow/pursue",
+           "translations": {
+            "zh-Hans": "追随",
+            "zh-Hant": "追隨",
+            "ja": "追う",
+            "ko": "뒤쫓다",
+            "vi": "theo đuổi",
+            "ar": "يتبع",
+            "fa": "دنبال کردن",
+            "ur": "پیچھا کرنا",
+            "am": "መከተል",
+            "ml": "പിന്തുടരുക",
+            "ta": "பின்தொடர்",
+            "tl": "sundan",
+            "ps": "تعقيبول",
+            "ro": "a urmări",
+            "ru": "преследовать",
+            "fr": "suivre",
+            "hi": "पीछा करना",
+            "es": "perseguir"
+           }
+          },
+          {
+           "surface": "ion",
+           "type": "suffix",
+           "meaning": "act/process",
+           "translations": {
+            "fa": "فرایند/عمل",
+            "am": "ሂደት/ድርጊት",
+            "ar": "عملية/فعل",
+            "es": "proceso/acción",
+            "fr": "processus/action",
+            "hi": "प्रक्रिया/क्रिया",
+            "ja": "過程/作用",
+            "ko": "과정/작용",
+            "ml": "പ്രക്രിയ/പ്രവർത്തനം",
+            "ps": "بهیر/کړنه",
+            "ro": "proces/acțiune",
+            "ru": "процесс/действие",
+            "ta": "செயல்முறை/செயல்",
+            "tl": "proseso/kilos",
+            "ur": "عمل/فعل",
+            "vi": "quá trình/hành động",
+            "zh-Hans": "过程/动作",
+            "zh-Hant": "過程/動作"
+           }
+          }
+         ],
+         "root": "secut",
+         "meaning": "cruel and unfair treatment of a person or group because of who they are or what they believe.",
+         "example": "",
+         "translations": {
+          "zh-Hans": "迫害",
+          "zh-Hant": "迫害",
+          "ja": "迫害",
+          "ko": "박해",
+          "vi": "sự đàn áp",
+          "ar": "الاضطهاد",
+          "fa": "آزار و اذیت",
+          "ur": "ظلم و ستم",
+          "am": "ስደት",
+          "ml": "പീഡനം",
+          "ta": "துன்புறுத்தல்",
+          "tl": "pag-uusig",
+          "ps": "ځورونه",
+          "ro": "persecuție",
+          "ru": "преследование",
+          "fr": "persécution",
+          "hi": "उत्पीड़न",
+          "es": "persecución"
+         }
+        },
+        {
+         "word": "discrimination",
+         "parts": [
+          {
+           "surface": "dis",
+           "type": "prefix",
+           "meaning": "apart",
+           "translations": {
+            "fa": "جدا/نفی",
+            "am": "መለያየት/አይ",
+            "ar": "غير",
+            "es": "aparte/no",
+            "fr": "séparé/non",
+            "hi": "अलग/नहीं",
+            "ja": "分離",
+            "ko": "분리/부정",
+            "ml": "വേർപെട്ട്/അല്ല",
+            "ps": "بېل",
+            "ro": "des",
+            "ru": "раздельно/не",
+            "ta": "பிரி/இல்லை",
+            "tl": "hiwalay/hindi",
+            "ur": "الگ/نہیں",
+            "vi": "tách/không",
+            "zh-Hans": "分开",
+            "zh-Hant": "分開",
+            "other": "دو"
+           }
+          },
+          {
+           "surface": "crimin",
+           "type": "root",
+           "meaning": "distinguish/judge",
+           "translations": {
+            "am": "መለየት/መፍረድ",
+            "ar": "تمييز/حكم",
+            "es": "distinguir/juzgar",
+            "fa": "تشخیص/قضاوت",
+            "fr": "distinguer/juger",
+            "hi": "भेद करना/निर्णय करना",
+            "ja": "区別する/判断する",
+            "ko": "구별하다/판단하다",
+            "ml": "വേർതിരിക്കുക/വിധിക്കുക",
+            "ps": "توپیر کول/قضاوت کول",
+            "ro": "a distinge/a judeca",
+            "ru": "различать/судить",
+            "ta": "வேறுபடுத்து/தீர்ப்பு",
+            "tl": "pagkakaiba/paghatol",
+            "ur": "تمیز کرنا/فیصلہ کرنا",
+            "vi": "phân biệt/phán xét",
+            "zh-Hans": "区分/判断",
+            "zh-Hant": "區分/判斷"
+           }
+          },
+          {
+           "surface": "ation",
+           "type": "suffix",
+           "meaning": "process of",
+           "translations": {
+            "am": "ሂደት",
+            "ar": "عملية",
+            "es": "proceso de",
+            "fa": "فرآیند",
+            "fr": "processus",
+            "hi": "प्रक्रिया",
+            "ja": "過程",
+            "ko": "과정",
+            "ml": "പ്രക്രിയ",
+            "ps": "پروسه",
+            "ro": "proces",
+            "ru": "процесс",
+            "ta": "செயல்முறை",
+            "tl": "proseso",
+            "ur": "عمل",
+            "vi": "quá trình",
+            "zh-Hans": "过程",
+            "zh-Hant": "過程"
+           }
+          }
+         ],
+         "root": "crimin",
+         "meaning": "treating people worse because of their race, religion, gender or another group they belong to.",
+         "example": "",
+         "translations": {
+          "zh-Hans": "歧视",
+          "zh-Hant": "歧視",
+          "ja": "差別",
+          "ko": "차별",
+          "vi": "phân biệt đối xử",
+          "ar": "التمييز",
+          "fa": "تبعیض",
+          "ur": "امتیازی سلوک",
+          "am": "አድልዎ",
+          "ml": "വിവേചനം",
+          "ta": "பாகுபாடு",
+          "tl": "diskriminasyon",
+          "ps": "تبعیض",
+          "ro": "discriminare",
+          "ru": "дискриминация",
+          "fr": "discrimination",
+          "hi": "भेदभाव",
+          "es": "discriminación"
+         }
+        },
+        {
+         "word": "refugee",
+         "parts": [
+          {
+           "surface": "refug",
+           "type": "root",
+           "meaning": "shelter",
+           "translations": {
+            "zh-Hans": "庇护",
+            "zh-Hant": "庇護",
+            "ja": "避難所",
+            "ko": "피난처",
+            "vi": "nơi trú ẩn",
+            "ar": "ملجأ",
+            "fa": "پناهگاه",
+            "ur": "پناہ",
+            "am": "መጠለያ",
+            "ml": "അഭയം",
+            "ta": "புகலிடம்",
+            "tl": "kanlungan",
+            "ps": "پناه",
+            "ro": "adăpost",
+            "ru": "убежище",
+            "fr": "refuge",
+            "hi": "शरण",
+            "es": "refugio"
+           }
+          },
+          {
+           "surface": "ee",
+           "type": "suffix",
+           "meaning": "person receiving the action",
+           "translations": {
+            "zh-Hans": "受事者",
+            "zh-Hant": "受事者",
+            "ja": "〜される人",
+            "ko": "받는 사람",
+            "vi": "người nhận",
+            "ar": "المتلقي",
+            "fa": "دریافت‌کننده",
+            "ur": "جس پر عمل ہو",
+            "am": "ተቀባይ",
+            "ml": "സ്വീകരിക്കുന്നയാൾ",
+            "ta": "பெறுபவர்",
+            "tl": "tumatanggap",
+            "ps": "ترلاسه کوونکی",
+            "ro": "persoana care primește",
+            "ru": "получатель действия",
+            "fr": "celui qui reçoit",
+            "hi": "जिस पर क्रिया हो",
+            "es": "quien recibe la acción"
+           }
+          }
+         ],
+         "root": "refug",
+         "meaning": "a person who has fled their country because of a well-founded fear of persecution, and cannot safely return.",
+         "example": "",
+         "translations": {
+          "zh-Hans": "难民",
+          "zh-Hant": "難民",
+          "ja": "難民",
+          "ko": "난민",
+          "vi": "người tị nạn",
+          "ar": "لاجئ",
+          "fa": "پناهنده",
+          "ur": "پناہ گزین",
+          "am": "ስደተኛ",
+          "ml": "അഭയാർത്ഥി",
+          "ta": "அகதி",
+          "tl": "takas",
+          "ps": "کډوال",
+          "ro": "refugiat",
+          "ru": "беженец",
+          "fr": "réfugié",
+          "hi": "शरणार्थी",
+          "es": "refugiado"
+         }
+        },
+        {
+         "word": "asylum seeker",
+         "parts": [
+          {
+           "surface": "seek",
+           "type": "root",
+           "meaning": "search for",
+           "translations": {
+            "zh-Hans": "寻找",
+            "zh-Hant": "尋找",
+            "ja": "探す",
+            "ko": "찾다",
+            "vi": "tìm kiếm",
+            "ar": "يبحث عن",
+            "fa": "جستجو کردن",
+            "ur": "تلاش کرنا",
+            "am": "መፈለግ",
+            "ml": "തിരയുക",
+            "ta": "தேடு",
+            "tl": "hanapin",
+            "ps": "لټول",
+            "ro": "a căuta",
+            "ru": "искать",
+            "fr": "chercher",
+            "hi": "खोजना",
+            "es": "buscar"
+           }
+          },
+          {
+           "surface": "er",
+           "type": "suffix",
+           "meaning": "one who",
+           "translations": {
+            "vi": "người",
+            "am": "ሰው",
+            "ar": "شخص",
+            "es": "persona que",
+            "fa": "شخص",
+            "fr": "personne qui",
+            "hi": "व्यक्ति जो",
+            "ja": "~する人",
+            "ko": "~하는 사람",
+            "ml": "ആൾ",
+            "ps": "هغه څوک چې",
+            "ro": "persoană care",
+            "ru": "тот, кто",
+            "ta": "செய்பவர்",
+            "tl": "taong",
+            "ur": "کرنے والا",
+            "zh-Hans": "人",
+            "zh-Hant": "人",
+            "other": "کننده"
+           }
+          }
+         ],
+         "root": "seek",
+         "meaning": "a person who has left their country and asks another country for protection, but has not yet been recognised as a refugee.",
+         "example": "",
+         "translations": {
+          "zh-Hans": "寻求庇护者",
+          "zh-Hant": "尋求庇護者",
+          "ja": "庇護申請者",
+          "ko": "망명 신청자",
+          "vi": "người xin tị nạn",
+          "ar": "طالب لجوء",
+          "fa": "پناهجو",
+          "ur": "پناہ کا متلاشی",
+          "am": "ጥገኝነት ጠያቂ",
+          "ml": "അഭയം തേടുന്നയാൾ",
+          "ta": "புகலிடம் கோருபவர்",
+          "tl": "naghahanap ng asylo",
+          "ps": "پناه غوښتونکی",
+          "ro": "solicitant de azil",
+          "ru": "лицо, ищущее убежища",
+          "fr": "demandeur d'asile",
+          "hi": "शरण चाहने वाला",
+          "es": "solicitante de asilo"
+         }
+        },
+        {
+         "word": "displacement",
+         "parts": [
+          {
+           "surface": "dis",
+           "type": "prefix",
+           "meaning": "apart / away",
+           "translations": {
+            "am": "ተለይቶ",
+            "ar": "بعيدًا/منفصل",
+            "es": "aparte/lejos",
+            "fa": "جدا",
+            "fr": "à part",
+            "hi": "अलग",
+            "ja": "離れて",
+            "ko": "떨어져",
+            "ml": "അകലെ",
+            "ps": "بېل",
+            "ro": "separat",
+            "ru": "отдельно",
+            "ta": "தனியாக",
+            "tl": "hiwalay",
+            "ur": "الگ",
+            "vi": "tách rời",
+            "zh-Hans": "分开",
+            "zh-Hant": "分開",
+            "other": "دو"
+           }
+          },
+          {
+           "surface": "place",
+           "type": "root",
+           "meaning": "put / position",
+           "translations": {
+            "zh-Hans": "放置",
+            "ja": "置く",
+            "vi": "đặt",
+            "zh-Hant": "放置",
+            "am": "ማስቀመጥ",
+            "ar": "يضع",
+            "es": "colocar",
+            "fa": "قرار دادن",
+            "fr": "placer",
+            "hi": "रखना",
+            "ko": "놓다",
+            "ml": "സ്ഥാപിക്കുക",
+            "ps": "ايښودل",
+            "ro": "a plasa",
+            "ru": "помещать",
+            "ta": "வைத்தல்",
+            "tl": "maglagay",
+            "ur": "رکھنا"
+           }
+          },
+          {
+           "surface": "ment",
+           "type": "suffix",
+           "meaning": "result of",
+           "translations": {
+            "am": "ውጤት",
+            "ar": "نتيجة",
+            "es": "resultado de",
+            "fa": "نتیجه",
+            "fr": "résultat de",
+            "hi": "परिणाम",
+            "ja": "結果",
+            "ko": "결과",
+            "ml": "ഫലം",
+            "ps": "پایله",
+            "ro": "rezultat",
+            "ru": "результат",
+            "ta": "விளைவு",
+            "tl": "resulta",
+            "ur": "نتیجہ",
+            "vi": "kết quả",
+            "zh-Hans": "结果",
+            "zh-Hant": "結果"
+           }
+          }
+         ],
+         "root": "place",
+         "meaning": "being forced to leave your home, either inside your own country or across a border.",
+         "example": "",
+         "translations": {
+          "zh-Hans": "流离失所",
+          "zh-Hant": "流離失所",
+          "ja": "強制移動",
+          "ko": "강제 이주",
+          "vi": "sự di dời cưỡng bức",
+          "ar": "التهجير",
+          "fa": "آوارگی",
+          "ur": "جبری نقل مکانی",
+          "am": "መፈናቀል",
+          "ml": "കുടിയൊഴിപ്പിക്കൽ",
+          "ta": "இடம்பெயர்த்தல்",
+          "tl": "sapilitang paglikas",
+          "ps": "بېځایه کېدل",
+          "ro": "strămutare",
+          "ru": "вынужденное перемещение",
+          "fr": "déplacement forcé",
+          "hi": "विस्थापन",
+          "es": "desplazamiento"
+         }
+        },
+        {
+         "word": "intervention",
+         "parts": [
+          {
+           "surface": "inter",
+           "type": "prefix",
+           "meaning": "between",
+           "translations": {
+            "am": "በ…መካከል",
+            "ar": "بين",
+            "es": "entre",
+            "fa": "میان",
+            "fr": "entre",
+            "hi": "बीच में",
+            "ja": "間",
+            "ko": "사이",
+            "ml": "ഇടയിൽ",
+            "ps": "ترمنځ",
+            "ro": "între",
+            "ru": "между",
+            "ta": "இடையே",
+            "tl": "pagitan",
+            "ur": "درمیان",
+            "vi": "giữa",
+            "zh-Hans": "之间",
+            "zh-Hant": "之間"
+           }
+          },
+          {
+           "surface": "vent",
+           "type": "root",
+           "meaning": "come",
+           "translations": {
+            "am": "መምጣት",
+            "ar": "مجيء",
+            "es": "venir",
+            "fa": "آمدن",
+            "fr": "venir",
+            "hi": "आना",
+            "ja": "来る",
+            "ko": "오다",
+            "ml": "വരിക",
+            "ps": "راتلل",
+            "ro": "a veni",
+            "ru": "приходить",
+            "ta": "வருதல்",
+            "tl": "dumating",
+            "ur": "آنا",
+            "vi": "đến",
+            "zh-Hans": "来",
+            "zh-Hant": "來"
+           }
+          },
+          {
+           "surface": "ion",
+           "type": "suffix",
+           "meaning": "act/process",
+           "translations": {
+            "fa": "فرایند/عمل",
+            "am": "ሂደት/ድርጊት",
+            "ar": "عملية/فعل",
+            "es": "proceso/acción",
+            "fr": "processus/action",
+            "hi": "प्रक्रिया/क्रिया",
+            "ja": "過程/作用",
+            "ko": "과정/작용",
+            "ml": "പ്രക്രിയ/പ്രവർത്തനം",
+            "ps": "بهیر/کړنه",
+            "ro": "proces/acțiune",
+            "ru": "процесс/действие",
+            "ta": "செயல்முறை/செயல்",
+            "tl": "proseso/kilos",
+            "ur": "عمل/فعل",
+            "vi": "quá trình/hành động",
+            "zh-Hans": "过程/动作",
+            "zh-Hant": "過程/動作"
+           }
+          }
+         ],
+         "root": "vent",
+         "meaning": "when outside states or organisations step into another country's affairs, sometimes with force, to change what is happening.",
+         "example": "",
+         "translations": {
+          "zh-Hans": "干预",
+          "zh-Hant": "干預",
+          "ja": "介入",
+          "ko": "개입",
+          "vi": "sự can thiệp",
+          "ar": "التدخل",
+          "fa": "مداخله",
+          "ur": "مداخلت",
+          "am": "ጣልቃ ገብነት",
+          "ml": "ഇടപെടൽ",
+          "ta": "தலையீடு",
+          "tl": "panghihimasok",
+          "ps": "مداخله",
+          "ro": "intervenție",
+          "ru": "вмешательство",
+          "fr": "intervention",
+          "hi": "हस्तक्षेप",
+          "es": "intervención"
+         }
+        },
+        {
+         "word": "mediation",
+         "parts": [
+          {
+           "surface": "medi",
+           "type": "root",
+           "meaning": "middle",
+           "translations": {
+            "am": "መካከል",
+            "ar": "وسط",
+            "es": "medio",
+            "fa": "میانه",
+            "fr": "milieu",
+            "hi": "मध्य",
+            "ja": "中間",
+            "ko": "중간",
+            "ml": "മധ്യം",
+            "ps": "منځ",
+            "ro": "mijloc",
+            "ru": "середина",
+            "ta": "நடு",
+            "tl": "gitna",
+            "ur": "درمیان",
+            "vi": "giữa",
+            "zh-Hans": "中间",
+            "zh-Hant": "中間"
+           }
+          },
+          {
+           "surface": "ation",
+           "type": "suffix",
+           "meaning": "process of",
+           "translations": {
+            "am": "ሂደት",
+            "ar": "عملية",
+            "es": "proceso de",
+            "fa": "فرآیند",
+            "fr": "processus",
+            "hi": "प्रक्रिया",
+            "ja": "過程",
+            "ko": "과정",
+            "ml": "പ്രക്രിയ",
+            "ps": "پروسه",
+            "ro": "proces",
+            "ru": "процесс",
+            "ta": "செயல்முறை",
+            "tl": "proseso",
+            "ur": "عمل",
+            "vi": "quá trình",
+            "zh-Hans": "过程",
+            "zh-Hant": "過程"
+           }
+          }
+         ],
+         "root": "medi",
+         "meaning": "help from a neutral third party who talks to both sides in a dispute to find an agreement.",
+         "example": "",
+         "translations": {
+          "zh-Hans": "调解",
+          "zh-Hant": "調解",
+          "ja": "調停",
+          "ko": "중재",
+          "vi": "hòa giải",
+          "ar": "الوساطة",
+          "fa": "میانجی‌گری",
+          "ur": "ثالثی",
+          "am": "ሽምግልና",
+          "ml": "മധ്യസ്ഥത",
+          "ta": "மத்தியஸ்தம்",
+          "tl": "pamamagitan",
+          "ps": "منځګړیتوب",
+          "ro": "mediere",
+          "ru": "посредничество",
+          "fr": "médiation",
+          "hi": "मध्यस्थता",
+          "es": "mediación"
+         }
+        },
+        {
+         "word": "peacekeeping",
+         "parts": [
+          {
+           "surface": "peace",
+           "type": "root",
+           "meaning": "peace",
+           "translations": {
+            "zh-Hans": "和平",
+            "zh-Hant": "和平",
+            "ja": "平和",
+            "ko": "평화",
+            "vi": "hòa bình",
+            "ar": "سلام",
+            "fa": "صلح",
+            "ur": "امن",
+            "am": "ሰላም",
+            "ml": "സമാധാനം",
+            "ta": "அமைதி",
+            "tl": "kapayapaan",
+            "ps": "سوله",
+            "ro": "pace",
+            "ru": "мир",
+            "fr": "paix",
+            "hi": "शांति",
+            "es": "paz"
+           }
+          },
+          {
+           "surface": "keep",
+           "type": "root",
+           "meaning": "hold/guard",
+           "translations": {
+            "zh-Hans": "持有/守卫",
+            "zh-Hant": "持有/守衛",
+            "ja": "保持する/守る",
+            "ko": "지키다/보관하다",
+            "vi": "giữ/canh gác",
+            "ar": "يحتفظ/يحرس",
+            "fa": "نگه داشتن/محافظت کردن",
+            "ur": "رکھنا/نگرانی کرنا",
+            "am": "መያዝ/መጠበቅ",
+            "ml": "സൂക്ഷിക്കുക/കാവൽ നിൽക്കുക",
+            "ta": "வைத்திருத்தல்/காவல்",
+            "tl": "hawakan/bantayan",
+            "ps": "ساتل/ساتنه",
+            "ro": "a păstra/a păzi",
+            "ru": "держать/охранять",
+            "fr": "garder/surveiller",
+            "hi": "रखना/पहरा देना",
+            "es": "guardar/vigilar"
+           }
+          },
+          {
+           "surface": "ing",
+           "type": "suffix",
+           "meaning": "action/process",
+           "translations": {
+            "am": "ተግባር",
+            "ar": "فعل",
+            "es": "el acto de",
+            "fa": "عمل",
+            "fr": "action de",
+            "hi": "क्रिया",
+            "ja": "動作",
+            "ko": "행위",
+            "ml": "പ്രവൃത്തി",
+            "ps": "کړنه",
+            "ro": "acțiunea de",
+            "ru": "действие",
+            "ta": "செயல்",
+            "tl": "kilos",
+            "ur": "فعل",
+            "vi": "hành động",
+            "zh-Hans": "行为",
+            "zh-Hant": "行為"
+           }
+          }
+         ],
+         "root": "peace",
+         "meaning": "sending international troops or police to a conflict area to protect civilians and help keep an agreed peace.",
+         "example": "",
+         "translations": {
+          "zh-Hans": "维和",
+          "zh-Hant": "維和",
+          "ja": "平和維持",
+          "ko": "평화 유지",
+          "vi": "gìn giữ hòa bình",
+          "ar": "حفظ السلام",
+          "fa": "حفظ صلح",
+          "ur": "امن برقرار رکھنا",
+          "am": "ሰላም ማስከበር",
+          "ml": "സമാധാന പരിപാലനം",
+          "ta": "அமைதி காத்தல்",
+          "tl": "pagpapanatili ng kapayapaan",
+          "ps": "سولې ساتنه",
+          "ro": "menținerea păcii",
+          "ru": "поддержание мира",
+          "fr": "maintien de la paix",
+          "hi": "शांति स्थापना",
+          "es": "mantenimiento de la paz"
+         }
+        },
+        {
+         "word": "ceasefire",
+         "parts": [
+          {
+           "surface": "cease",
+           "type": "root",
+           "meaning": "stop",
+           "translations": {
+            "zh-Hans": "停止",
+            "zh-Hant": "停止",
+            "ja": "止める",
+            "ko": "멈추다",
+            "vi": "dừng",
+            "ar": "توقف",
+            "fa": "توقف",
+            "ur": "رکنا",
+            "am": "ማቆም",
+            "ml": "നിർത്തുക",
+            "ta": "நிறுத்து",
+            "tl": "huminto",
+            "ps": "درول",
+            "ro": "a înceta",
+            "ru": "прекращать",
+            "fr": "cesser",
+            "hi": "रुकना",
+            "es": "cesar"
+           }
+          },
+          {
+           "surface": "fire",
+           "type": "root",
+           "meaning": "fire",
+           "translations": {
+            "am": "እሳት",
+            "ar": "نار",
+            "es": "fuego",
+            "fa": "آتش",
+            "fr": "feu",
+            "hi": "आग",
+            "ja": "火",
+            "ko": "불",
+            "ml": "തീ",
+            "ps": "اور",
+            "ro": "foc",
+            "ru": "огонь",
+            "ta": "தீ",
+            "tl": "apoy",
+            "ur": "آگ",
+            "vi": "lửa",
+            "zh-Hans": "火",
+            "zh-Hant": "火"
+           }
+          }
+         ],
+         "root": "cease",
+         "meaning": "an agreement between fighting sides to stop attacking each other, either for a short time or for good.",
+         "example": "",
+         "translations": {
+          "zh-Hans": "停火",
+          "zh-Hant": "停火",
+          "ja": "停戦",
+          "ko": "휴전",
+          "vi": "ngừng bắn",
+          "ar": "وقف إطلاق النار",
+          "fa": "آتش‌بس",
+          "ur": "جنگ بندی",
+          "am": "ተኩስ አቁም",
+          "ml": "വെടിനിർത്തൽ",
+          "ta": "போர்நிறுத்தம்",
+          "tl": "tigil-putukan",
+          "ps": "اور بند",
+          "ro": "încetarea focului",
+          "ru": "прекращение огня",
+          "fr": "cessez-le-feu",
+          "hi": "युद्धविराम",
+          "es": "alto el fuego"
+         }
+        },
+        {
+         "word": "self-determination",
+         "parts": [
+          {
+           "surface": "self",
+           "type": "root",
+           "meaning": "one's own",
+           "translations": {
+            "am": "የራስ",
+            "ar": "ذاتي",
+            "es": "propio",
+            "fa": "خود",
+            "fr": "propre",
+            "hi": "स्वयं",
+            "ja": "自己",
+            "ko": "자기",
+            "ml": "സ്വന്തം",
+            "ps": "ځان",
+            "ro": "propriu",
+            "ru": "свой",
+            "ta": "சொந்த",
+            "tl": "sarili",
+            "ur": "اپنا",
+            "vi": "tự",
+            "zh-Hans": "自己",
+            "zh-Hant": "自己"
+           }
+          },
+          {
+           "surface": "determin",
+           "type": "root",
+           "meaning": "decide / set limits",
+           "translations": {
+            "zh-Hans": "决定",
+            "zh-Hant": "決定",
+            "ja": "決定",
+            "ko": "결정",
+            "vi": "quyết định",
+            "ar": "تقرير",
+            "fa": "تعیین",
+            "ur": "تعین",
+            "am": "መወሰን",
+            "ml": "നിർണയിക്കുക",
+            "ta": "தீர்மானி",
+            "tl": "magpasya",
+            "ps": "ټاکل",
+            "ro": "a determina",
+            "ru": "определять",
+            "fr": "déterminer",
+            "hi": "निर्धारित करना",
+            "es": "determinar"
+           }
+          },
+          {
+           "surface": "ation",
+           "type": "suffix",
+           "meaning": "process of",
+           "translations": {
+            "am": "ሂደት",
+            "ar": "عملية",
+            "es": "proceso de",
+            "fa": "فرآیند",
+            "fr": "processus",
+            "hi": "प्रक्रिया",
+            "ja": "過程",
+            "ko": "과정",
+            "ml": "പ്രക്രിയ",
+            "ps": "پروسه",
+            "ro": "proces",
+            "ru": "процесс",
+            "ta": "செயல்முறை",
+            "tl": "proseso",
+            "ur": "عمل",
+            "vi": "quá trình",
+            "zh-Hans": "过程",
+            "zh-Hant": "過程"
+           }
+          }
+         ],
+         "root": "self",
+         "meaning": "the right of a people to choose their own government and decide their own political future.",
+         "example": "",
+         "translations": {
+          "zh-Hans": "民族自决",
+          "zh-Hant": "自決",
+          "ja": "民族自決",
+          "ko": "자결권",
+          "vi": "quyền tự quyết",
+          "ar": "تقرير المصير",
+          "fa": "حق تعیین سرنوشت",
+          "ur": "حقِ خود ارادیت",
+          "am": "ራስን በራስ የመወሰን መብት",
+          "ml": "ആത്മനിർണയാവകാശം",
+          "ta": "சுயநிர்ணயம்",
+          "tl": "sariling pagpapasya",
+          "ps": "حق خودارادیت",
+          "ro": "autodeterminare",
+          "ru": "самоопределение",
+          "fr": "autodétermination",
+          "hi": "आत्मनिर्णय",
+          "es": "autodeterminación"
+         }
+        },
+        {
+         "word": "genocide",
+         "parts": [
+          {
+           "surface": "geno",
+           "type": "root",
+           "meaning": "race/kind",
+           "translations": {
+            "zh-Hans": "种族/种类",
+            "zh-Hant": "種族/種類",
+            "ja": "人種/種類",
+            "ko": "인종/종류",
+            "vi": "chủng tộc/loại",
+            "ar": "عرق/نوع",
+            "fa": "نژاد/نوع",
+            "ur": "نسل/قسم",
+            "am": "ዘር/ዓይነት",
+            "ml": "വർഗ്ഗം/ഇനം",
+            "ta": "இனம்/வகை",
+            "tl": "lahi/uri",
+            "ps": "نژاد/ډول",
+            "ro": "rasă/tip",
+            "ru": "раса/род",
+            "fr": "race/genre",
+            "hi": "नस्ल/प्रकार",
+            "es": "raza/tipo"
+           }
+          },
+          {
+           "surface": "cide",
+           "type": "root",
+           "meaning": "kill",
+           "translations": {
+            "zh-Hans": "杀",
+            "zh-Hant": "殺",
+            "ja": "殺す",
+            "ko": "죽이다",
+            "vi": "giết",
+            "ar": "قتل",
+            "fa": "کشتن",
+            "ur": "قتل",
+            "am": "መግደል",
+            "ml": "കൊല്ലുക",
+            "ta": "கொல்லு",
+            "tl": "patayin",
+            "ps": "وژل",
+            "ro": "a ucide",
+            "ru": "убивать",
+            "fr": "tuer",
+            "hi": "मारना",
+            "es": "matar"
+           }
+          }
+         ],
+         "root": "geno",
+         "meaning": "the deliberate killing of a large number of people in order to destroy a national, ethnic, racial or religious group.",
+         "example": "",
+         "translations": {
+          "zh-Hans": "种族灭绝",
+          "zh-Hant": "種族滅絕",
+          "ja": "ジェノサイド",
+          "ko": "집단 학살",
+          "vi": "diệt chủng",
+          "ar": "الإبادة الجماعية",
+          "fa": "نسل‌کشی",
+          "ur": "نسل کشی",
+          "am": "ዘር ማጥፋት",
+          "ml": "വംശഹത്യ",
+          "ta": "இனப்படுகொலை",
+          "tl": "henosidyo",
+          "ps": "نسل وژنه",
+          "ro": "genocid",
+          "ru": "геноцид",
+          "fr": "génocide",
+          "hi": "नरसंहार",
+          "es": "genocidio"
+         }
+        },
+        {
+         "word": "terrorism",
+         "parts": [
+          {
+           "surface": "terror",
+           "type": "root",
+           "meaning": "great fear",
+           "translations": {
+            "zh-Hans": "恐怖",
+            "zh-Hant": "恐怖",
+            "ja": "恐怖",
+            "ko": "공포",
+            "vi": "nỗi kinh hoàng",
+            "ar": "رعب",
+            "fa": "وحشت",
+            "ur": "دہشت",
+            "am": "ሽብር",
+            "ml": "ഭീതി",
+            "ta": "பயங்கரம்",
+            "tl": "matinding takot",
+            "ps": "ډار",
+            "ro": "teroare",
+            "ru": "ужас",
+            "fr": "terreur",
+            "hi": "आतंक",
+            "es": "terror"
+           }
+          },
+          {
+           "surface": "ism",
+           "type": "suffix",
+           "meaning": "belief/system",
+           "translations": {
+            "am": "ስርዓት / እምነት",
+            "ar": "نظام / عقيدة",
+            "es": "sistema/creencia",
+            "fa": "نظام / عقیده",
+            "fr": "système / doctrine",
+            "hi": "प्रणाली / विचारधारा",
+            "ja": "制度・主義",
+            "ko": "제도·주의",
+            "ml": "സമ്പ്രദായം / വിശ്വാസം",
+            "ps": "نظام / عقیده",
+            "ro": "sistem / doctrină",
+            "ru": "система / учение",
+            "ta": "அமைப்பு / கொள்கை",
+            "tl": "sistema / paniniwala",
+            "ur": "نظام / عقیدہ",
+            "vi": "hệ thống / học thuyết",
+            "zh-Hans": "体系／信仰",
+            "zh-Hant": "體系／信仰"
+           }
+          }
+         ],
+         "root": "terror",
+         "meaning": "the use of violence or threats against civilians to spread fear and force a government to change its actions.",
+         "example": "",
+         "translations": {
+          "zh-Hans": "恐怖主义",
+          "zh-Hant": "恐怖主義",
+          "ja": "テロリズム",
+          "ko": "테러리즘",
+          "vi": "chủ nghĩa khủng bố",
+          "ar": "الإرهاب",
+          "fa": "تروریسم",
+          "ur": "دہشت گردی",
+          "am": "ሽብርተኝነት",
+          "ml": "ഭീകരവാദം",
+          "ta": "பயங்கரவாதம்",
+          "tl": "terorismo",
+          "ps": "ترهګري",
+          "ro": "terorism",
+          "ru": "терроризм",
+          "fr": "terrorisme",
+          "hi": "आतंकवाद",
+          "es": "terrorismo"
+         }
+        }
+       ],
+       "path": "vce/politics/unit-3-aos-2"
       },
       {
        "id": "unit-4-aos-1",
@@ -867495,6 +872075,11 @@
      "dependent variable",
      "year-7/mathematics/algebra-2",
      "able"
+    ],
+    [
+     "sustainable development",
+     "vce/politics/unit-3-aos-1",
+     "able"
     ]
    ]
   },
@@ -867947,6 +872532,16 @@
     [
      "representative proceeding / class action",
      "vce/legal-studies/unit-2-metalanguage",
+     "act"
+    ],
+    [
+     "non-state actor",
+     "vce/politics/unit-1-aos-2",
+     "act"
+    ],
+    [
+     "global actor",
+     "vce/politics/unit-1-aos-2",
      "act"
     ]
    ]
@@ -872306,6 +876901,36 @@
      "cultural assimilation",
      "year-7/humanities-civics/history-rome",
      "al"
+    ],
+    [
+     "transnational corporation",
+     "vce/politics/unit-1-aos-2",
+     "al"
+    ],
+    [
+     "regional grouping",
+     "vce/politics/unit-1-aos-2",
+     "al"
+    ],
+    [
+     "liberalism",
+     "vce/politics/unit-1-aos-2",
+     "al"
+    ],
+    [
+     "nationalism",
+     "vce/politics/unit-1-aos-2",
+     "al"
+    ],
+    [
+     "multilateral",
+     "vce/politics/unit-3-aos-1",
+     "al"
+    ],
+    [
+     "bilateral",
+     "vce/politics/unit-3-aos-1",
+     "al"
     ]
    ]
   },
@@ -875595,6 +880220,11 @@
      "Armistice",
      "year-9/humanities/wwi-set-4",
      "arm"
+    ],
+    [
+     "disarmament",
+     "vce/politics/unit-3-aos-1",
+     "arm"
     ]
    ]
   },
@@ -876500,6 +881130,11 @@
     [
      "militarisation of labour",
      "vce/history/unit-3-4-aos-2",
+     "ar"
+    ],
+    [
+     "popular sovereignty",
+     "vce/politics/unit-1-aos-1",
      "ar"
     ]
    ]
@@ -881163,6 +885798,41 @@
      "quadratic equation",
      "year-7/mathematics/y7m-extension",
      "ation"
+    ],
+    [
+     "separation of powers",
+     "vce/politics/unit-1-aos-1",
+     "ation"
+    ],
+    [
+     "transnational corporation",
+     "vce/politics/unit-1-aos-2",
+     "ation"
+    ],
+    [
+     "globalisation",
+     "vce/politics/unit-1-aos-2",
+     "ation"
+    ],
+    [
+     "mitigation",
+     "vce/politics/unit-3-aos-1",
+     "ation"
+    ],
+    [
+     "discrimination",
+     "vce/politics/unit-3-aos-2",
+     "ation"
+    ],
+    [
+     "mediation",
+     "vce/politics/unit-3-aos-2",
+     "ation"
+    ],
+    [
+     "self-determination",
+     "vce/politics/unit-3-aos-2",
+     "ation"
     ]
    ]
   },
@@ -884378,6 +889048,11 @@
      "binomial",
      "year-9/mathematics/algebra",
      "bi"
+    ],
+    [
+     "bilateral",
+     "vce/politics/unit-3-aos-1",
+     "bi"
     ]
    ]
   },
@@ -887522,6 +892197,11 @@
      "genocide",
      "year-9/humanities/holocaust-set-2",
      "cide"
+    ],
+    [
+     "genocide",
+     "vce/politics/unit-3-aos-2",
+     "cide"
     ]
    ]
   },
@@ -890464,6 +895144,11 @@
      "interconnection",
      "year-9/humanities/y9-hum-skills-concepts",
      "connect"
+    ],
+    [
+     "global interconnectedness",
+     "vce/politics/unit-1-aos-2",
+     "connect"
     ]
    ]
   },
@@ -892608,6 +897293,11 @@
      "corporate social responsibility",
      "vce/business-management/unit-3-aos-1",
      "corpor"
+    ],
+    [
+     "transnational corporation",
+     "vce/politics/unit-1-aos-2",
+     "corpor"
     ]
    ]
   },
@@ -893829,6 +898519,11 @@
     [
      "criminal law",
      "year-8/humanities/law-justice-topic-2",
+     "crimin"
+    ],
+    [
+     "discrimination",
+     "vce/politics/unit-3-aos-2",
      "crimin"
     ]
    ]
@@ -895607,6 +900302,11 @@
      "independent (politician)",
      "year-9/humanities/y9-civics-parties",
      "depend"
+    ],
+    [
+     "interdependence",
+     "vce/politics/unit-3-aos-1",
+     "depend"
     ]
    ]
   },
@@ -896967,6 +901667,11 @@
     [
      "conscription debate/referendum",
      "year-9/humanities/wwi-set-2",
+     "de"
+    ],
+    [
+     "deterrence",
+     "vce/politics/unit-3-aos-1",
      "de"
     ]
    ]
@@ -898450,6 +903155,16 @@
      "settlement discount",
      "vce/accounting/unit-2-aos-2",
      "dis"
+    ],
+    [
+     "disarmament",
+     "vce/politics/unit-3-aos-1",
+     "dis"
+    ],
+    [
+     "discrimination",
+     "vce/politics/unit-3-aos-2",
+     "dis"
     ]
    ]
   },
@@ -898501,6 +903216,11 @@
     [
      "displacement",
      "year-9/science/physics",
+     "dis"
+    ],
+    [
+     "displacement",
+     "vce/politics/unit-3-aos-2",
      "dis"
     ]
    ]
@@ -899249,6 +903969,11 @@
     [
      "gross domestic product (GDP)",
      "year-9/humanities/y9-economics-living-standards",
+     "domest"
+    ],
+    [
+     "domestic",
+     "vce/politics/unit-1-aos-1",
      "domest"
     ]
    ]
@@ -900514,6 +905239,11 @@
      "executive summary",
      "vce/business-management/unit-1-aos-3",
      "ecut"
+    ],
+    [
+     "executive",
+     "vce/politics/unit-1-aos-1",
+     "ecut"
     ]
    ]
   },
@@ -901625,6 +906355,11 @@
      "expected frequency",
      "elc/mathematics/statistics-data",
      "ed"
+    ],
+    [
+     "global interconnectedness",
+     "vce/politics/unit-1-aos-2",
+     "ed"
     ]
    ]
   },
@@ -901744,6 +906479,11 @@
     [
      "refugee",
      "year-8/humanities/changing-nations-lessons-2-1-2-3",
+     "ee"
+    ],
+    [
+     "refugee",
+     "vce/politics/unit-3-aos-2",
      "ee"
     ]
    ]
@@ -903410,6 +908150,16 @@
      "presumption of innocence",
      "year-8/humanities/law-justice-topic-3",
      "ence"
+    ],
+    [
+     "interdependence",
+     "vce/politics/unit-3-aos-1",
+     "ence"
+    ],
+    [
+     "deterrence",
+     "vce/politics/unit-3-aos-1",
+     "ence"
     ]
    ]
   },
@@ -903721,6 +908471,11 @@
     [
      "conscription debate/referendum",
      "year-9/humanities/wwi-set-2",
+     "endum"
+    ],
+    [
+     "referendum",
+     "vce/politics/unit-1-aos-1",
      "endum"
     ]
    ]
@@ -905018,6 +909773,11 @@
      "operating environment",
      "vce/business-management/unit-1-aos-2",
      "en"
+    ],
+    [
+     "enforcement",
+     "vce/politics/unit-3-aos-1",
+     "en"
     ]
    ]
   },
@@ -905224,6 +909984,11 @@
     [
      "inequality",
      "year-8/mathematics/equations-inequalities",
+     "equal"
+    ],
+    [
+     "inequality",
+     "vce/politics/unit-3-aos-1",
      "equal"
     ]
    ]
@@ -906308,6 +911073,11 @@
      "manufacturer's warranty",
      "year-8/humanities/y8-business-revision",
      "er"
+    ],
+    [
+     "asylum seeker",
+     "vce/politics/unit-3-aos-2",
+     "er"
     ]
    ]
   },
@@ -906588,6 +911358,11 @@
     [
      "appeal to financial self-interest",
      "year-10/english/y10-argument-techniques-1",
+     "est"
+    ],
+    [
+     "special interest group",
+     "vce/politics/unit-1-aos-1",
      "est"
     ]
    ]
@@ -908190,6 +912965,11 @@
     [
      "expected frequency",
      "elc/mathematics/statistics-data",
+     "ex"
+    ],
+    [
+     "executive",
+     "vce/politics/unit-1-aos-1",
      "ex"
     ]
    ]
@@ -910543,6 +915323,11 @@
      "conscription debate/referendum",
      "year-9/humanities/wwi-set-2",
      "fer"
+    ],
+    [
+     "referendum",
+     "vce/politics/unit-1-aos-1",
+     "fer"
     ]
    ]
   },
@@ -912033,6 +916818,11 @@
     [
      "unbalanced force",
      "year-9/science/forces",
+     "force"
+    ],
+    [
+     "enforcement",
+     "vce/politics/unit-3-aos-1",
      "force"
     ]
    ]
@@ -913828,6 +918618,11 @@
      "genocide",
      "year-9/humanities/holocaust-set-2",
      "geno"
+    ],
+    [
+     "genocide",
+     "vce/politics/unit-3-aos-2",
+     "geno"
     ]
    ]
   },
@@ -914170,6 +918965,21 @@
     [
      "globalisation",
      "year-9/humanities/y9-economics-systems",
+     "global"
+    ],
+    [
+     "global interconnectedness",
+     "vce/politics/unit-1-aos-2",
+     "global"
+    ],
+    [
+     "global actor",
+     "vce/politics/unit-1-aos-2",
+     "global"
+    ],
+    [
+     "globalisation",
+     "vce/politics/unit-1-aos-2",
      "global"
     ]
    ]
@@ -915447,6 +920257,16 @@
     [
      "grouping",
      "year-9/mathematics/algebra",
+     "group"
+    ],
+    [
+     "special interest group",
+     "vce/politics/unit-1-aos-1",
+     "group"
+    ],
+    [
+     "regional grouping",
+     "vce/politics/unit-1-aos-2",
      "group"
     ]
    ]
@@ -916991,6 +921811,11 @@
      "human-centred",
      "vce/visual-communication-design/unit-2-aos-3",
      "human"
+    ],
+    [
+     "humanitarian",
+     "vce/politics/unit-1-aos-2",
+     "human"
     ]
    ]
   },
@@ -917776,6 +922601,11 @@
     [
      "financial crisis",
      "elc/english/obama-the-task",
+     "ial"
+    ],
+    [
+     "judicial",
+     "vce/politics/unit-1-aos-1",
      "ial"
     ]
    ]
@@ -920343,6 +925173,11 @@
     [
      "political cartoon",
      "year-8/english/y8-issues-visuals-fake-news",
+     "ic"
+    ],
+    [
+     "domestic",
+     "vce/politics/unit-1-aos-1",
      "ic"
     ]
    ]
@@ -924054,6 +928889,21 @@
      "metallic bonding",
      "elc/science/atoms-bonding",
      "ing"
+    ],
+    [
+     "legitimising narrative",
+     "vce/politics/unit-1-aos-1",
+     "ing"
+    ],
+    [
+     "regional grouping",
+     "vce/politics/unit-1-aos-2",
+     "ing"
+    ],
+    [
+     "peacekeeping",
+     "vce/politics/unit-3-aos-2",
+     "ing"
     ]
    ]
   },
@@ -925057,6 +929907,26 @@
     [
      "conflict (internal/external)",
      "year-10/english/shawshank-film-terms",
+     "inter"
+    ],
+    [
+     "special interest group",
+     "vce/politics/unit-1-aos-1",
+     "inter"
+    ],
+    [
+     "global interconnectedness",
+     "vce/politics/unit-1-aos-2",
+     "inter"
+    ],
+    [
+     "interdependence",
+     "vce/politics/unit-3-aos-1",
+     "inter"
+    ],
+    [
+     "intervention",
+     "vce/politics/unit-3-aos-2",
      "inter"
     ]
    ]
@@ -926511,6 +931381,11 @@
     [
      "presumption of innocence",
      "year-8/humanities/law-justice-topic-3",
+     "in"
+    ],
+    [
+     "inequality",
+     "vce/politics/unit-3-aos-1",
      "in"
     ]
    ]
@@ -929902,6 +934777,21 @@
      "Kulin Nation",
      "elc/humanities/ancient-australia-dreaming",
      "ion"
+    ],
+    [
+     "coercion",
+     "vce/politics/unit-1-aos-1",
+     "ion"
+    ],
+    [
+     "persecution",
+     "vce/politics/unit-3-aos-2",
+     "ion"
+    ],
+    [
+     "intervention",
+     "vce/politics/unit-3-aos-2",
+     "ion"
     ]
    ]
   },
@@ -931669,6 +936559,16 @@
      "rationalising the denominator",
      "year-7/mathematics/y7m-surds",
      "ise"
+    ],
+    [
+     "legitimising narrative",
+     "vce/politics/unit-1-aos-1",
+     "ise"
+    ],
+    [
+     "globalisation",
+     "vce/politics/unit-1-aos-2",
+     "ise"
     ]
    ]
   },
@@ -932368,6 +937268,26 @@
     [
      "intersectional feminism",
      "year-8/english/barbie-gender-glossary",
+     "ism"
+    ],
+    [
+     "realism",
+     "vce/politics/unit-1-aos-2",
+     "ism"
+    ],
+    [
+     "liberalism",
+     "vce/politics/unit-1-aos-2",
+     "ism"
+    ],
+    [
+     "nationalism",
+     "vce/politics/unit-1-aos-2",
+     "ism"
+    ],
+    [
+     "terrorism",
+     "vce/politics/unit-3-aos-2",
      "ism"
     ]
    ]
@@ -934598,6 +939518,11 @@
      "appeal to fear/insecurity",
      "year-8/english/y8-issues-appeals",
      "ity"
+    ],
+    [
+     "inequality",
+     "vce/politics/unit-3-aos-1",
+     "ity"
     ]
    ]
   },
@@ -935952,6 +940877,21 @@
      "subjectivity / objectivity",
      "year-10/english/shawshank-theme",
      "ive"
+    ],
+    [
+     "executive",
+     "vce/politics/unit-1-aos-1",
+     "ive"
+    ],
+    [
+     "legislative",
+     "vce/politics/unit-1-aos-1",
+     "ive"
+    ],
+    [
+     "legitimising narrative",
+     "vce/politics/unit-1-aos-1",
+     "ive"
     ]
    ]
   },
@@ -936543,6 +941483,11 @@
      "judicial conservatism",
      "vce/legal-studies/unit-4-aos-1",
      "judic"
+    ],
+    [
+     "judicial",
+     "vce/politics/unit-1-aos-1",
+     "judic"
     ]
    ]
   },
@@ -936950,6 +941895,11 @@
     [
      "peacekeepers",
      "elc/humanities/hist-war",
+     "keep"
+    ],
+    [
+     "peacekeeping",
+     "vce/politics/unit-3-aos-2",
      "keep"
     ]
    ]
@@ -937605,6 +942555,16 @@
      "quadrilateral",
      "year-9/mathematics/y9m-measurement-area",
      "later"
+    ],
+    [
+     "multilateral",
+     "vce/politics/unit-3-aos-1",
+     "later"
+    ],
+    [
+     "bilateral",
+     "vce/politics/unit-3-aos-1",
+     "later"
     ]
    ]
   },
@@ -937805,6 +942765,11 @@
     [
      "linear relationship",
      "year-7/mathematics/algebra-2",
+     "lat"
+    ],
+    [
+     "legislative",
+     "vce/politics/unit-1-aos-1",
      "lat"
     ]
    ]
@@ -938192,6 +943157,11 @@
      "environmental protection legislation",
      "vce/business-management/unit-1-aos-2",
      "legis"
+    ],
+    [
+     "legislative",
+     "vce/politics/unit-1-aos-1",
+     "legis"
     ]
    ]
   },
@@ -938218,6 +943188,11 @@
     [
      "legitimacy",
      "year-8/humanities/shogunate-set-1",
+     "legitim"
+    ],
+    [
+     "legitimising narrative",
+     "vce/politics/unit-1-aos-1",
      "legitim"
     ]
    ]
@@ -938687,6 +943662,11 @@
     [
      "liberal democracy",
      "vce/politics/unit-2-aos-1",
+     "liber"
+    ],
+    [
+     "liberalism",
+     "vce/politics/unit-1-aos-2",
      "liber"
     ]
    ]
@@ -942664,6 +947644,11 @@
      "medieval justice system",
      "year-8/humanities/medieval-crime-punishment",
      "medi"
+    ],
+    [
+     "mediation",
+     "vce/politics/unit-3-aos-2",
+     "medi"
     ]
    ]
   },
@@ -944211,6 +949196,31 @@
     [
      "implementation guide",
      "year-7/mathematics/y7m-extension",
+     "ment"
+    ],
+    [
+     "social movement",
+     "vce/politics/unit-1-aos-1",
+     "ment"
+    ],
+    [
+     "sustainable development",
+     "vce/politics/unit-3-aos-1",
+     "ment"
+    ],
+    [
+     "disarmament",
+     "vce/politics/unit-3-aos-1",
+     "ment"
+    ],
+    [
+     "enforcement",
+     "vce/politics/unit-3-aos-1",
+     "ment"
+    ],
+    [
+     "displacement",
+     "vce/politics/unit-3-aos-2",
      "ment"
     ]
    ]
@@ -945775,6 +950785,11 @@
      "mitigating factor",
      "year-8/humanities/law-justice-topic-4",
      "mitig"
+    ],
+    [
+     "mitigation",
+     "vce/politics/unit-3-aos-1",
+     "mitig"
     ]
    ]
   },
@@ -946965,6 +951980,11 @@
      "popular movement",
      "vce/history/unit-3-4-aos-1",
      "move"
+    ],
+    [
+     "social movement",
+     "vce/politics/unit-1-aos-1",
+     "move"
     ]
    ]
   },
@@ -947101,6 +952121,11 @@
     [
      "multiple",
      "year-9/mathematics/y9m-foundations-factors",
+     "multi"
+    ],
+    [
+     "multilateral",
+     "vce/politics/unit-3-aos-1",
      "multi"
     ]
    ]
@@ -947583,6 +952608,21 @@
     [
      "national identity",
      "year-9/humanities/y9-civics-national-identity",
+     "nation"
+    ],
+    [
+     "nation",
+     "vce/politics/unit-1-aos-2",
+     "nation"
+    ],
+    [
+     "transnational corporation",
+     "vce/politics/unit-1-aos-2",
+     "nation"
+    ],
+    [
+     "nationalism",
+     "vce/politics/unit-1-aos-2",
      "nation"
     ]
    ]
@@ -948959,6 +953999,11 @@
     [
      "nonuniform",
      "year-9/science/physics",
+     "non"
+    ],
+    [
+     "non-state actor",
+     "vce/politics/unit-1-aos-2",
      "non"
     ]
    ]
@@ -951066,6 +956111,11 @@
      "factory system",
      "year-9/humanities/rise-of-the-factory",
      "ory"
+    ],
+    [
+     "territory",
+     "vce/politics/unit-1-aos-2",
+     "ory"
     ]
    ]
   },
@@ -951652,6 +956702,16 @@
     [
      "conversion factor",
      "year-7/mathematics/measurement",
+     "or"
+    ],
+    [
+     "non-state actor",
+     "vce/politics/unit-1-aos-2",
+     "or"
+    ],
+    [
+     "global actor",
+     "vce/politics/unit-1-aos-2",
      "or"
     ]
    ]
@@ -954786,6 +959846,11 @@
      "perfect competition",
      "vce/economics/unit-1-aos-2",
      "per"
+    ],
+    [
+     "persecution",
+     "vce/politics/unit-3-aos-2",
+     "per"
     ]
    ]
   },
@@ -957855,6 +962920,11 @@
      "population movement",
      "vce/geography/unit-4-aos-1",
      "popul"
+    ],
+    [
+     "popular sovereignty",
+     "vce/politics/unit-1-aos-1",
+     "popul"
     ]
    ]
   },
@@ -958879,6 +963949,11 @@
     [
      "power",
      "year-9/mathematics/y9m-indices-6-1",
+     "power"
+    ],
+    [
+     "separation of powers",
+     "vce/politics/unit-1-aos-1",
      "power"
     ]
    ]
@@ -963873,6 +968948,11 @@
      "regional actor",
      "vce/politics/unit-4-aos-1",
      "region"
+    ],
+    [
+     "regional grouping",
+     "vce/politics/unit-1-aos-2",
+     "region"
     ]
    ]
   },
@@ -966491,6 +971571,11 @@
      "returned serviceman",
      "year-9/humanities/wwi-set-2",
      "re"
+    ],
+    [
+     "referendum",
+     "vce/politics/unit-1-aos-1",
+     "re"
     ]
    ]
   },
@@ -968407,6 +973492,11 @@
      "persecution",
      "year-9/humanities/holocaust-set-2",
      "secut"
+    ],
+    [
+     "persecution",
+     "vce/politics/unit-3-aos-2",
+     "secut"
     ]
    ]
   },
@@ -968527,6 +973617,11 @@
     [
      "self-government",
      "year-9/humanities/making-a-nation-set-2",
+     "self"
+    ],
+    [
+     "self-determination",
+     "vce/politics/unit-3-aos-2",
      "self"
     ]
    ]
@@ -968850,6 +973945,11 @@
     [
      "separation of powers",
      "year-9/humanities/y9-civics-democracy",
+     "separ"
+    ],
+    [
+     "separation of powers",
+     "vce/politics/unit-1-aos-1",
      "separ"
     ]
    ]
@@ -971227,6 +976327,11 @@
      "biopsychosocial",
      "vce/psychology/unit-4-aos-2",
      "social"
+    ],
+    [
+     "social movement",
+     "vce/politics/unit-1-aos-1",
+     "social"
     ]
    ]
   },
@@ -972170,6 +977275,16 @@
     [
      "consumer sovereignty",
      "vce/economics/unit-1-aos-2",
+     "sovereign"
+    ],
+    [
+     "popular sovereignty",
+     "vce/politics/unit-1-aos-1",
+     "sovereign"
+    ],
+    [
+     "parliamentary sovereignty",
+     "vce/politics/unit-1-aos-1",
      "sovereign"
     ]
    ]
@@ -973703,6 +978818,11 @@
     [
      "state",
      "year-8/mathematics/y8m-command-2",
+     "state"
+    ],
+    [
+     "non-state actor",
+     "vce/politics/unit-1-aos-2",
      "state"
     ]
    ]
@@ -976223,6 +981343,11 @@
      "ecological sustainability",
      "year-9/humanities/y9-economics-food-waste",
      "sustain"
+    ],
+    [
+     "sustainable development",
+     "vce/politics/unit-3-aos-1",
+     "sustain"
     ]
    ]
   },
@@ -977596,6 +982721,11 @@
     [
      "Kulin Nations",
      "elc/humanities/hist-kulin",
+     "s"
+    ],
+    [
+     "separation of powers",
+     "vce/politics/unit-1-aos-1",
      "s"
     ]
    ]
@@ -979566,6 +984696,11 @@
      "terrain",
      "year-9/english/wilderpeople-into-the-bush",
      "terr"
+    ],
+    [
+     "territory",
+     "vce/politics/unit-1-aos-2",
+     "terr"
     ]
    ]
   },
@@ -979602,6 +984737,11 @@
     [
      "terrified",
      "year-9/english/sapphires-film-words-1",
+     "terr"
+    ],
+    [
+     "deterrence",
+     "vce/politics/unit-3-aos-1",
      "terr"
     ]
    ]
@@ -981867,6 +987007,11 @@
      "Demographic Transition Model",
      "vce/geography/unit-4-aos-1",
      "trans"
+    ],
+    [
+     "transnational corporation",
+     "vce/politics/unit-1-aos-2",
+     "trans"
     ]
    ]
   },
@@ -983315,6 +988460,16 @@
     [
      "consumer sovereignty",
      "vce/economics/unit-1-aos-2",
+     "ty"
+    ],
+    [
+     "popular sovereignty",
+     "vce/politics/unit-1-aos-1",
+     "ty"
+    ],
+    [
+     "parliamentary sovereignty",
+     "vce/politics/unit-1-aos-1",
      "ty"
     ]
    ]
@@ -986459,6 +991614,11 @@
     [
      "dependent (events)",
      "elc/mathematics/probability-basics",
+     "vent"
+    ],
+    [
+     "intervention",
+     "vce/politics/unit-3-aos-2",
      "vent"
     ]
    ]
@@ -992541,6 +997701,174 @@
      "wild"
     ]
    ]
+  },
+  "coerc|force": {
+   "surface": "coerc",
+   "meaning": "force",
+   "type": "root",
+   "words": [
+    [
+     "coercion",
+     "vce/politics/unit-1-aos-1",
+     "coerc"
+    ]
+   ]
+  },
+  "narrat|tell": {
+   "surface": "narrat",
+   "meaning": "tell",
+   "type": "root",
+   "words": [
+    [
+     "legitimising narrative",
+     "vce/politics/unit-1-aos-1",
+     "narrat"
+    ]
+   ]
+  },
+  "ness|state of": {
+   "surface": "ness",
+   "meaning": "state of",
+   "type": "suffix",
+   "words": [
+    [
+     "global interconnectedness",
+     "vce/politics/unit-1-aos-2",
+     "ness"
+    ]
+   ]
+  },
+  "real|actual": {
+   "surface": "real",
+   "meaning": "actual",
+   "type": "root",
+   "words": [
+    [
+     "realism",
+     "vce/politics/unit-1-aos-2",
+     "real"
+    ]
+   ]
+  },
+  "itarian|concerned with/believing in": {
+   "surface": "itarian",
+   "meaning": "concerned with / believing in",
+   "type": "suffix",
+   "words": [
+    [
+     "humanitarian",
+     "vce/politics/unit-1-aos-2",
+     "itarian"
+    ]
+   ]
+  },
+  "develop|grow and improve": {
+   "surface": "develop",
+   "meaning": "grow and improve",
+   "type": "root",
+   "words": [
+    [
+     "sustainable development",
+     "vce/politics/unit-3-aos-1",
+     "develop"
+    ]
+   ]
+  },
+  "refug|shelter": {
+   "surface": "refug",
+   "meaning": "shelter",
+   "type": "root",
+   "words": [
+    [
+     "refugee",
+     "vce/politics/unit-3-aos-2",
+     "refug"
+    ]
+   ]
+  },
+  "seek|search for": {
+   "surface": "seek",
+   "meaning": "search for",
+   "type": "root",
+   "words": [
+    [
+     "asylum seeker",
+     "vce/politics/unit-3-aos-2",
+     "seek"
+    ]
+   ]
+  },
+  "place|put/position": {
+   "surface": "place",
+   "meaning": "put / position",
+   "type": "root",
+   "words": [
+    [
+     "displacement",
+     "vce/politics/unit-3-aos-2",
+     "place"
+    ]
+   ]
+  },
+  "peace|peace": {
+   "surface": "peace",
+   "meaning": "peace",
+   "type": "root",
+   "words": [
+    [
+     "peacekeeping",
+     "vce/politics/unit-3-aos-2",
+     "peace"
+    ]
+   ]
+  },
+  "cease|stop": {
+   "surface": "cease",
+   "meaning": "stop",
+   "type": "root",
+   "words": [
+    [
+     "ceasefire",
+     "vce/politics/unit-3-aos-2",
+     "cease"
+    ]
+   ]
+  },
+  "fire|fire": {
+   "surface": "fire",
+   "meaning": "fire",
+   "type": "root",
+   "words": [
+    [
+     "ceasefire",
+     "vce/politics/unit-3-aos-2",
+     "fire"
+    ]
+   ]
+  },
+  "determin|decide/set limits": {
+   "surface": "determin",
+   "meaning": "decide / set limits",
+   "type": "root",
+   "words": [
+    [
+     "self-determination",
+     "vce/politics/unit-3-aos-2",
+     "determin"
+    ]
+   ]
+  },
+  "terror|great fear": {
+   "surface": "terror",
+   "meaning": "great fear",
+   "type": "root",
+   "words": [
+    [
+     "terrorism",
+     "vce/politics/unit-3-aos-2",
+     "terror"
+    ]
+   ]
   }
  },
  "morpheme_dictionary": {
@@ -993506,6 +998834,11 @@
      "dependent variable",
      "year-7/mathematics/algebra-2",
      "able"
+    ],
+    [
+     "sustainable development",
+     "vce/politics/unit-3-aos-1",
+     "able"
     ]
    ],
    "extras": [
@@ -994097,6 +999430,16 @@
     [
      "representative proceeding / class action",
      "vce/legal-studies/unit-2-metalanguage",
+     "act"
+    ],
+    [
+     "non-state actor",
+     "vce/politics/unit-1-aos-2",
+     "act"
+    ],
+    [
+     "global actor",
+     "vce/politics/unit-1-aos-2",
      "act"
     ]
    ],
@@ -999937,6 +1005280,36 @@
      "cultural assimilation",
      "year-7/humanities-civics/history-rome",
      "al"
+    ],
+    [
+     "transnational corporation",
+     "vce/politics/unit-1-aos-2",
+     "al"
+    ],
+    [
+     "regional grouping",
+     "vce/politics/unit-1-aos-2",
+     "al"
+    ],
+    [
+     "liberalism",
+     "vce/politics/unit-1-aos-2",
+     "al"
+    ],
+    [
+     "nationalism",
+     "vce/politics/unit-1-aos-2",
+     "al"
+    ],
+    [
+     "multilateral",
+     "vce/politics/unit-3-aos-1",
+     "al"
+    ],
+    [
+     "bilateral",
+     "vce/politics/unit-3-aos-1",
+     "al"
     ]
    ],
    "extras": [
@@ -1003250,6 +1008623,11 @@
      "plate armour",
      "year-8/humanities/medieval-daily-life",
      "arm"
+    ],
+    [
+     "disarmament",
+     "vce/politics/unit-3-aos-1",
+     "arm"
     ]
    ]
   },
@@ -1004305,6 +1009683,11 @@
     [
      "militarisation of labour",
      "vce/history/unit-3-4-aos-2",
+     "ar"
+    ],
+    [
+     "popular sovereignty",
+     "vce/politics/unit-1-aos-1",
      "ar"
     ]
    ],
@@ -1009182,6 +1014565,41 @@
      "quadratic equation",
      "year-7/mathematics/y7m-extension",
      "ation"
+    ],
+    [
+     "separation of powers",
+     "vce/politics/unit-1-aos-1",
+     "ation"
+    ],
+    [
+     "transnational corporation",
+     "vce/politics/unit-1-aos-2",
+     "ation"
+    ],
+    [
+     "globalisation",
+     "vce/politics/unit-1-aos-2",
+     "ation"
+    ],
+    [
+     "mitigation",
+     "vce/politics/unit-3-aos-1",
+     "ation"
+    ],
+    [
+     "discrimination",
+     "vce/politics/unit-3-aos-2",
+     "ation"
+    ],
+    [
+     "mediation",
+     "vce/politics/unit-3-aos-2",
+     "ation"
+    ],
+    [
+     "self-determination",
+     "vce/politics/unit-3-aos-2",
+     "ation"
     ]
    ],
    "extras": [
@@ -1013310,6 +1018728,11 @@
     [
      "bivariate data",
      "year-10/mathematics/y10m-statistics-bivariate",
+     "bi"
+    ],
+    [
+     "bilateral",
+     "vce/politics/unit-3-aos-1",
      "bi"
     ]
    ],
@@ -1018725,6 +1024148,11 @@
      "Cultural genocide",
      "elc/humanities/hist-dispossession",
      "cide"
+    ],
+    [
+     "genocide",
+     "vce/politics/unit-3-aos-2",
+     "cide"
     ]
    ]
   },
@@ -1021202,6 +1026630,11 @@
     [
      "interconnection",
      "year-8/humanities/y8-hum-skills-concepts",
+     "connect"
+    ],
+    [
+     "global interconnectedness",
+     "vce/politics/unit-1-aos-2",
      "connect"
     ]
    ],
@@ -1025156,6 +1030589,11 @@
      "corporate social responsibility",
      "vce/business-management/unit-3-aos-1",
      "corpor"
+    ],
+    [
+     "transnational corporation",
+     "vce/politics/unit-1-aos-2",
+     "corpor"
     ]
    ],
    "extras": [
@@ -1026377,6 +1031815,11 @@
     [
      "criminal law",
      "year-8/humanities/law-justice-topic-2",
+     "crimin"
+    ],
+    [
+     "discrimination",
+     "vce/politics/unit-3-aos-2",
      "crimin"
     ]
    ],
@@ -1029027,6 +1034470,11 @@
      "dependent/subordinate clause",
      "year-8/english/y8-literacy-sentences-clauses",
      "depend"
+    ],
+    [
+     "interdependence",
+     "vce/politics/unit-3-aos-1",
+     "depend"
     ]
    ],
    "extras": [
@@ -1030653,6 +1036101,11 @@
     [
      "Human Development Index (HDI)",
      "year-8/humanities/liveability-lessons-2-2-3-3",
+     "de"
+    ],
+    [
+     "deterrence",
+     "vce/politics/unit-3-aos-1",
      "de"
     ]
    ],
@@ -1032631,6 +1038084,21 @@
      "suspension of disbelief",
      "vce/english/memory-police-key-1",
      "dis"
+    ],
+    [
+     "disarmament",
+     "vce/politics/unit-3-aos-1",
+     "dis"
+    ],
+    [
+     "discrimination",
+     "vce/politics/unit-3-aos-2",
+     "dis"
+    ],
+    [
+     "displacement",
+     "vce/politics/unit-3-aos-2",
+     "dis"
     ]
    ],
    "extras": [
@@ -1033173,6 +1038641,11 @@
     [
      "domestic",
      "elc/humanities/hist-rpf-taken",
+     "domest"
+    ],
+    [
+     "domestic",
+     "vce/politics/unit-1-aos-1",
      "domest"
     ]
    ]
@@ -1035015,6 +1040488,11 @@
      "executive summary",
      "vce/business-management/unit-1-aos-3",
      "ecut"
+    ],
+    [
+     "executive",
+     "vce/politics/unit-1-aos-1",
+     "ecut"
     ]
    ],
    "extras": []
@@ -1036296,6 +1041774,11 @@
      "expected frequency",
      "elc/mathematics/statistics-data",
      "ed"
+    ],
+    [
+     "global interconnectedness",
+     "vce/politics/unit-1-aos-2",
+     "ed"
     ]
    ],
    "extras": []
@@ -1036339,6 +1041822,11 @@
     [
      "refugee",
      "year-8/humanities/changing-nations-lessons-2-1-2-3",
+     "ee"
+    ],
+    [
+     "refugee",
+     "vce/politics/unit-3-aos-2",
      "ee"
     ]
    ]
@@ -1038237,6 +1043725,16 @@
      "presumption of innocence",
      "year-8/humanities/law-justice-topic-3",
      "ence"
+    ],
+    [
+     "interdependence",
+     "vce/politics/unit-3-aos-1",
+     "ence"
+    ],
+    [
+     "deterrence",
+     "vce/politics/unit-3-aos-1",
+     "ence"
     ]
    ],
    "extras": [
@@ -1038540,6 +1044038,11 @@
     [
      "conscription debate/referendum",
      "year-9/humanities/wwi-set-2",
+     "endum"
+    ],
+    [
+     "referendum",
+     "vce/politics/unit-1-aos-1",
      "endum"
     ]
    ],
@@ -1040123,6 +1045626,11 @@
      "operating environment",
      "vce/business-management/unit-1-aos-2",
      "en"
+    ],
+    [
+     "enforcement",
+     "vce/politics/unit-3-aos-1",
+     "en"
     ]
    ],
    "extras": [
@@ -1040762,6 +1046270,11 @@
      "quadratic equation",
      "year-7/mathematics/y7m-extension",
      "equ"
+    ],
+    [
+     "inequality",
+     "vce/politics/unit-3-aos-1",
+     "equal"
     ]
    ],
    "extras": [
@@ -1041736,6 +1047249,11 @@
      "manufacturer's warranty",
      "year-8/humanities/y8-business-revision",
      "er"
+    ],
+    [
+     "asylum seeker",
+     "vce/politics/unit-3-aos-2",
+     "er"
     ]
    ],
    "extras": [
@@ -1042031,6 +1047549,11 @@
     [
      "appeal to financial self-interest",
      "year-10/english/y10-argument-techniques-1",
+     "est"
+    ],
+    [
+     "special interest group",
+     "vce/politics/unit-1-aos-1",
      "est"
     ]
    ]
@@ -1044702,6 +1050225,11 @@
      "expected frequency",
      "elc/mathematics/statistics-data",
      "ex"
+    ],
+    [
+     "executive",
+     "vce/politics/unit-1-aos-1",
+     "ex"
     ]
    ],
    "extras": [
@@ -1047225,6 +1052753,16 @@
      "linear relationship",
      "year-7/mathematics/algebra-2",
      "lat"
+    ],
+    [
+     "legislative",
+     "vce/politics/unit-1-aos-1",
+     "lat"
+    ],
+    [
+     "referendum",
+     "vce/politics/unit-1-aos-1",
+     "fer"
     ]
    ],
    "extras": [
@@ -1047980,6 +1053518,11 @@
     [
      "bushfire / wildfire",
      "elc/science/ecosystems",
+     "fire"
+    ],
+    [
+     "ceasefire",
+     "vce/politics/unit-3-aos-2",
      "fire"
     ]
    ]
@@ -1049233,6 +1054776,11 @@
     [
      "enforce",
      "elc/humanities/hist-federation",
+     "force"
+    ],
+    [
+     "enforcement",
+     "vce/politics/unit-3-aos-1",
      "force"
     ]
    ]
@@ -1051927,6 +1057475,11 @@
      "Cultural genocide",
      "elc/humanities/hist-dispossession",
      "geno"
+    ],
+    [
+     "genocide",
+     "vce/politics/unit-3-aos-2",
+     "geno"
     ]
    ]
   },
@@ -1052567,6 +1058120,21 @@
     [
      "globalisation",
      "year-9/humanities/interconnection-what-is",
+     "global"
+    ],
+    [
+     "global interconnectedness",
+     "vce/politics/unit-1-aos-2",
+     "global"
+    ],
+    [
+     "global actor",
+     "vce/politics/unit-1-aos-2",
+     "global"
+    ],
+    [
+     "globalisation",
+     "vce/politics/unit-1-aos-2",
      "global"
     ]
    ],
@@ -1054399,6 +1059967,16 @@
     [
      "language group",
      "elc/humanities/ancient-australia-country",
+     "group"
+    ],
+    [
+     "special interest group",
+     "vce/politics/unit-1-aos-1",
+     "group"
+    ],
+    [
+     "regional grouping",
+     "vce/politics/unit-1-aos-2",
      "group"
     ]
    ],
@@ -1056995,6 +1062573,11 @@
      "human-centred",
      "vce/visual-communication-design/unit-2-aos-3",
      "human"
+    ],
+    [
+     "humanitarian",
+     "vce/politics/unit-1-aos-2",
+     "human"
     ]
    ],
    "extras": []
@@ -1057976,6 +1063559,11 @@
     [
      "financial crisis",
      "elc/english/obama-the-task",
+     "ial"
+    ],
+    [
+     "judicial",
+     "vce/politics/unit-1-aos-1",
      "ial"
     ]
    ],
@@ -1060795,6 +1066383,11 @@
      "historical significance",
      "year-8/humanities/shogun",
      "ical"
+    ],
+    [
+     "domestic",
+     "vce/politics/unit-1-aos-1",
+     "ic"
     ]
    ],
    "extras": [
@@ -1064775,6 +1070368,21 @@
      "metallic bonding",
      "elc/science/atoms-bonding",
      "ing"
+    ],
+    [
+     "legitimising narrative",
+     "vce/politics/unit-1-aos-1",
+     "ing"
+    ],
+    [
+     "regional grouping",
+     "vce/politics/unit-1-aos-2",
+     "ing"
+    ],
+    [
+     "peacekeeping",
+     "vce/politics/unit-3-aos-2",
+     "ing"
     ]
    ],
    "extras": []
@@ -1065823,6 +1071431,26 @@
     [
      "conflict (internal/external)",
      "year-10/english/shawshank-film-terms",
+     "inter"
+    ],
+    [
+     "special interest group",
+     "vce/politics/unit-1-aos-1",
+     "inter"
+    ],
+    [
+     "global interconnectedness",
+     "vce/politics/unit-1-aos-2",
+     "inter"
+    ],
+    [
+     "interdependence",
+     "vce/politics/unit-3-aos-1",
+     "inter"
+    ],
+    [
+     "intervention",
+     "vce/politics/unit-3-aos-2",
      "inter"
     ]
    ],
@@ -1068030,6 +1073658,11 @@
     [
      "presumption of innocence",
      "year-8/humanities/law-justice-topic-3",
+     "in"
+    ],
+    [
+     "inequality",
+     "vce/politics/unit-3-aos-1",
      "in"
     ]
    ],
@@ -1072323,6 +1077956,21 @@
      "Kulin Nation",
      "elc/humanities/ancient-australia-dreaming",
      "ion"
+    ],
+    [
+     "coercion",
+     "vce/politics/unit-1-aos-1",
+     "ion"
+    ],
+    [
+     "persecution",
+     "vce/politics/unit-3-aos-2",
+     "ion"
+    ],
+    [
+     "intervention",
+     "vce/politics/unit-3-aos-2",
+     "ion"
     ]
    ],
    "extras": [
@@ -1073531,6 +1079179,16 @@
      "rationalising the denominator",
      "year-7/mathematics/y7m-surds",
      "ise"
+    ],
+    [
+     "legitimising narrative",
+     "vce/politics/unit-1-aos-1",
+     "ise"
+    ],
+    [
+     "globalisation",
+     "vce/politics/unit-1-aos-2",
+     "ise"
     ]
    ],
    "extras": [
@@ -1074377,6 +1080035,26 @@
     [
      "intersectional feminism",
      "year-8/english/barbie-gender-glossary",
+     "ism"
+    ],
+    [
+     "realism",
+     "vce/politics/unit-1-aos-2",
+     "ism"
+    ],
+    [
+     "liberalism",
+     "vce/politics/unit-1-aos-2",
+     "ism"
+    ],
+    [
+     "nationalism",
+     "vce/politics/unit-1-aos-2",
+     "ism"
+    ],
+    [
+     "terrorism",
+     "vce/politics/unit-3-aos-2",
      "ism"
     ]
    ],
@@ -1075351,6 +1081029,11 @@
     [
      "totalitarianism",
      "year-9/humanities/holocaust-set-1",
+     "itarian"
+    ],
+    [
+     "humanitarian",
+     "vce/politics/unit-1-aos-2",
      "itarian"
     ]
    ],
@@ -1077200,6 +1082883,11 @@
      "appeal to fear/insecurity",
      "year-8/english/y8-issues-appeals",
      "ity"
+    ],
+    [
+     "inequality",
+     "vce/politics/unit-3-aos-1",
+     "ity"
     ]
    ],
    "extras": [
@@ -1078477,6 +1084165,21 @@
      "subjectivity / objectivity",
      "year-10/english/shawshank-theme",
      "ive"
+    ],
+    [
+     "executive",
+     "vce/politics/unit-1-aos-1",
+     "ive"
+    ],
+    [
+     "legislative",
+     "vce/politics/unit-1-aos-1",
+     "ive"
+    ],
+    [
+     "legitimising narrative",
+     "vce/politics/unit-1-aos-1",
+     "ive"
     ]
    ],
    "extras": [
@@ -1079334,6 +1085037,11 @@
      "judicial conservatism",
      "vce/legal-studies/unit-4-aos-1",
      "judic"
+    ],
+    [
+     "judicial",
+     "vce/politics/unit-1-aos-1",
+     "judic"
     ]
    ],
    "extras": []
@@ -1079838,6 +1085546,11 @@
     [
      "peacekeepers",
      "elc/humanities/hist-war",
+     "keep"
+    ],
+    [
+     "peacekeeping",
+     "vce/politics/unit-3-aos-2",
      "keep"
     ]
    ]
@@ -1080816,6 +1086529,16 @@
      "quadrilateral",
      "year-7/mathematics/y7m-2d-space-shapes",
      "later"
+    ],
+    [
+     "multilateral",
+     "vce/politics/unit-3-aos-1",
+     "later"
+    ],
+    [
+     "bilateral",
+     "vce/politics/unit-3-aos-1",
+     "later"
     ]
    ],
    "extras": [
@@ -1081460,6 +1087183,11 @@
      "environmental protection legislation",
      "vce/business-management/unit-1-aos-2",
      "legis"
+    ],
+    [
+     "legislative",
+     "vce/politics/unit-1-aos-1",
+     "legis"
     ]
    ],
    "extras": [
@@ -1081501,6 +1087229,11 @@
     [
      "legitimacy",
      "year-8/humanities/shogunate-set-1",
+     "legitim"
+    ],
+    [
+     "legitimising narrative",
+     "vce/politics/unit-1-aos-1",
      "legitim"
     ]
    ],
@@ -1082214,6 +1087947,11 @@
     [
      "liberal democracy",
      "vce/politics/unit-2-aos-1",
+     "liber"
+    ],
+    [
+     "liberalism",
+     "vce/politics/unit-1-aos-2",
      "liber"
     ]
    ],
@@ -1087840,6 +1093578,11 @@
      "medieval justice system",
      "year-8/humanities/medieval-crime-punishment",
      "medi"
+    ],
+    [
+     "mediation",
+     "vce/politics/unit-3-aos-2",
+     "medi"
     ]
    ],
    "extras": [
@@ -1089820,6 +1095563,31 @@
      "implementation guide",
      "year-7/mathematics/y7m-extension",
      "ment"
+    ],
+    [
+     "social movement",
+     "vce/politics/unit-1-aos-1",
+     "ment"
+    ],
+    [
+     "sustainable development",
+     "vce/politics/unit-3-aos-1",
+     "ment"
+    ],
+    [
+     "disarmament",
+     "vce/politics/unit-3-aos-1",
+     "ment"
+    ],
+    [
+     "enforcement",
+     "vce/politics/unit-3-aos-1",
+     "ment"
+    ],
+    [
+     "displacement",
+     "vce/politics/unit-3-aos-2",
+     "ment"
     ]
    ],
    "extras": [
@@ -1091373,6 +1097141,11 @@
     [
      "mitigating factor",
      "year-8/humanities/law-justice-topic-4",
+     "mitig"
+    ],
+    [
+     "mitigation",
+     "vce/politics/unit-3-aos-1",
      "mitig"
     ]
    ],
@@ -1093005,6 +1098778,11 @@
      "popular movement",
      "vce/history/unit-3-4-aos-1",
      "move"
+    ],
+    [
+     "social movement",
+     "vce/politics/unit-1-aos-1",
+     "move"
     ]
    ],
    "extras": [
@@ -1093258,6 +1099036,11 @@
     [
      "cross-multiply",
      "year-7/mathematics/y7m-fraction-operations",
+     "multi"
+    ],
+    [
+     "multilateral",
+     "vce/politics/unit-3-aos-1",
      "multi"
     ]
    ],
@@ -1093852,6 +1099635,11 @@
      "narrative structure",
      "year-8/english/y8-telling-stories-gothic",
      "narr"
+    ],
+    [
+     "legitimising narrative",
+     "vce/politics/unit-1-aos-1",
+     "narrat"
     ]
    ],
    "extras": [
@@ -1093984,6 +1099772,21 @@
     [
      "national",
      "elc/humanities/hist-federation",
+     "nation"
+    ],
+    [
+     "nation",
+     "vce/politics/unit-1-aos-2",
+     "nation"
+    ],
+    [
+     "transnational corporation",
+     "vce/politics/unit-1-aos-2",
+     "nation"
+    ],
+    [
+     "nationalism",
+     "vce/politics/unit-1-aos-2",
      "nation"
     ]
    ],
@@ -1094795,6 +1100598,11 @@
     [
      "competition (business)",
      "year-8/humanities/y8-business-week-6",
+     "ness"
+    ],
+    [
+     "global interconnectedness",
+     "vce/politics/unit-1-aos-2",
      "ness"
     ]
    ],
@@ -1095950,6 +1101758,11 @@
     [
      "charity / non-profit",
      "year-8/humanities/y8-business-week-5",
+     "non"
+    ],
+    [
+     "non-state actor",
+     "vce/politics/unit-1-aos-2",
      "non"
     ]
    ],
@@ -1098833,6 +1104646,11 @@
      "factory act",
      "year-9/humanities/indrev-set-3",
      "ory"
+    ],
+    [
+     "territory",
+     "vce/politics/unit-1-aos-2",
+     "ory"
     ]
    ]
   },
@@ -1099572,6 +1105390,16 @@
     [
      "conversion factor",
      "year-7/mathematics/measurement",
+     "or"
+    ],
+    [
+     "non-state actor",
+     "vce/politics/unit-1-aos-2",
+     "or"
+    ],
+    [
+     "global actor",
+     "vce/politics/unit-1-aos-2",
      "or"
     ]
    ],
@@ -1104339,6 +1110167,11 @@
      "performance descriptor",
      "vce/english/u34-course-assessment",
      "per"
+    ],
+    [
+     "persecution",
+     "vce/politics/unit-3-aos-2",
+     "per"
     ]
    ],
    "extras": [
@@ -1105703,6 +1111536,11 @@
     [
      "Displacement",
      "elc/humanities/hist-dispossession",
+     "place"
+    ],
+    [
+     "displacement",
+     "vce/politics/unit-3-aos-2",
      "place"
     ]
    ],
@@ -1108591,6 +1114429,11 @@
      "population movement",
      "vce/geography/unit-4-aos-1",
      "popul"
+    ],
+    [
+     "popular sovereignty",
+     "vce/politics/unit-1-aos-1",
+     "popul"
     ]
    ],
    "extras": [
@@ -1109311,6 +1115154,11 @@
     [
      "power",
      "year-7/mathematics/y7m-everyday-1",
+     "power"
+    ],
+    [
+     "separation of powers",
+     "vce/politics/unit-1-aos-1",
      "power"
     ]
    ]
@@ -1115297,6 +1121145,11 @@
      "realise",
      "vce/media/unit-4-aos-1",
      "real"
+    ],
+    [
+     "realism",
+     "vce/politics/unit-1-aos-2",
+     "real"
     ]
    ],
    "extras": []
@@ -1115750,6 +1121603,11 @@
     [
      "regional actor",
      "vce/politics/unit-4-aos-1",
+     "region"
+    ],
+    [
+     "regional grouping",
+     "vce/politics/unit-1-aos-2",
      "region"
     ]
    ],
@@ -1118698,6 +1124556,11 @@
     [
      "returned serviceman",
      "year-9/humanities/wwi-set-2",
+     "re"
+    ],
+    [
+     "referendum",
+     "vce/politics/unit-1-aos-1",
      "re"
     ]
    ],
@@ -1121797,6 +1127660,11 @@
      "prosecute",
      "year-8/humanities/law-justice-topic-2",
      "secut"
+    ],
+    [
+     "persecution",
+     "vce/politics/unit-3-aos-2",
+     "secut"
     ]
    ]
   },
@@ -1121856,6 +1127724,11 @@
     [
      "asylum seeker",
      "year-7/english/bone-sparrow",
+     "seek"
+    ],
+    [
+     "asylum seeker",
+     "vce/politics/unit-3-aos-2",
      "seek"
     ]
    ]
@@ -1121918,6 +1127791,11 @@
     [
      "self-defence",
      "elc/english/gun-control-rights",
+     "self"
+    ],
+    [
+     "self-determination",
+     "vce/politics/unit-3-aos-2",
      "self"
     ]
    ],
@@ -1122482,6 +1128360,11 @@
     [
      "separation of powers",
      "year-9/humanities/y9-civics-democracy",
+     "separ"
+    ],
+    [
+     "separation of powers",
+     "vce/politics/unit-1-aos-1",
      "separ"
     ]
    ],
@@ -1125724,6 +1131607,11 @@
      "socialisation",
      "vce/literature/poetry-u12-show-me-a-girl-at-five",
      "social"
+    ],
+    [
+     "social movement",
+     "vce/politics/unit-1-aos-1",
+     "social"
     ]
    ],
    "extras": []
@@ -1126941,6 +1132829,16 @@
     [
      "consumer sovereignty",
      "vce/economics/unit-1-aos-2",
+     "sovereign"
+    ],
+    [
+     "popular sovereignty",
+     "vce/politics/unit-1-aos-1",
+     "sovereign"
+    ],
+    [
+     "parliamentary sovereignty",
+     "vce/politics/unit-1-aos-1",
      "sovereign"
     ]
    ],
@@ -1128912,6 +1134810,11 @@
     [
      "city-state",
      "year-8/humanities/renaissance-1",
+     "state"
+    ],
+    [
+     "non-state actor",
+     "vce/politics/unit-1-aos-2",
      "state"
     ]
    ]
@@ -1132884,6 +1138787,11 @@
      "ecological sustainability",
      "year-9/humanities/y9-economics-food-waste",
      "sustain"
+    ],
+    [
+     "sustainable development",
+     "vce/politics/unit-3-aos-1",
+     "sustain"
     ]
    ],
    "extras": []
@@ -1134251,6 +1140159,11 @@
     [
      "Kulin Nations",
      "elc/humanities/hist-kulin",
+     "s"
+    ],
+    [
+     "separation of powers",
+     "vce/politics/unit-1-aos-1",
      "s"
     ]
    ],
@@ -1136811,6 +1142724,11 @@
      "Terra nullius",
      "elc/humanities/hist-land",
      "terra"
+    ],
+    [
+     "territory",
+     "vce/politics/unit-1-aos-2",
+     "terr"
     ]
    ],
    "origin": "Latin terra",
@@ -1136859,6 +1142777,11 @@
     [
      "terrified",
      "elc/humanities/hist-everyday-feelings",
+     "terr"
+    ],
+    [
+     "deterrence",
+     "vce/politics/unit-3-aos-1",
      "terr"
     ]
    ],
@@ -1140225,6 +1146148,11 @@
      "Demographic Transition Model",
      "vce/geography/unit-4-aos-1",
      "trans"
+    ],
+    [
+     "transnational corporation",
+     "vce/politics/unit-1-aos-2",
+     "trans"
     ]
    ],
    "extras": [
@@ -1142185,6 +1148113,16 @@
     [
      "associative property",
      "year-7/mathematics/number-sense",
+     "ty"
+    ],
+    [
+     "popular sovereignty",
+     "vce/politics/unit-1-aos-1",
+     "ty"
+    ],
+    [
+     "parliamentary sovereignty",
+     "vce/politics/unit-1-aos-1",
      "ty"
     ]
    ],
@@ -1146407,6 +1152345,11 @@
     [
      "dependent (events)",
      "elc/mathematics/probability-basics",
+     "vent"
+    ],
+    [
+     "intervention",
+     "vce/politics/unit-3-aos-2",
      "vent"
     ]
    ],
@@ -1153616,6 +1159559,125 @@
      "bushfire / wildfire",
      "elc/science/ecosystems",
      "wild"
+    ]
+   ],
+   "extras": []
+  },
+  "coerc|force": {
+   "surface": "coerc",
+   "variants": [
+    "coerc"
+   ],
+   "type": "root",
+   "gloss": "force",
+   "aka": [],
+   "words": [
+    [
+     "coercion",
+     "vce/politics/unit-1-aos-1",
+     "coerc"
+    ]
+   ],
+   "extras": []
+  },
+  "develop|grow and improve": {
+   "surface": "develop",
+   "variants": [
+    "develop"
+   ],
+   "type": "root",
+   "gloss": "grow and improve",
+   "aka": [],
+   "words": [
+    [
+     "sustainable development",
+     "vce/politics/unit-3-aos-1",
+     "develop"
+    ]
+   ],
+   "extras": []
+  },
+  "refug|shelter": {
+   "surface": "refug",
+   "variants": [
+    "refug"
+   ],
+   "type": "root",
+   "gloss": "shelter",
+   "aka": [],
+   "words": [
+    [
+     "refugee",
+     "vce/politics/unit-3-aos-2",
+     "refug"
+    ]
+   ],
+   "extras": []
+  },
+  "peace|peace": {
+   "surface": "peace",
+   "variants": [
+    "peace"
+   ],
+   "type": "root",
+   "gloss": "peace",
+   "aka": [],
+   "words": [
+    [
+     "peacekeeping",
+     "vce/politics/unit-3-aos-2",
+     "peace"
+    ]
+   ],
+   "extras": []
+  },
+  "cease|stop": {
+   "surface": "cease",
+   "variants": [
+    "cease"
+   ],
+   "type": "root",
+   "gloss": "stop",
+   "aka": [],
+   "words": [
+    [
+     "ceasefire",
+     "vce/politics/unit-3-aos-2",
+     "cease"
+    ]
+   ],
+   "extras": []
+  },
+  "determin|decide / set limits": {
+   "surface": "determin",
+   "variants": [
+    "determin"
+   ],
+   "type": "root",
+   "gloss": "decide / set limits",
+   "aka": [],
+   "words": [
+    [
+     "self-determination",
+     "vce/politics/unit-3-aos-2",
+     "determin"
+    ]
+   ],
+   "extras": []
+  },
+  "terror|great fear": {
+   "surface": "terror",
+   "variants": [
+    "terror"
+   ],
+   "type": "root",
+   "gloss": "great fear",
+   "aka": [],
+   "words": [
+    [
+     "terrorism",
+     "vce/politics/unit-3-aos-2",
+     "terror"
     ]
    ],
    "extras": []
