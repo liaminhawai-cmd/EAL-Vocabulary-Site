@@ -3689,6 +3689,13 @@ async function boot() {
     const response = await fetch(VOCAB_URL);
     if (!response.ok) throw new Error(`Vocabulary request failed (${response.status})`);
     DATA = await response.json();
+    // Units that absorbed other word lists name the old paths in `aliases`;
+    // saved words on those paths move to the surviving unit (see store.js).
+    const aliasMap = {};
+    for (const lv of DATA.levels) for (const sj of lv.subjects) for (const u of sj.units) {
+      for (const a of (u.aliases || [])) aliasMap[a] = u.path;
+    }
+    store.setPathAliases(aliasMap);
     // English only sits at the top of every language picker (see EN_ONLY).
     if (Array.isArray(DATA.languages) && !DATA.languages.some((l) => l.code === EN_ONLY)) DATA.languages.unshift(EN_ONLY_OPTION);
   } catch (error) {

@@ -27,13 +27,61 @@ function load() {
   if (!state.collection) state.collection = {};
   if (!state.log) state.log = [];
   if (!state.prefs) state.prefs = {};
+  if (migratePaths()) persist();
 }
 
-function save() {
+function persist() {
   try {
     localStorage.setItem(lsKey(), JSON.stringify(state));
   } catch (_) {}
+}
+
+function save() {
+  persist();
   emit();
+}
+
+// --- unit paths that were merged into another unit --------------------------
+// When word lists of one Area of Study were merged into a single unit, the
+// survivor lists the old paths in `aliases` (data/vocab.json). Saved words are
+// keyed `path::word`, so each one is moved to the surviving path. Running it
+// again changes nothing, because nothing matches once it has moved. If the
+// same word ends up under both keys, the more advanced copy is kept.
+let pathAliases = {};
+
+export function setPathAliases(map) {
+  pathAliases = map || {};
+  if (migratePaths()) save();
+}
+
+function migratePaths() {
+  if (!Object.keys(pathAliases).length) return false;
+  let changed = false;
+  const better = (a, b) => (b.mastered ? 1 : 0) - (a.mastered ? 1 : 0)
+    || (b.box || 1) - (a.box || 1) || (b.reps || 0) - (a.reps || 0);
+  for (const [key, item] of Object.entries(state.collection)) {
+    const path = item.path || key.split('::')[0];
+    const to = pathAliases[path];
+    if (!to) continue;
+    const newKey = wordKey(to, item.word);
+    const there = state.collection[newKey];
+    const moved = { ...item, key: newKey, path: to };
+    if (there) {
+      const keep = better(there, moved) <= 0 ? there : moved;
+      state.collection[newKey] = { ...keep, key: newKey, path: to,
+        addedAt: [there.addedAt, item.addedAt].filter(Boolean).sort()[0] || keep.addedAt };
+    } else {
+      state.collection[newKey] = moved;
+    }
+    delete state.collection[key];
+    changed = true;
+  }
+  for (const ev of state.log) {
+    if (ev.subject && pathAliases[ev.subject]) { ev.subject = pathAliases[ev.subject]; changed = true; }
+    const [kp, ...kw] = String(ev.key || '').split('::');
+    if (kw.length && pathAliases[kp]) { ev.key = `${pathAliases[kp]}::${kw.join('::')}`; changed = true; }
+  }
+  return changed;
 }
 
 function emit() {
