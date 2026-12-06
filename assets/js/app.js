@@ -1585,7 +1585,7 @@ function renderBuildBoard({ levelId, subjectId, unitId }) {
     // translation but no English definition, so the translation IS the prompt).
     const tr = transNodes(b.w.translations, wordLangs());
     return h('div', { class: `board-row board-row-reveal ${b.wrong ? 'wrong' : ''}` },
-      h('div', { class: 'board-def' }, b.w.meaning || '',
+      h('div', { class: 'board-def' }, maskWordIn(b.w.meaning || '', b.w.word),
         tr && h('div', { class: 'board-trans wtr' }, tr),
         h('div', { class: 'muted small' }, 'Which word is this?')),
       h('div', { class: 'check-opts' }, ...shown.map((o) => h('button', {
@@ -1638,7 +1638,8 @@ function renderBuildBoard({ levelId, subjectId, unitId }) {
       return h('div', { class: `board-row ${b.wrong ? 'wrong' : ''} ${st.held ? 'targetable' : ''}`,
         ondragover: (e) => e.preventDefault(),
         ondrop: (e) => { e.preventDefault(); dropOnRow(i, e.dataTransfer.getData('text/plain')); } },
-        h('div', { class: 'board-def' }, b.w.meaning || '',
+        // The meaning is the clue to build from, so blank the word out of it.
+        h('div', { class: 'board-def' }, maskWordIn(b.w.meaning || '', b.w.word),
           tr && h('div', { class: 'board-trans wtr' }, tr)),
         h('div', { class: 'board-slots' }, ...b.slots.map((s, k) => {
           const p = b.w.parts[k];
