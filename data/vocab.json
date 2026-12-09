@@ -559905,6 +559905,4061 @@
        "path": "year-10/eal/eal-narrative"
       }
      ]
+    },
+    {
+     "id": "work-life-education",
+     "name": "Work & Life Education",
+     "subtitle": "Sleep, Wear it Purple, managing stress, study smarter",
+     "morphemes": {
+      "prefixes": [
+       {
+        "morpheme": "a",
+        "meaning": "not/without",
+        "examples": [
+         "asexual",
+         "aromantic"
+        ]
+       },
+       {
+        "morpheme": "ac",
+        "meaning": "toward",
+        "examples": [
+         "acceptance"
+        ]
+       },
+       {
+        "morpheme": "ad",
+        "meaning": "toward",
+        "examples": [
+         "adolescence",
+         "adrenaline"
+        ]
+       },
+       {
+        "morpheme": "bi",
+        "meaning": "two",
+        "examples": [
+         "bisexual"
+        ]
+       },
+       {
+        "morpheme": "circa",
+        "meaning": "around / about",
+        "examples": [
+         "circadian"
+        ]
+       },
+       {
+        "morpheme": "cis",
+        "meaning": "on this side",
+        "examples": [
+         "cisgender"
+        ]
+       },
+       {
+        "morpheme": "con",
+        "meaning": "together",
+        "examples": [
+         "consolidation",
+         "consolidate"
+        ]
+       },
+       {
+        "morpheme": "de",
+        "meaning": "down/away",
+        "examples": [
+         "deprivation"
+        ]
+       },
+       {
+        "morpheme": "de",
+        "meaning": "undo, reverse",
+        "examples": [
+         "decriminalise"
+        ]
+       },
+       {
+        "morpheme": "e",
+        "meaning": "out",
+        "examples": [
+         "elaborate"
+        ]
+       },
+       {
+        "morpheme": "hetero",
+        "meaning": "different",
+        "examples": [
+         "heterosexual"
+        ]
+       },
+       {
+        "morpheme": "homeo",
+        "meaning": "same / constant",
+        "examples": [
+         "homeostasis"
+        ]
+       },
+       {
+        "morpheme": "homo",
+        "meaning": "same",
+        "examples": [
+         "homophobia"
+        ]
+       },
+       {
+        "morpheme": "im",
+        "meaning": "not",
+        "examples": [
+         "immune"
+        ]
+       },
+       {
+        "morpheme": "in",
+        "meaning": "not",
+        "examples": [
+         "insomnia"
+        ]
+       },
+       {
+        "morpheme": "inter",
+        "meaning": "between",
+        "examples": [
+         "intersex",
+         "interleave"
+        ]
+       },
+       {
+        "morpheme": "meta",
+        "meaning": "about/beyond",
+        "examples": [
+         "metacognition"
+        ]
+       },
+       {
+        "morpheme": "pan",
+        "meaning": "all",
+        "examples": [
+         "pansexual"
+        ]
+       },
+       {
+        "morpheme": "per",
+        "meaning": "through",
+        "examples": [
+         "perspective"
+        ]
+       },
+       {
+        "morpheme": "pro",
+        "meaning": "forward",
+        "examples": [
+         "procrastinate"
+        ]
+       },
+       {
+        "morpheme": "re",
+        "meaning": "again",
+        "examples": [
+         "restorative",
+         "retrieve"
+        ]
+       },
+       {
+        "morpheme": "re",
+        "meaning": "back",
+        "examples": [
+         "resilience",
+         "retention"
+        ]
+       },
+       {
+        "morpheme": "sym",
+        "meaning": "together",
+        "examples": [
+         "symptom"
+        ]
+       },
+       {
+        "morpheme": "syn",
+        "meaning": "together",
+        "examples": [
+         "synchronise"
+        ]
+       },
+       {
+        "morpheme": "trans",
+        "meaning": "across",
+        "examples": [
+         "transgender"
+        ]
+       }
+      ],
+      "roots": [
+       {
+        "morpheme": "cardio",
+        "meaning": "heart",
+        "examples": [
+         "cardiovascular"
+        ]
+       },
+       {
+        "morpheme": "cept",
+        "meaning": "take/seize",
+        "examples": [
+         "acceptance"
+        ]
+       },
+       {
+        "morpheme": "chron",
+        "meaning": "time",
+        "examples": [
+         "synchronise",
+         "chronic"
+        ]
+       },
+       {
+        "morpheme": "chrono",
+        "meaning": "time",
+        "examples": [
+         "chronotype"
+        ]
+       },
+       {
+        "morpheme": "cogn",
+        "meaning": "know",
+        "examples": [
+         "metacognition"
+        ]
+       },
+       {
+        "morpheme": "crastin",
+        "meaning": "tomorrow",
+        "examples": [
+         "procrastinate"
+        ]
+       },
+       {
+        "morpheme": "crimin",
+        "meaning": "crime",
+        "examples": [
+         "decriminalise"
+        ]
+       },
+       {
+        "morpheme": "di",
+        "meaning": "day",
+        "examples": [
+         "circadian"
+        ]
+       },
+       {
+        "morpheme": "flu",
+        "meaning": "flow",
+        "examples": [
+         "fluency"
+        ]
+       },
+       {
+        "morpheme": "gender",
+        "meaning": "gender",
+        "examples": [
+         "transgender",
+         "cisgender"
+        ]
+       },
+       {
+        "morpheme": "labor",
+        "meaning": "work",
+        "examples": [
+         "elaborate"
+        ]
+       },
+       {
+        "morpheme": "lat",
+        "meaning": "hidden",
+        "examples": [
+         "latency"
+        ]
+       },
+       {
+        "morpheme": "leave",
+        "meaning": "leaf",
+        "examples": [
+         "interleave"
+        ]
+       },
+       {
+        "morpheme": "mnem",
+        "meaning": "memory",
+        "examples": [
+         "mnemonic"
+        ]
+       },
+       {
+        "morpheme": "mune",
+        "meaning": "duty",
+        "examples": [
+         "immune"
+        ]
+       },
+       {
+        "morpheme": "olesc",
+        "meaning": "grow",
+        "examples": [
+         "adolescence"
+        ]
+       },
+       {
+        "morpheme": "phobia",
+        "meaning": "fear",
+        "examples": [
+         "homophobia"
+        ]
+       },
+       {
+        "morpheme": "priv",
+        "meaning": "set apart, own",
+        "examples": [
+         "deprivation"
+        ]
+       },
+       {
+        "morpheme": "ptom",
+        "meaning": "fall",
+        "examples": [
+         "symptom"
+        ]
+       },
+       {
+        "morpheme": "ren",
+        "meaning": "kidney",
+        "examples": [
+         "adrenaline"
+        ]
+       },
+       {
+        "morpheme": "romantic",
+        "meaning": "romantic attraction",
+        "examples": [
+         "aromantic"
+        ]
+       },
+       {
+        "morpheme": "sex",
+        "meaning": "physical sex",
+        "examples": [
+         "intersex"
+        ]
+       },
+       {
+        "morpheme": "sexual",
+        "meaning": "sexual attraction",
+        "examples": [
+         "heterosexual",
+         "bisexual",
+         "pansexual",
+         "asexual"
+        ]
+       },
+       {
+        "morpheme": "sil",
+        "meaning": "jump/spring",
+        "examples": [
+         "resilience"
+        ]
+       },
+       {
+        "morpheme": "solid",
+        "meaning": "firm",
+        "examples": [
+         "consolidation",
+         "consolidate"
+        ]
+       },
+       {
+        "morpheme": "somn",
+        "meaning": "sleep",
+        "examples": [
+         "insomnia"
+        ]
+       },
+       {
+        "morpheme": "spect",
+        "meaning": "look",
+        "examples": [
+         "perspective"
+        ]
+       },
+       {
+        "morpheme": "stasis",
+        "meaning": "stand",
+        "examples": [
+         "homeostasis"
+        ]
+       },
+       {
+        "morpheme": "stor",
+        "meaning": "set up",
+        "examples": [
+         "restorative"
+        ]
+       },
+       {
+        "morpheme": "ten",
+        "meaning": "hold",
+        "examples": [
+         "retention"
+        ]
+       },
+       {
+        "morpheme": "tens",
+        "meaning": "stretch/aim",
+        "examples": [
+         "tension"
+        ]
+       },
+       {
+        "morpheme": "trieve",
+        "meaning": "find",
+        "examples": [
+         "retrieve"
+        ]
+       },
+       {
+        "morpheme": "type",
+        "meaning": "kind/pattern",
+        "examples": [
+         "chronotype"
+        ]
+       },
+       {
+        "morpheme": "vascul",
+        "meaning": "small vessel",
+        "examples": [
+         "cardiovascular"
+        ]
+       }
+      ],
+      "suffixes": [
+       {
+        "morpheme": "al",
+        "meaning": "relating to",
+        "examples": [
+         "adrenaline"
+        ]
+       },
+       {
+        "morpheme": "alise",
+        "meaning": "to make",
+        "examples": [
+         "decriminalise"
+        ]
+       },
+       {
+        "morpheme": "an",
+        "meaning": "relating to",
+        "examples": [
+         "circadian"
+        ]
+       },
+       {
+        "morpheme": "ance",
+        "meaning": "state of",
+        "examples": [
+         "acceptance"
+        ]
+       },
+       {
+        "morpheme": "ar",
+        "meaning": "relating to",
+        "examples": [
+         "cardiovascular"
+        ]
+       },
+       {
+        "morpheme": "ate",
+        "meaning": "to make or do",
+        "examples": [
+         "procrastinate",
+         "consolidate",
+         "elaborate"
+        ]
+       },
+       {
+        "morpheme": "ation",
+        "meaning": "act, process or result of",
+        "examples": [
+         "consolidation",
+         "deprivation"
+        ]
+       },
+       {
+        "morpheme": "ative",
+        "meaning": "tending to",
+        "examples": [
+         "restorative"
+        ]
+       },
+       {
+        "morpheme": "ence",
+        "meaning": "state of",
+        "examples": [
+         "adolescence"
+        ]
+       },
+       {
+        "morpheme": "ency",
+        "meaning": "state of",
+        "examples": [
+         "latency",
+         "fluency"
+        ]
+       },
+       {
+        "morpheme": "ia",
+        "meaning": "state or condition",
+        "examples": [
+         "insomnia"
+        ]
+       },
+       {
+        "morpheme": "ic",
+        "meaning": "relating to",
+        "examples": [
+         "chronic"
+        ]
+       },
+       {
+        "morpheme": "ience",
+        "meaning": "state of",
+        "examples": [
+         "resilience"
+        ]
+       },
+       {
+        "morpheme": "ine",
+        "meaning": "chemical substance",
+        "examples": [
+         "adrenaline"
+        ]
+       },
+       {
+        "morpheme": "ion",
+        "meaning": "act, process or result of",
+        "examples": [
+         "tension"
+        ]
+       },
+       {
+        "morpheme": "ise",
+        "meaning": "to make",
+        "examples": [
+         "synchronise"
+        ]
+       },
+       {
+        "morpheme": "ition",
+        "meaning": "act/process",
+        "examples": [
+         "metacognition"
+        ]
+       },
+       {
+        "morpheme": "ive",
+        "meaning": "tending to",
+        "examples": [
+         "perspective"
+        ]
+       },
+       {
+        "morpheme": "onic",
+        "meaning": "relating to",
+        "examples": [
+         "mnemonic"
+        ]
+       },
+       {
+        "morpheme": "tion",
+        "meaning": "act/process",
+        "examples": [
+         "retention"
+        ]
+       }
+      ]
+     },
+     "units": [
+      {
+       "id": "sleep",
+       "name": "Session 5 · Sleep",
+       "interactive": true,
+       "words": [
+        {
+         "word": "circadian",
+         "parts": [
+          {
+           "surface": "circa",
+           "type": "prefix",
+           "meaning": "around / about",
+           "translations": {
+            "zh-Hans": "大约",
+            "zh-Hant": "大約",
+            "ja": "約",
+            "ko": "약",
+            "vi": "khoảng",
+            "ar": "حول",
+            "fa": "حدود",
+            "ur": "تقریباً",
+            "am": "ዙሪያ",
+            "ml": "ഏകദേശം",
+            "ta": "சுமார்",
+            "tl": "humigit-kumulang",
+            "ps": "شاوخوا",
+            "ro": "în jurul",
+            "ru": "около",
+            "fr": "autour de",
+            "hi": "लगभग",
+            "es": "alrededor de"
+           }
+          },
+          {
+           "surface": "di",
+           "type": "root",
+           "meaning": "day",
+           "translations": {
+            "zh-Hans": "日",
+            "zh-Hant": "日",
+            "ja": "日",
+            "ko": "일",
+            "vi": "ngày",
+            "ar": "يوم",
+            "fa": "روز",
+            "ur": "دن",
+            "am": "ቀን",
+            "ml": "ദിവസം",
+            "ta": "நாள்",
+            "tl": "araw",
+            "ps": "ورځ",
+            "ro": "zi",
+            "ru": "день",
+            "fr": "jour",
+            "hi": "दिन",
+            "es": "día"
+           }
+          },
+          {
+           "surface": "an",
+           "type": "suffix",
+           "meaning": "relating to",
+           "translations": {
+            "zh-Hans": "与……有关",
+            "zh-Hant": "與……有關",
+            "ja": "〜に関する",
+            "ko": "~에 관한",
+            "vi": "liên quan đến",
+            "ar": "متعلق بـ",
+            "fa": "مربوط به",
+            "ur": "سے متعلق",
+            "am": "ጋር የተያያዘ",
+            "ml": "ബന്ധപ്പെട്ട",
+            "ta": "தொடர்பான",
+            "tl": "may kaugnayan sa",
+            "ps": "پورې اړوند",
+            "ro": "referitor la",
+            "ru": "относящийся к",
+            "fr": "relatif à",
+            "hi": "से संबंधित",
+            "es": "relacionado con"
+           }
+          }
+         ],
+         "root": "di",
+         "meaning": "Following a cycle of roughly 24 hours.",
+         "example": "",
+         "translations": {
+          "zh-Hans": "昼夜节律的",
+          "zh-Hant": "晝夜節律的",
+          "ja": "概日リズムの",
+          "ko": "일주기의",
+          "vi": "nhịp sinh học ngày đêm",
+          "ar": "يوماوي",
+          "fa": "شبانه‌روزی",
+          "ur": "شبانہ روزی",
+          "am": "የቀንና የሌሊት ዑደት",
+          "ml": "ദൈനിക ജൈവതാളം",
+          "ta": "தினசரி உயிர்ச்சுழற்சி",
+          "tl": "may siklong 24 oras",
+          "ps": "شپه‌ورځنی",
+          "ro": "circadian",
+          "ru": "циркадный",
+          "fr": "circadien",
+          "hi": "दैनिक जैविक लय",
+          "es": "circadiano"
+         }
+        },
+        {
+         "word": "homeostasis",
+         "parts": [
+          {
+           "surface": "homeo",
+           "type": "prefix",
+           "meaning": "same / constant",
+           "translations": {
+            "zh-Hans": "相同 / 恒定",
+            "zh-Hant": "相同 / 恆定",
+            "ja": "同一／一定",
+            "ko": "같은 / 일정한",
+            "vi": "giống / không đổi",
+            "ar": "متماثل / ثابت",
+            "fa": "یکسان / ثابت",
+            "ur": "یکساں / مستقل",
+            "am": "ተመሳሳይ / የማይለወጥ",
+            "ml": "സമാനം / സ്ഥിരം",
+            "ta": "ஒரே / மாறாத",
+            "tl": "pareho / palagian",
+            "ps": "ورته / ثابت",
+            "ro": "același / constant",
+            "ru": "одинаковый / постоянный",
+            "fr": "même / constant",
+            "hi": "समान / स्थिर",
+            "es": "igual/constante"
+           }
+          },
+          {
+           "surface": "stasis",
+           "type": "root",
+           "meaning": "stand",
+           "translations": {
+            "zh-Hans": "站立",
+            "zh-Hant": "站立",
+            "ja": "立つ",
+            "ko": "서다",
+            "vi": "đứng",
+            "ar": "وقوف",
+            "fa": "ایستادن",
+            "ur": "کھڑا ہونا",
+            "am": "መቆም",
+            "ml": "നിൽക്കുക",
+            "ta": "நிற்றல்",
+            "tl": "tumindig",
+            "ps": "درېدل",
+            "ro": "a sta",
+            "ru": "стоять",
+            "fr": "se tenir",
+            "hi": "खड़ा होना",
+            "es": "estar de pie"
+           }
+          }
+         ],
+         "root": "stasis",
+         "meaning": "The body's process of pushing itself back to a steady internal state.",
+         "example": "",
+         "translations": {
+          "zh-Hans": "稳态",
+          "zh-Hant": "穩態",
+          "ja": "恒常性",
+          "ko": "항상성",
+          "vi": "cân bằng nội môi",
+          "ar": "الاتزان الداخلي",
+          "fa": "هومئوستاز",
+          "ur": "توازنِ داخلی",
+          "am": "ሆሚዮስታሲስ",
+          "ml": "ഹോമിയോസ്റ്റാസിസ്",
+          "ta": "சமன்நிலை",
+          "tl": "homeostasis",
+          "ps": "هومیوستاز",
+          "ro": "homeostazie",
+          "ru": "гомеостаз",
+          "fr": "homéostasie",
+          "hi": "समस्थिति",
+          "es": "homeostasis"
+         }
+        },
+        {
+         "word": "adolescence",
+         "parts": [
+          {
+           "surface": "ad",
+           "type": "prefix",
+           "meaning": "toward",
+           "translations": {
+            "zh-Hans": "向",
+            "zh-Hant": "向",
+            "ja": "～へ",
+            "ko": "향하여",
+            "vi": "hướng",
+            "ar": "نحو / إلى",
+            "fa": "به",
+            "ur": "کی طرف",
+            "am": "ወደ",
+            "ml": "നേരെ",
+            "ta": "நோக்கி",
+            "tl": "patungo",
+            "ps": "پر لور",
+            "ro": "spre",
+            "ru": "к",
+            "fr": "vers",
+            "hi": "की ओर",
+            "es": "hacia"
+           }
+          },
+          {
+           "surface": "olesc",
+           "type": "root",
+           "meaning": "grow",
+           "translations": {
+            "zh-Hans": "生长",
+            "zh-Hant": "生長",
+            "ja": "成長する",
+            "ko": "자라다",
+            "vi": "lớn lên",
+            "ar": "نمو",
+            "fa": "رشد کردن",
+            "ur": "بڑھنا",
+            "am": "ማደግ",
+            "ml": "വളരുക",
+            "ta": "வளர்",
+            "tl": "lumaki",
+            "ps": "وده کول",
+            "ro": "a crește",
+            "ru": "расти",
+            "fr": "croître",
+            "hi": "बढ़ना",
+            "es": "crecer"
+           }
+          },
+          {
+           "surface": "ence",
+           "type": "suffix",
+           "meaning": "state of",
+           "translations": {
+            "zh-Hans": "状态",
+            "zh-Hant": "狀態",
+            "ja": "状態",
+            "ko": "상태",
+            "vi": "trạng thái",
+            "ar": "حالة",
+            "fa": "حالت",
+            "ur": "حالت",
+            "am": "ሁኔታ",
+            "ml": "അവസ്ഥ",
+            "ta": "நிலை",
+            "tl": "kalagayan",
+            "ps": "حالت",
+            "ro": "stare de",
+            "ru": "состояние",
+            "fr": "état de",
+            "hi": "अवस्था",
+            "es": "estado de"
+           }
+          }
+         ],
+         "root": "olesc",
+         "meaning": "The stage of growing from a child into an adult.",
+         "example": "",
+         "translations": {
+          "zh-Hans": "青春期",
+          "zh-Hant": "青春期",
+          "ja": "思春期",
+          "ko": "청소년기",
+          "vi": "tuổi vị thành niên",
+          "ar": "المراهقة",
+          "fa": "نوجوانی",
+          "ur": "نوجوانی",
+          "am": "ጉርምስና",
+          "ml": "കൗമാരം",
+          "ta": "வளரிளம் பருவம்",
+          "tl": "pagbibinata at pagdadalaga",
+          "ps": "تنکي ځواني",
+          "ro": "adolescență",
+          "ru": "подростковый возраст",
+          "fr": "adolescence",
+          "hi": "किशोरावस्था",
+          "es": "adolescencia"
+         }
+        },
+        {
+         "word": "insomnia",
+         "parts": [
+          {
+           "surface": "in",
+           "type": "prefix",
+           "meaning": "not",
+           "translations": {
+            "zh-Hans": "不/非",
+            "zh-Hant": "不/非",
+            "ja": "不",
+            "ko": "비-",
+            "vi": "không",
+            "ar": "غير",
+            "fa": "غیر",
+            "ur": "غیر",
+            "am": "ያልሆነ",
+            "ml": "അല്ലാത്ത",
+            "ta": "இல்லாத",
+            "tl": "hindi",
+            "ps": "نه",
+            "ro": "ne-",
+            "ru": "не-",
+            "fr": "non",
+            "hi": "अ-",
+            "es": "no / opuesto"
+           }
+          },
+          {
+           "surface": "somn",
+           "type": "root",
+           "meaning": "sleep",
+           "translations": {
+            "zh-Hans": "睡眠",
+            "zh-Hant": "睡眠",
+            "ja": "睡眠",
+            "ko": "수면",
+            "vi": "giấc ngủ",
+            "ar": "نوم",
+            "fa": "خواب",
+            "ur": "نیند",
+            "am": "እንቅልፍ",
+            "ml": "ഉറക്കം",
+            "ta": "தூக்கம்",
+            "tl": "tulog",
+            "ps": "خوب",
+            "ro": "somn",
+            "ru": "сон",
+            "fr": "sommeil",
+            "hi": "नींद",
+            "es": "sueño"
+           }
+          },
+          {
+           "surface": "ia",
+           "type": "suffix",
+           "meaning": "state or condition",
+           "translations": {
+            "zh-Hans": "状态",
+            "zh-Hant": "狀態",
+            "ja": "状態",
+            "ko": "상태",
+            "vi": "tình trạng",
+            "ar": "حالة",
+            "fa": "وضعیت",
+            "ur": "حالت",
+            "am": "ሁኔታ",
+            "ml": "അവസ്ഥ",
+            "ta": "நிலை",
+            "tl": "kalagayan",
+            "ps": "حالت",
+            "ro": "stare",
+            "ru": "состояние",
+            "fr": "état",
+            "hi": "स्थिति",
+            "es": "condición"
+           }
+          }
+         ],
+         "root": "somn",
+         "meaning": "Ongoing difficulty falling asleep or staying asleep.",
+         "example": "",
+         "translations": {
+          "zh-Hans": "失眠",
+          "zh-Hant": "失眠",
+          "ja": "不眠症",
+          "ko": "불면증",
+          "vi": "chứng mất ngủ",
+          "ar": "الأرق",
+          "fa": "بی‌خوابی",
+          "ur": "بے خوابی",
+          "am": "እንቅልፍ ማጣት",
+          "ml": "ഉറക്കമില്ലായ്മ",
+          "ta": "தூக்கமின்மை",
+          "tl": "insomnya",
+          "ps": "بې خوبي",
+          "ro": "insomnie",
+          "ru": "бессонница",
+          "fr": "insomnie",
+          "hi": "अनिद्रा",
+          "es": "insomnio"
+         }
+        },
+        {
+         "word": "latency",
+         "parts": [
+          {
+           "surface": "lat",
+           "type": "root",
+           "meaning": "hidden",
+           "translations": {
+            "zh-Hans": "隐藏",
+            "zh-Hant": "隱藏",
+            "ja": "隠れた",
+            "ko": "숨겨진",
+            "vi": "ẩn giấu",
+            "ar": "خفي",
+            "fa": "پنهان",
+            "ur": "چھپا ہوا",
+            "am": "የተደበቀ",
+            "ml": "മറഞ്ഞ",
+            "ta": "மறைந்த",
+            "tl": "nakatago",
+            "ps": "پټ",
+            "ro": "ascuns",
+            "ru": "скрытый",
+            "fr": "caché",
+            "hi": "छिपा हुआ",
+            "es": "oculto"
+           }
+          },
+          {
+           "surface": "ency",
+           "type": "suffix",
+           "meaning": "state of",
+           "translations": {
+            "zh-Hans": "状态",
+            "zh-Hant": "狀態",
+            "ja": "状態",
+            "ko": "상태",
+            "vi": "trạng thái",
+            "ar": "حالة",
+            "fa": "حالت",
+            "ur": "حالت",
+            "am": "ሁኔታ",
+            "ml": "അവസ്ഥ",
+            "ta": "நிலை",
+            "tl": "kalagayan",
+            "ps": "حالت",
+            "ro": "stare de",
+            "ru": "состояние",
+            "fr": "état de",
+            "hi": "स्थिति",
+            "es": "estado de"
+           }
+          }
+         ],
+         "root": "lat",
+         "meaning": "A delay before something happens. Sleep latency is how long it takes you to fall asleep.",
+         "example": "",
+         "translations": {
+          "zh-Hans": "入睡潜伏期",
+          "zh-Hant": "入睡潛伏期",
+          "ja": "入眠潜時",
+          "ko": "수면 잠복기",
+          "vi": "độ trễ vào giấc ngủ",
+          "ar": "زمن الكمون",
+          "fa": "زمان نهفتگی",
+          "ur": "تاخیر کا وقت",
+          "am": "መዘግየት",
+          "ml": "കാലതാമസം",
+          "ta": "தாமத நேரம்",
+          "tl": "tagal bago makatulog",
+          "ps": "ځنډ",
+          "ro": "latența somnului",
+          "ru": "латентность",
+          "fr": "latence d'endormissement",
+          "hi": "विलंब काल",
+          "es": "latencia del sueño"
+         }
+        },
+        {
+         "word": "consolidation",
+         "parts": [
+          {
+           "surface": "con",
+           "type": "prefix",
+           "meaning": "together",
+           "translations": {
+            "zh-Hans": "共同",
+            "zh-Hant": "共同",
+            "ja": "共に",
+            "ko": "함께",
+            "vi": "cùng",
+            "ar": "معًا",
+            "fa": "باهم",
+            "ur": "اکٹھا",
+            "am": "አብሮ",
+            "ml": "ഒരുമിച്ച്",
+            "ta": "ஒன்றாக",
+            "tl": "magkasama",
+            "ps": "يوځای",
+            "ro": "împreună",
+            "ru": "вместе",
+            "fr": "ensemble",
+            "hi": "साथ",
+            "es": "juntos"
+           }
+          },
+          {
+           "surface": "solid",
+           "type": "root",
+           "meaning": "firm",
+           "translations": {
+            "zh-Hans": "坚固",
+            "zh-Hant": "堅固",
+            "ja": "硬い／堅固な",
+            "ko": "단단한",
+            "vi": "vững chắc",
+            "ar": "صلب / ثابت",
+            "fa": "محکم",
+            "ur": "مضبوط",
+            "am": "ጠንካራ",
+            "ml": "ഉറച്ച",
+            "ta": "உறுதியான",
+            "tl": "matatag",
+            "ps": "کلک",
+            "ro": "ferm",
+            "ru": "твёрдый",
+            "fr": "ferme",
+            "hi": "दृढ़",
+            "es": "firme"
+           }
+          },
+          {
+           "surface": "ation",
+           "type": "suffix",
+           "meaning": "act, process or result of",
+           "translations": {
+            "zh-Hans": "过程",
+            "zh-Hant": "過程",
+            "ja": "過程",
+            "ko": "과정",
+            "vi": "quá trình",
+            "ar": "عملية",
+            "fa": "فرآیند",
+            "ur": "عمل",
+            "am": "ሂደት",
+            "ml": "പ്രക്രിയ",
+            "ta": "செயல்முறை",
+            "tl": "proseso",
+            "ps": "پروسه",
+            "ro": "proces",
+            "ru": "процесс",
+            "fr": "processus",
+            "hi": "प्रक्रिया",
+            "es": "proceso de"
+           }
+          }
+         ],
+         "root": "solid",
+         "meaning": "The process of making something firm, solid and lasting.",
+         "example": "",
+         "translations": {
+          "zh-Hans": "巩固",
+          "zh-Hant": "鞏固",
+          "ja": "定着",
+          "ko": "공고화",
+          "vi": "sự củng cố",
+          "ar": "ترسيخ",
+          "fa": "تثبیت",
+          "ur": "استحکام",
+          "am": "የማጠናከር ሂደት",
+          "ml": "ദൃഢീകരണം",
+          "ta": "உறுதிப்படுத்தல்",
+          "tl": "pagpapatibay",
+          "ps": "ټینګښت",
+          "ro": "consolidare",
+          "ru": "консолидация",
+          "fr": "consolidation",
+          "hi": "समेकन",
+          "es": "consolidación"
+         }
+        },
+        {
+         "word": "chronotype",
+         "parts": [
+          {
+           "surface": "chrono",
+           "type": "root",
+           "meaning": "time",
+           "translations": {
+            "zh-Hans": "时间",
+            "zh-Hant": "時間",
+            "ja": "時間",
+            "ko": "시간",
+            "vi": "thời gian",
+            "ar": "وقت",
+            "fa": "زمان",
+            "ur": "وقت",
+            "am": "ጊዜ",
+            "ml": "സമയം",
+            "ta": "நேரம்",
+            "tl": "oras",
+            "ps": "وخت",
+            "ro": "timp",
+            "ru": "время",
+            "fr": "temps",
+            "hi": "समय",
+            "es": "tiempo"
+           }
+          },
+          {
+           "surface": "type",
+           "type": "root",
+           "meaning": "kind/pattern",
+           "translations": {
+            "zh-Hans": "型",
+            "zh-Hant": "型",
+            "ja": "型",
+            "ko": "유형",
+            "vi": "kiểu",
+            "ar": "نوع",
+            "fa": "نوع",
+            "ur": "قسم",
+            "am": "ዓይነት",
+            "ml": "തരം",
+            "ta": "வகை",
+            "tl": "uri",
+            "ps": "ډول",
+            "ro": "tip",
+            "ru": "тип",
+            "fr": "type",
+            "hi": "प्रकार",
+            "es": "tipo/patrón"
+           }
+          }
+         ],
+         "root": "chrono",
+         "meaning": "Your natural sleep timing: early bird, night owl, or somewhere between.",
+         "example": "",
+         "translations": {
+          "zh-Hans": "睡眠时型",
+          "zh-Hant": "睡眠時型",
+          "ja": "クロノタイプ（朝型・夜型）",
+          "ko": "일주기 유형",
+          "vi": "kiểu đồng hồ sinh học",
+          "ar": "النمط الزمني",
+          "fa": "تیپ شبانه‌روزی",
+          "ur": "نیند کا فطری وقت",
+          "am": "የተፈጥሮ የእንቅልፍ ሰዓት",
+          "ml": "സ്വാഭാവിക ഉറക്കസമയം",
+          "ta": "தூக்க நேர வகை",
+          "tl": "likas na oras ng pagtulog",
+          "ps": "د خوب طبیعي وخت",
+          "ro": "cronotip",
+          "ru": "хронотип",
+          "fr": "chronotype",
+          "hi": "नींद का प्राकृतिक समय-प्रकार",
+          "es": "cronotipo"
+         }
+        },
+        {
+         "word": "deprivation",
+         "parts": [
+          {
+           "surface": "de",
+           "type": "prefix",
+           "meaning": "down/away",
+           "translations": {
+            "zh-Hans": "向下；去除",
+            "zh-Hant": "向下；去除",
+            "ja": "下方へ",
+            "ko": "아래로",
+            "vi": "giảm/ra khỏi",
+            "ar": "أسفل",
+            "fa": "پایین",
+            "ur": "نیچے",
+            "am": "ወደ ታች",
+            "ml": "താഴേക്ക്",
+            "ta": "கீழே",
+            "tl": "pababa",
+            "ps": "ښکته / لرې",
+            "ro": "în jos",
+            "ru": "вниз",
+            "fr": "vers le bas",
+            "hi": "नीचे",
+            "es": "abajo/lejos"
+           }
+          },
+          {
+           "surface": "priv",
+           "type": "root",
+           "meaning": "set apart, own",
+           "translations": {
+            "zh-Hans": "分开，私有",
+            "zh-Hant": "分開，私有",
+            "ja": "切り離す、自分の",
+            "ko": "떼어 놓다, 자신의",
+            "vi": "tách riêng, của riêng",
+            "ar": "يفرز، خاص",
+            "fa": "جدا کردن، شخصی",
+            "ur": "الگ کرنا، ذاتی",
+            "am": "መለየት፣ የራስ",
+            "ml": "വേർതിരിക്കുക, സ്വന്തം",
+            "ta": "ஒதுக்கு, சொந்தம்",
+            "tl": "ihiwalay, sarili",
+            "ps": "جلا کول، شخصي",
+            "ro": "a separa, propriu",
+            "ru": "отделять, свой",
+            "fr": "mettre à part, propre",
+            "hi": "अलग करना, निजी",
+            "es": "apartar, propio"
+           }
+          },
+          {
+           "surface": "ation",
+           "type": "suffix",
+           "meaning": "act, process or result of",
+           "translations": {
+            "zh-Hans": "过程",
+            "zh-Hant": "過程",
+            "ja": "過程",
+            "ko": "과정",
+            "vi": "quá trình",
+            "ar": "عملية",
+            "fa": "فرآیند",
+            "ur": "عمل",
+            "am": "ሂደት",
+            "ml": "പ്രക്രിയ",
+            "ta": "செயல்முறை",
+            "tl": "proseso",
+            "ps": "پروسه",
+            "ro": "proces",
+            "ru": "процесс",
+            "fr": "processus",
+            "hi": "प्रक्रिया",
+            "es": "proceso de"
+           }
+          }
+         ],
+         "root": "priv",
+         "meaning": "Having something taken away that you need.",
+         "example": "",
+         "translations": {
+          "zh-Hans": "剥夺",
+          "zh-Hant": "剝奪",
+          "ja": "剥奪",
+          "ko": "박탈",
+          "vi": "sự thiếu hụt",
+          "ar": "الحرمان",
+          "fa": "محرومیت",
+          "ur": "محرومی",
+          "am": "እጦት",
+          "ml": "അഭാവം",
+          "ta": "பற்றாக்குறை",
+          "tl": "pagkakait",
+          "ps": "محرومیت",
+          "ro": "privare",
+          "ru": "лишение",
+          "fr": "privation",
+          "hi": "अभाव",
+          "es": "privación"
+         }
+        },
+        {
+         "word": "synchronise",
+         "parts": [
+          {
+           "surface": "syn",
+           "type": "prefix",
+           "meaning": "together",
+           "translations": {
+            "zh-Hans": "一起",
+            "zh-Hant": "一起",
+            "ja": "共に",
+            "ko": "함께",
+            "vi": "cùng",
+            "ar": "معاً",
+            "fa": "باهم",
+            "ur": "اکٹھے",
+            "am": "አንድ ላይ",
+            "ml": "ഒരുമിച്ച്",
+            "ta": "ஒன்றாக",
+            "tl": "magkasama",
+            "ps": "يوځای",
+            "ro": "împreună",
+            "ru": "вместе",
+            "fr": "ensemble",
+            "hi": "एक साथ",
+            "es": "juntos"
+           }
+          },
+          {
+           "surface": "chron",
+           "type": "root",
+           "meaning": "time",
+           "translations": {
+            "zh-Hans": "时间",
+            "zh-Hant": "時間",
+            "ja": "時間",
+            "ko": "시간",
+            "vi": "thời gian",
+            "ar": "وقت",
+            "fa": "زمان",
+            "ur": "وقت",
+            "am": "ጊዜ",
+            "ml": "സമയം",
+            "ta": "நேரம்",
+            "tl": "oras",
+            "ps": "وخت",
+            "ro": "timp",
+            "ru": "время",
+            "fr": "temps",
+            "hi": "समय",
+            "es": "tiempo"
+           }
+          },
+          {
+           "surface": "ise",
+           "type": "suffix",
+           "meaning": "to make",
+           "translations": {
+            "zh-Hans": "使成為 / 使成为",
+            "zh-Hant": "使成為 / 使成爲",
+            "ja": "化する",
+            "ko": "화하다",
+            "vi": "làm cho",
+            "ar": "جعل",
+            "fa": "ساختن",
+            "ur": "بنانا",
+            "am": "ማድረግ",
+            "ml": "ആക്കുക",
+            "ta": "ஆக்குதல்",
+            "tl": "gawin",
+            "ps": "جوړول",
+            "ro": "a face",
+            "ru": "делать",
+            "fr": "rendre",
+            "hi": "बनाना",
+            "es": "hacer"
+           }
+          }
+         ],
+         "root": "chron",
+         "meaning": "To make two or more things run on the same timing.",
+         "example": "",
+         "translations": {
+          "zh-Hans": "同步",
+          "zh-Hant": "同步",
+          "ja": "同期させる",
+          "ko": "동기화하다",
+          "vi": "đồng bộ hóa",
+          "ar": "يُزامِن",
+          "fa": "همگام کردن",
+          "ur": "ہم آہنگ کرنا",
+          "am": "ማመሳሰል",
+          "ml": "സമന്വയിപ്പിക്കുക",
+          "ta": "ஒத்திசைவு செய்",
+          "tl": "pagsabayin",
+          "ps": "همغږي کول",
+          "ro": "a sincroniza",
+          "ru": "синхронизировать",
+          "fr": "synchroniser",
+          "hi": "समकालिक करना",
+          "es": "sincronizar"
+         }
+        },
+        {
+         "word": "restorative",
+         "parts": [
+          {
+           "surface": "re",
+           "type": "prefix",
+           "meaning": "again",
+           "translations": {
+            "zh-Hans": "再次；回",
+            "zh-Hant": "再次；回",
+            "ja": "再び / 戻る",
+            "ko": "다시 / 뒤로",
+            "vi": "lại",
+            "ar": "مرة أخرى",
+            "fa": "دوباره/باز",
+            "ur": "دوبارہ / واپس",
+            "am": "እንደገና",
+            "ml": "വീണ്ടും",
+            "ta": "மீண்டும் / பின்",
+            "tl": "muli / pabalik",
+            "ps": "بیا / شاته",
+            "ro": "din nou / înapoi",
+            "ru": "снова / назад",
+            "fr": "de nouveau / en arrière",
+            "hi": "फिर से / वापस",
+            "es": "de nuevo / atrás"
+           }
+          },
+          {
+           "surface": "stor",
+           "type": "root",
+           "meaning": "set up",
+           "translations": {
+            "zh-Hans": "建立",
+            "zh-Hant": "建立",
+            "ja": "設立する",
+            "ko": "세우다",
+            "vi": "thiết lập",
+            "ar": "يؤسس",
+            "fa": "برپا کردن",
+            "ur": "قائم کرنا",
+            "am": "ማቋቋም",
+            "ml": "സ്ഥാപിക്കുക",
+            "ta": "அமைத்தல்",
+            "tl": "itayo",
+            "ps": "جوړول",
+            "ro": "a înființa",
+            "ru": "устанавливать",
+            "fr": "établir",
+            "hi": "स्थापित करना",
+            "es": "establecer"
+           }
+          },
+          {
+           "surface": "ative",
+           "type": "suffix",
+           "meaning": "tending to",
+           "translations": {
+            "zh-Hans": "有…性质的",
+            "zh-Hant": "有…性質的",
+            "ja": "的な",
+            "ko": "경향",
+            "vi": "có xu hướng",
+            "ar": "ذو",
+            "fa": "گرایش به",
+            "ur": "رجحان",
+            "am": "ዝንባሌ",
+            "ml": "പ്രവണത",
+            "ta": "போக்கு",
+            "tl": "hilig",
+            "ps": "لرونکی",
+            "ro": "care are",
+            "ru": "склонный к",
+            "fr": "tendance à",
+            "hi": "प्रवृत्ति",
+            "es": "que tiende a"
+           }
+          }
+         ],
+         "root": "stor",
+         "meaning": "Having the power to build something back up again.",
+         "example": "",
+         "translations": {
+          "zh-Hans": "恢复性的",
+          "zh-Hant": "恢復性的",
+          "ja": "回復をもたらす",
+          "ko": "회복시키는",
+          "vi": "có tính phục hồi",
+          "ar": "مُجدِّد للنشاط",
+          "fa": "نیروبخش",
+          "ur": "بحالی بخش",
+          "am": "መልሶ የሚያድስ",
+          "ml": "പുനരുജ്ജീവിപ്പിക്കുന്ന",
+          "ta": "புத்துயிர் தரும்",
+          "tl": "nakapagpapanumbalik",
+          "ps": "بیا رغوونکی",
+          "ro": "reparator",
+          "ru": "восстанавливающий",
+          "fr": "réparateur",
+          "hi": "पुनर्स्थापनकारी",
+          "es": "reparador"
+         }
+        }
+       ],
+       "path": "year-10/work-life-education/sleep"
+      },
+      {
+       "id": "wear-it-purple",
+       "name": "Session 6 · Wear it Purple",
+       "interactive": true,
+       "words": [
+        {
+         "word": "transgender",
+         "parts": [
+          {
+           "surface": "trans",
+           "type": "prefix",
+           "meaning": "across",
+           "translations": {
+            "zh-Hans": "横",
+            "zh-Hant": "橫",
+            "ja": "横断",
+            "ko": "가로질러",
+            "vi": "ngang qua",
+            "ar": "عبر",
+            "fa": "عبور",
+            "ur": "پار",
+            "am": "ማዶ",
+            "ml": "കുറുകെ",
+            "ta": "குறுக்கே",
+            "tl": "patawid",
+            "ps": "عبور",
+            "ro": "peste",
+            "ru": "через",
+            "fr": "à travers",
+            "hi": "पार",
+            "es": "a través de"
+           }
+          },
+          {
+           "surface": "gender",
+           "type": "root",
+           "meaning": "gender",
+           "translations": {
+            "zh-Hans": "性别",
+            "zh-Hant": "性別",
+            "ja": "性別",
+            "ko": "성별",
+            "vi": "giới tính",
+            "ar": "النوع الاجتماعي",
+            "fa": "جنسیت",
+            "ur": "صنف",
+            "am": "ጾታ",
+            "ml": "ലിംഗഭേദം",
+            "ta": "பாலினம்",
+            "tl": "kasarian",
+            "ps": "جنسیت",
+            "ro": "gen",
+            "ru": "гендер",
+            "fr": "genre",
+            "hi": "लिंग",
+            "es": "género"
+           }
+          }
+         ],
+         "root": "gender",
+         "meaning": "Having a gender different from the sex presumed for you at birth.",
+         "example": "",
+         "translations": {
+          "zh-Hans": "跨性别",
+          "zh-Hant": "跨性別",
+          "ja": "トランスジェンダー",
+          "ko": "트랜스젠더",
+          "vi": "chuyển giới",
+          "ar": "متحول جنسيًا",
+          "fa": "ترنس‌جندر",
+          "ur": "ٹرانس جینڈر",
+          "am": "ትራንስጀንደር",
+          "ml": "ട്രാൻസ്ജെൻഡർ",
+          "ta": "மாற்றுப்பாலினர்",
+          "tl": "transgender",
+          "ps": "ټرانسجنډر",
+          "ro": "transgen",
+          "ru": "трансгендер",
+          "fr": "transgenre",
+          "hi": "ट्रांसजेंडर",
+          "es": "transgénero"
+         }
+        },
+        {
+         "word": "cisgender",
+         "parts": [
+          {
+           "surface": "cis",
+           "type": "prefix",
+           "meaning": "on this side",
+           "translations": {
+            "zh-Hans": "在这一侧",
+            "zh-Hant": "在這一側",
+            "ja": "こちら側",
+            "ko": "이쪽 편",
+            "vi": "phía bên này",
+            "ar": "على هذا الجانب",
+            "fa": "این سو",
+            "ur": "اس طرف",
+            "am": "በዚህ በኩል",
+            "ml": "ഈ വശത്ത്",
+            "ta": "இந்தப் பக்கம்",
+            "tl": "sa panig na ito",
+            "ps": "پر دې خوا",
+            "ro": "de această parte",
+            "ru": "по эту сторону",
+            "fr": "de ce côté",
+            "hi": "इस ओर",
+            "es": "de este lado"
+           }
+          },
+          {
+           "surface": "gender",
+           "type": "root",
+           "meaning": "gender",
+           "translations": {
+            "zh-Hans": "性别",
+            "zh-Hant": "性別",
+            "ja": "性別",
+            "ko": "성별",
+            "vi": "giới tính",
+            "ar": "النوع الاجتماعي",
+            "fa": "جنسیت",
+            "ur": "صنف",
+            "am": "ጾታ",
+            "ml": "ലിംഗഭേദം",
+            "ta": "பாலினம்",
+            "tl": "kasarian",
+            "ps": "جنسیت",
+            "ro": "gen",
+            "ru": "гендер",
+            "fr": "genre",
+            "hi": "लिंग",
+            "es": "género"
+           }
+          }
+         ],
+         "root": "gender",
+         "meaning": "Having a gender that matches the sex presumed for you at birth.",
+         "example": "",
+         "translations": {
+          "zh-Hans": "顺性别",
+          "zh-Hant": "順性別",
+          "ja": "シスジェンダー",
+          "ko": "시스젠더",
+          "vi": "hợp giới",
+          "ar": "سيسجندر",
+          "fa": "سیس‌جندر",
+          "ur": "سِس جینڈر",
+          "am": "ሲስጀንደር",
+          "ml": "സിസ്ജെൻഡർ",
+          "ta": "சிஸ்ஜெண்டர்",
+          "tl": "cisgender",
+          "ps": "سیسجنډر",
+          "ro": "cisgen",
+          "ru": "цисгендер",
+          "fr": "cisgenre",
+          "hi": "सिसजेंडर",
+          "es": "cisgénero"
+         }
+        },
+        {
+         "word": "heterosexual",
+         "parts": [
+          {
+           "surface": "hetero",
+           "type": "prefix",
+           "meaning": "different",
+           "translations": {
+            "zh-Hans": "不同 / 不同",
+            "zh-Hant": "不同 / 不同",
+            "ja": "異なる",
+            "ko": "다른",
+            "vi": "khác nhau",
+            "ar": "مختلف",
+            "fa": "متفاوت",
+            "ur": "مختلف",
+            "am": "የተለያየ",
+            "ml": "വ്യത്യസ്തം",
+            "ta": "வேறுபட்ட",
+            "tl": "magkaiba",
+            "ps": "بېل/مختلف",
+            "ro": "diferit",
+            "ru": "разный",
+            "fr": "différent",
+            "hi": "भिन्न",
+            "es": "diferente"
+           }
+          },
+          {
+           "surface": "sexual",
+           "type": "root",
+           "meaning": "sexual attraction",
+           "translations": {
+            "zh-Hans": "性吸引",
+            "zh-Hant": "性吸引力",
+            "ja": "性的な惹かれ",
+            "ko": "성적 끌림",
+            "vi": "hấp dẫn tình dục",
+            "ar": "الانجذاب الجنسي",
+            "fa": "کشش جنسی",
+            "ur": "جنسی کشش",
+            "am": "የጾታ መሳሳብ",
+            "ml": "ലൈംഗിക ആകർഷണം",
+            "ta": "பாலியல் ஈர்ப்பு",
+            "tl": "seksuwal na atraksiyon",
+            "ps": "جنسي کشش",
+            "ro": "atracție sexuală",
+            "ru": "сексуальное влечение",
+            "fr": "attirance sexuelle",
+            "hi": "यौन आकर्षण",
+            "es": "atracción sexual"
+           }
+          }
+         ],
+         "root": "sexual",
+         "meaning": "Attracted to a different gender from your own.",
+         "example": "",
+         "translations": {
+          "zh-Hans": "异性恋",
+          "zh-Hant": "異性戀",
+          "ja": "異性愛",
+          "ko": "이성애",
+          "vi": "dị tính",
+          "ar": "مغاير الجنس",
+          "fa": "دگرجنس‌گرا",
+          "ur": "مخالف جنس پسند",
+          "am": "ተቃራኒ ጾታ ወዳድ",
+          "ml": "എതിർലിംഗാനുരാഗി",
+          "ta": "எதிர்பால் ஈர்ப்புள்ள",
+          "tl": "heterosekswal",
+          "ps": "مخالف جنس ته مایل",
+          "ro": "heterosexual",
+          "ru": "гетеросексуальный",
+          "fr": "hétérosexuel",
+          "hi": "विषमलैंगिक",
+          "es": "heterosexual"
+         }
+        },
+        {
+         "word": "homophobia",
+         "parts": [
+          {
+           "surface": "homo",
+           "type": "prefix",
+           "meaning": "same",
+           "translations": {
+            "zh-Hans": "相同",
+            "zh-Hant": "相同",
+            "ja": "同じ",
+            "ko": "동일",
+            "vi": "giống nhau",
+            "ar": "متماثل",
+            "fa": "همان",
+            "ur": "ایک جیسا",
+            "am": "ተመሳሳይ",
+            "ml": "സമാനം",
+            "ta": "ஒரே",
+            "tl": "pareho",
+            "ps": "ورته",
+            "ro": "același",
+            "ru": "одинаковый",
+            "fr": "même",
+            "hi": "समान",
+            "es": "igual"
+           }
+          },
+          {
+           "surface": "phobia",
+           "type": "root",
+           "meaning": "fear",
+           "translations": {
+            "zh-Hans": "恐惧/回避",
+            "zh-Hant": "恐懼/迴避",
+            "ja": "恐怖／回避",
+            "ko": "공포/기피",
+            "vi": "sợ hãi/né tránh",
+            "ar": "خوف/تجنب",
+            "fa": "ترس/اجتناب",
+            "ur": "خوف/اجتناب",
+            "am": "ፍርሃት/መራቅ",
+            "ml": "ഭയം/ഒഴിവാക്കൽ",
+            "ta": "பயம்/தவிர்ப்பு",
+            "tl": "takot/pag-iwas",
+            "ps": "ویره/ډډه",
+            "ro": "frică/evitare",
+            "ru": "страх/избегание",
+            "fr": "peur/évitement",
+            "hi": "भय/परहेज़",
+            "es": "miedo/evitación"
+           }
+          }
+         ],
+         "root": "phobia",
+         "meaning": "Hostility or aversion directed at gay, lesbian or bisexual people.",
+         "example": "",
+         "translations": {
+          "zh-Hans": "恐同",
+          "zh-Hant": "恐同",
+          "ja": "同性愛嫌悪",
+          "ko": "동성애 혐오",
+          "vi": "kỳ thị người đồng tính",
+          "ar": "رهاب المثلية",
+          "fa": "همجنس‌گراهراسی",
+          "ur": "ہم جنس پرستوں سے نفرت",
+          "am": "ተመሳሳይ ጾታ ወዳዶችን መጥላት",
+          "ml": "സ്വവർഗ്ഗാനുരാഗ വിദ്വേഷം",
+          "ta": "தன்பாலீர்ப்பு வெறுப்பு",
+          "tl": "homopobya",
+          "ps": "له همجنسګرایانو کرکه",
+          "ro": "homofobie",
+          "ru": "гомофобия",
+          "fr": "homophobie",
+          "hi": "समलैंगिक-द्वेष",
+          "es": "homofobia"
+         }
+        },
+        {
+         "word": "bisexual",
+         "parts": [
+          {
+           "surface": "bi",
+           "type": "prefix",
+           "meaning": "two",
+           "translations": {
+            "zh-Hans": "二",
+            "zh-Hant": "二",
+            "ja": "二",
+            "ko": "둘",
+            "vi": "hai",
+            "ar": "اثنان",
+            "fa": "دو",
+            "ur": "دو",
+            "am": "ሁለት",
+            "ml": "രണ്ട്",
+            "ta": "இரண்டு",
+            "tl": "dalawa",
+            "ps": "دوه",
+            "ro": "doi",
+            "ru": "два",
+            "fr": "deux",
+            "hi": "दो",
+            "es": "dos"
+           }
+          },
+          {
+           "surface": "sexual",
+           "type": "root",
+           "meaning": "sexual attraction",
+           "translations": {
+            "zh-Hans": "性吸引",
+            "zh-Hant": "性吸引力",
+            "ja": "性的な惹かれ",
+            "ko": "성적 끌림",
+            "vi": "hấp dẫn tình dục",
+            "ar": "الانجذاب الجنسي",
+            "fa": "کشش جنسی",
+            "ur": "جنسی کشش",
+            "am": "የጾታ መሳሳብ",
+            "ml": "ലൈംഗിക ആകർഷണം",
+            "ta": "பாலியல் ஈர்ப்பு",
+            "tl": "seksuwal na atraksiyon",
+            "ps": "جنسي کشش",
+            "ro": "atracție sexuală",
+            "ru": "сексуальное влечение",
+            "fr": "attirance sexuelle",
+            "hi": "यौन आकर्षण",
+            "es": "atracción sexual"
+           }
+          }
+         ],
+         "root": "sexual",
+         "meaning": "Attracted to more than one gender.",
+         "example": "",
+         "translations": {
+          "zh-Hans": "双性恋",
+          "zh-Hant": "雙性戀",
+          "ja": "バイセクシュアル（両性愛）",
+          "ko": "양성애",
+          "vi": "song tính",
+          "ar": "ثنائي الميول الجنسية",
+          "fa": "دوجنس‌گرا",
+          "ur": "دوجنس پسند",
+          "am": "ሁለቱንም ጾታ ወዳድ",
+          "ml": "ഉഭയലിംഗാനുരാഗി",
+          "ta": "இருபால் ஈர்ப்புள்ள",
+          "tl": "bisekswal",
+          "ps": "دواړو جنسونو ته مایل",
+          "ro": "bisexual",
+          "ru": "бисексуальный",
+          "fr": "bisexuel",
+          "hi": "उभयलैंगिक",
+          "es": "bisexual"
+         }
+        },
+        {
+         "word": "pansexual",
+         "parts": [
+          {
+           "surface": "pan",
+           "type": "prefix",
+           "meaning": "all",
+           "translations": {
+            "zh-Hans": "全",
+            "zh-Hant": "全",
+            "ja": "すべて",
+            "ko": "모든",
+            "vi": "tất cả",
+            "ar": "الكل",
+            "fa": "همه",
+            "ur": "سب",
+            "am": "ሁሉም",
+            "ml": "എല്ലാം",
+            "ta": "அனைத்தும்",
+            "tl": "lahat",
+            "ps": "ټول",
+            "ro": "tot",
+            "ru": "весь",
+            "fr": "tout",
+            "hi": "सब",
+            "es": "todo"
+           }
+          },
+          {
+           "surface": "sexual",
+           "type": "root",
+           "meaning": "sexual attraction",
+           "translations": {
+            "zh-Hans": "性吸引",
+            "zh-Hant": "性吸引力",
+            "ja": "性的な惹かれ",
+            "ko": "성적 끌림",
+            "vi": "hấp dẫn tình dục",
+            "ar": "الانجذاب الجنسي",
+            "fa": "کشش جنسی",
+            "ur": "جنسی کشش",
+            "am": "የጾታ መሳሳብ",
+            "ml": "ലൈംഗിക ആകർഷണം",
+            "ta": "பாலியல் ஈர்ப்பு",
+            "tl": "seksuwal na atraksiyon",
+            "ps": "جنسي کشش",
+            "ro": "atracție sexuală",
+            "ru": "сексуальное влечение",
+            "fr": "attirance sexuelle",
+            "hi": "यौन आकर्षण",
+            "es": "atracción sexual"
+           }
+          }
+         ],
+         "root": "sexual",
+         "meaning": "Experiencing attraction regardless of gender.",
+         "example": "",
+         "translations": {
+          "zh-Hans": "泛性恋",
+          "zh-Hant": "泛性戀",
+          "ja": "パンセクシュアル（全性愛）",
+          "ko": "범성애",
+          "vi": "toàn tính",
+          "ar": "شامل الميول الجنسية",
+          "fa": "همه‌جنس‌گرا",
+          "ur": "ہر جنس کی طرف مائل",
+          "am": "ጾታ ሳይለይ የሚሳብ",
+          "ml": "ലിംഗഭേദമില്ലാതെ ആകർഷണമുള്ള",
+          "ta": "அனைத்துப்பால் ஈர்ப்புள்ள",
+          "tl": "pansekswal",
+          "ps": "هر جنس ته مایل",
+          "ro": "pansexual",
+          "ru": "пансексуальный",
+          "fr": "pansexuel",
+          "hi": "सर्वलैंगिक",
+          "es": "pansexual"
+         }
+        },
+        {
+         "word": "asexual",
+         "parts": [
+          {
+           "surface": "a",
+           "type": "prefix",
+           "meaning": "not/without",
+           "translations": {
+            "zh-Hans": "无",
+            "zh-Hant": "無",
+            "ja": "ない",
+            "ko": "없음 / 아님",
+            "vi": "không",
+            "ar": "بدون / لا",
+            "fa": "بدون / نه",
+            "ur": "بغیر / نہ",
+            "am": "ያለ / አይ",
+            "ml": "ഇല്ലാതെ / അല്ല",
+            "ta": "இல்லாமல் / அல்ல",
+            "tl": "walang / hindi",
+            "ps": "پرته / نه",
+            "ro": "fără / non",
+            "ru": "без / не",
+            "fr": "sans / non",
+            "hi": "बिना / अ",
+            "es": "no/sin"
+           }
+          },
+          {
+           "surface": "sexual",
+           "type": "root",
+           "meaning": "sexual attraction",
+           "translations": {
+            "zh-Hans": "性吸引",
+            "zh-Hant": "性吸引力",
+            "ja": "性的な惹かれ",
+            "ko": "성적 끌림",
+            "vi": "hấp dẫn tình dục",
+            "ar": "الانجذاب الجنسي",
+            "fa": "کشش جنسی",
+            "ur": "جنسی کشش",
+            "am": "የጾታ መሳሳብ",
+            "ml": "ലൈംഗിക ആകർഷണം",
+            "ta": "பாலியல் ஈர்ப்பு",
+            "tl": "seksuwal na atraksiyon",
+            "ps": "جنسي کشش",
+            "ro": "atracție sexuală",
+            "ru": "сексуальное влечение",
+            "fr": "attirance sexuelle",
+            "hi": "यौन आकर्षण",
+            "es": "atracción sexual"
+           }
+          }
+         ],
+         "root": "sexual",
+         "meaning": "Experiencing little or no sexual attraction.",
+         "example": "",
+         "translations": {
+          "zh-Hans": "无性恋",
+          "zh-Hant": "無性戀",
+          "ja": "アセクシュアル（無性愛）",
+          "ko": "무성애",
+          "vi": "vô tính luyến ái",
+          "ar": "لاجنسي",
+          "fa": "بی‌جنس‌گرا",
+          "ur": "جنسی کشش نہ رکھنے والا",
+          "am": "የጾታዊ መሳብ የሌለው",
+          "ml": "അലൈംഗിക",
+          "ta": "பாலீர்ப்பற்ற",
+          "tl": "asekswal",
+          "ps": "جنسي کشش نه لرونکی",
+          "ro": "asexual",
+          "ru": "асексуальный",
+          "fr": "asexuel",
+          "hi": "अलैंगिक",
+          "es": "asexual"
+         }
+        },
+        {
+         "word": "aromantic",
+         "parts": [
+          {
+           "surface": "a",
+           "type": "prefix",
+           "meaning": "not/without",
+           "translations": {
+            "zh-Hans": "无",
+            "zh-Hant": "無",
+            "ja": "ない",
+            "ko": "없음 / 아님",
+            "vi": "không",
+            "ar": "بدون / لا",
+            "fa": "بدون / نه",
+            "ur": "بغیر / نہ",
+            "am": "ያለ / አይ",
+            "ml": "ഇല്ലാതെ / അല്ല",
+            "ta": "இல்லாமல் / அல்ல",
+            "tl": "walang / hindi",
+            "ps": "پرته / نه",
+            "ro": "fără / non",
+            "ru": "без / не",
+            "fr": "sans / non",
+            "hi": "बिना / अ",
+            "es": "no/sin"
+           }
+          },
+          {
+           "surface": "romantic",
+           "type": "root",
+           "meaning": "romantic attraction",
+           "translations": {
+            "zh-Hans": "浪漫吸引",
+            "zh-Hant": "浪漫吸引力",
+            "ja": "恋愛的な惹かれ",
+            "ko": "연애적 끌림",
+            "vi": "hấp dẫn lãng mạn",
+            "ar": "الانجذاب العاطفي",
+            "fa": "کشش عاشقانه",
+            "ur": "رومانوی کشش",
+            "am": "የፍቅር መሳሳብ",
+            "ml": "പ്രണയാകർഷണം",
+            "ta": "காதல் ஈர்ப்பு",
+            "tl": "romantikong atraksiyon",
+            "ps": "عاشقانه کشش",
+            "ro": "atracție romantică",
+            "ru": "романтическое влечение",
+            "fr": "attirance romantique",
+            "hi": "प्रेम आकर्षण",
+            "es": "atracción romántica"
+           }
+          }
+         ],
+         "root": "romantic",
+         "meaning": "Experiencing little or no romantic attraction.",
+         "example": "",
+         "translations": {
+          "zh-Hans": "无浪漫倾向",
+          "zh-Hant": "無浪漫傾向",
+          "ja": "アロマンティック",
+          "ko": "무로맨틱",
+          "vi": "không có hấp dẫn lãng mạn",
+          "ar": "بلا انجذاب رومانسي",
+          "fa": "بدون کشش عاشقانه",
+          "ur": "رومانوی کشش نہ رکھنے والا",
+          "am": "የፍቅር መሳብ የሌለው",
+          "ml": "പ്രണയാകർഷണമില്ലാത്ത",
+          "ta": "காதல் ஈர்ப்பற்ற",
+          "tl": "walang romantikong atraksiyon",
+          "ps": "عاشقانه کشش نه لرونکی",
+          "ro": "aromantic",
+          "ru": "аромантичный",
+          "fr": "aromantique",
+          "hi": "प्रणय-आकर्षण रहित",
+          "es": "arromántico"
+         }
+        },
+        {
+         "word": "intersex",
+         "parts": [
+          {
+           "surface": "inter",
+           "type": "prefix",
+           "meaning": "between",
+           "translations": {
+            "zh-Hans": "之间",
+            "zh-Hant": "之間",
+            "ja": "間",
+            "ko": "사이",
+            "vi": "giữa",
+            "ar": "بين",
+            "fa": "میان",
+            "ur": "درمیان",
+            "am": "በ…መካከል",
+            "ml": "ഇടയിൽ",
+            "ta": "இடையே",
+            "tl": "pagitan",
+            "ps": "ترمنځ",
+            "ro": "între",
+            "ru": "между",
+            "fr": "entre",
+            "hi": "बीच में",
+            "es": "entre"
+           }
+          },
+          {
+           "surface": "sex",
+           "type": "root",
+           "meaning": "physical sex",
+           "translations": {
+            "zh-Hans": "生理性别",
+            "zh-Hant": "生理性別",
+            "ja": "身体的な性",
+            "ko": "생물학적 성",
+            "vi": "giới tính sinh học",
+            "ar": "الجنس البيولوجي",
+            "fa": "جنس زیستی",
+            "ur": "حیاتیاتی جنس",
+            "am": "ሥነ ሕይወታዊ ጾታ",
+            "ml": "ശാരീരിക ലിംഗം",
+            "ta": "உடற்பால்",
+            "tl": "biyolohikal na kasarian",
+            "ps": "بیولوژیکي جنس",
+            "ro": "sex biologic",
+            "ru": "биологический пол",
+            "fr": "sexe biologique",
+            "hi": "जैविक लिंग",
+            "es": "sexo biológico"
+           }
+          }
+         ],
+         "root": "sex",
+         "meaning": "Born with physical sex characteristics that sit between typical definitions of male and female bodies.",
+         "example": "",
+         "translations": {
+          "zh-Hans": "间性人",
+          "zh-Hant": "雙性人",
+          "ja": "インターセックス",
+          "ko": "간성",
+          "vi": "liên giới tính",
+          "ar": "ذو خصائص جنسية متباينة",
+          "fa": "میان‌جنسی",
+          "ur": "درمیانی جنسی خصوصیات والا",
+          "am": "የሁለቱም ጾታ ባሕርይ ያለው",
+          "ml": "ഇടയിലുള്ള ലൈംഗിക സവിശേഷതകളുള്ള",
+          "ta": "இடைப்பாலினம்",
+          "tl": "interseks",
+          "ps": "منځني جنسي ځانګړنې لرونکی",
+          "ro": "intersex",
+          "ru": "интерсекс",
+          "fr": "intersexe",
+          "hi": "अंतरलिंगी",
+          "es": "intersexual"
+         }
+        },
+        {
+         "word": "decriminalise",
+         "parts": [
+          {
+           "surface": "de",
+           "type": "prefix",
+           "meaning": "undo, reverse",
+           "translations": {
+            "zh-Hans": "撤销、逆转",
+            "zh-Hant": "撤銷、逆轉",
+            "ja": "元に戻す、逆にする",
+            "ko": "되돌리다, 뒤집다",
+            "vi": "hoàn tác, đảo ngược",
+            "ar": "يفكّ، يعكس",
+            "fa": "لغو کردن، معکوس کردن",
+            "ur": "الٹنا، پلٹنا",
+            "am": "መቀልበስ፣ መገልበጥ",
+            "ml": "പഴയപടിയാക്കുക, വിപരീതമാക്കുക",
+            "ta": "செயல்தவிர், தலைகீழாக்கு",
+            "tl": "bawiin, baliktarin",
+            "ps": "بیرته کول، ګرځول",
+            "ro": "a desface, a inversa",
+            "ru": "отменять, обращать",
+            "fr": "défaire, inverser",
+            "hi": "पलटना, उलटना",
+            "es": "deshacer, invertir"
+           }
+          },
+          {
+           "surface": "crimin",
+           "type": "root",
+           "meaning": "crime",
+           "translations": {
+            "zh-Hans": "犯罪",
+            "zh-Hant": "犯罪",
+            "ja": "犯罪",
+            "ko": "범죄",
+            "vi": "tội phạm",
+            "ar": "جريمة",
+            "fa": "جرم",
+            "ur": "جرم",
+            "am": "ወንጀል",
+            "ml": "കുറ്റം",
+            "ta": "குற்றம்",
+            "tl": "krimen",
+            "ps": "جرم",
+            "ro": "infracțiune",
+            "ru": "преступление",
+            "fr": "crime",
+            "hi": "अपराध",
+            "es": "delito"
+           }
+          },
+          {
+           "surface": "alise",
+           "type": "suffix",
+           "meaning": "to make",
+           "translations": {
+            "zh-Hans": "使成為 / 使成为",
+            "zh-Hant": "使成為 / 使成爲",
+            "ja": "化する",
+            "ko": "화하다",
+            "vi": "làm cho",
+            "ar": "جعل",
+            "fa": "ساختن",
+            "ur": "بنانا",
+            "am": "ማድረግ",
+            "ml": "ആക്കുക",
+            "ta": "ஆக்குதல்",
+            "tl": "gawin",
+            "ps": "جوړول",
+            "ro": "a face",
+            "ru": "делать",
+            "fr": "rendre",
+            "hi": "बनाना",
+            "es": "hacer"
+           }
+          }
+         ],
+         "root": "crimin",
+         "meaning": "To change the law so something stops being a crime.",
+         "example": "",
+         "translations": {
+          "zh-Hans": "去罪化",
+          "zh-Hant": "除罪化",
+          "ja": "非犯罪化する",
+          "ko": "비범죄화하다",
+          "vi": "phi hình sự hóa",
+          "ar": "إلغاء التجريم",
+          "fa": "جرم‌زدایی کردن",
+          "ur": "جرم کے زمرے سے نکالنا",
+          "am": "ከወንጀልነት ማውጣት",
+          "ml": "കുറ്റകരമല്ലാതാക്കുക",
+          "ta": "குற்றமற்றதாக்கு",
+          "tl": "gawing hindi na krimen",
+          "ps": "له جرمونو څخه ایستل",
+          "ro": "a dezincrimina",
+          "ru": "декриминализировать",
+          "fr": "dépénaliser",
+          "hi": "अपराधमुक्त करना",
+          "es": "despenalizar"
+         }
+        }
+       ],
+       "path": "year-10/work-life-education/wear-it-purple"
+      },
+      {
+       "id": "stress",
+       "name": "Session 11 · Managing stress",
+       "interactive": true,
+       "words": [
+        {
+         "word": "adrenaline",
+         "parts": [
+          {
+           "surface": "ad",
+           "type": "prefix",
+           "meaning": "toward",
+           "translations": {
+            "zh-Hans": "向",
+            "zh-Hant": "向",
+            "ja": "～へ",
+            "ko": "향하여",
+            "vi": "hướng",
+            "ar": "نحو / إلى",
+            "fa": "به",
+            "ur": "کی طرف",
+            "am": "ወደ",
+            "ml": "നേരെ",
+            "ta": "நோக்கி",
+            "tl": "patungo",
+            "ps": "پر لور",
+            "ro": "spre",
+            "ru": "к",
+            "fr": "vers",
+            "hi": "की ओर",
+            "es": "hacia"
+           }
+          },
+          {
+           "surface": "ren",
+           "type": "root",
+           "meaning": "kidney",
+           "translations": {
+            "zh-Hans": "肾脏",
+            "zh-Hant": "腎臟",
+            "ja": "腎臓",
+            "ko": "신장",
+            "vi": "thận",
+            "ar": "كلية",
+            "fa": "کلیه",
+            "ur": "گردہ",
+            "am": "ኩላሊት",
+            "ml": "വൃക്ക",
+            "ta": "சிறுநீரகம்",
+            "tl": "bato",
+            "ps": "پښتورګی",
+            "ro": "rinichi",
+            "ru": "почка",
+            "fr": "rein",
+            "hi": "गुर्दा",
+            "es": "riñón"
+           }
+          },
+          {
+           "surface": "al",
+           "type": "suffix",
+           "meaning": "relating to",
+           "translations": {
+            "zh-Hans": "……的",
+            "zh-Hant": "……的",
+            "ja": "～の",
+            "ko": "관련된",
+            "vi": "thuộc về",
+            "ar": "متعلق بـ",
+            "fa": "وابسته به",
+            "ur": "متعلق",
+            "am": "ተያያዥ",
+            "ml": "ബന്ധപ്പെട്ട",
+            "ta": "தொடர்பான",
+            "tl": "may kaugnayan sa",
+            "ps": "اړوند",
+            "ro": "legat de",
+            "ru": "относящийся к",
+            "fr": "relatif à",
+            "hi": "संबंधी",
+            "es": "relativo a"
+           }
+          },
+          {
+           "surface": "ine",
+           "type": "suffix",
+           "meaning": "chemical substance",
+           "translations": {
+            "zh-Hans": "化学物质",
+            "zh-Hant": "化學物質",
+            "ja": "化学物質",
+            "ko": "화학 물질",
+            "vi": "chất hóa học",
+            "ar": "مادة كيميائية",
+            "fa": "مادهٔ شیمیایی",
+            "ur": "کیمیائی مادہ",
+            "am": "ኬሚካዊ ንጥረ ነገር",
+            "ml": "രാസവസ്തു",
+            "ta": "வேதிப்பொருள்",
+            "tl": "kemikal na sangkap",
+            "ps": "کیمیاوي ماده",
+            "ro": "substanță chimică",
+            "ru": "химическое вещество",
+            "fr": "substance chimique",
+            "hi": "रासायनिक पदार्थ",
+            "es": "sustancia química"
+           }
+          }
+         ],
+         "root": "ren",
+         "meaning": "A hormone your body releases when it senses a challenge. It speeds up your heart and breathing.",
+         "example": "",
+         "translations": {
+          "zh-Hans": "肾上腺素",
+          "zh-Hant": "腎上腺素",
+          "ja": "アドレナリン",
+          "ko": "아드레날린",
+          "vi": "adrenalin",
+          "ar": "الأدرينالين",
+          "fa": "آدرنالین",
+          "ur": "ایڈرینالین",
+          "am": "አድሬናሊን",
+          "ml": "അഡ്രിനാലിൻ",
+          "ta": "அட்ரினலின்",
+          "tl": "adrenalina",
+          "ps": "اډرینالین",
+          "ro": "adrenalină",
+          "ru": "адреналин",
+          "fr": "adrénaline",
+          "hi": "एड्रेनालिन",
+          "es": "adrenalina"
+         }
+        },
+        {
+         "word": "tension",
+         "parts": [
+          {
+           "surface": "tens",
+           "type": "root",
+           "meaning": "stretch/aim",
+           "translations": {
+            "zh-Hans": "伸展/引导",
+            "zh-Hant": "伸展/引導",
+            "ja": "伸ばす・向ける",
+            "ko": "뻗다・향하다",
+            "vi": "hướng",
+            "ar": "يمتد/يوجه",
+            "fa": "کشیدن/هدایت",
+            "ur": "کھینچنا/رخ کرنا",
+            "am": "መዘርጋት",
+            "ml": "നീട്ടുക/നയിക്കുക",
+            "ta": "நீட்டு/திசைப்படுத்து",
+            "tl": "unatin/ituon",
+            "ps": "غځول",
+            "ro": "a întinde/a îndrepta",
+            "ru": "тянуть/направлять",
+            "fr": "étirer/diriger",
+            "hi": "खींचना/निर्देशित करना",
+            "es": "estirar/dirigir"
+           }
+          },
+          {
+           "surface": "ion",
+           "type": "suffix",
+           "meaning": "act, process or result of",
+           "translations": {
+            "zh-Hans": "过程/动作",
+            "zh-Hant": "過程/動作",
+            "ja": "過程/作用",
+            "ko": "과정/작용",
+            "vi": "quá trình/hành động",
+            "ar": "عملية/فعل",
+            "fa": "فرایند/عمل",
+            "ur": "عمل/فعل",
+            "am": "ሂደት/ድርጊት",
+            "ml": "പ്രക്രിയ/പ്രവർത്തനം",
+            "ta": "செயல்முறை/செயல்",
+            "tl": "proseso/kilos",
+            "ps": "بهیر/کړنه",
+            "ro": "proces/acțiune",
+            "ru": "процесс/действие",
+            "fr": "processus/action",
+            "hi": "प्रक्रिया/क्रिया",
+            "es": "proceso/acción"
+           }
+          }
+         ],
+         "root": "tens",
+         "meaning": "Tightness, in your muscles or in a situation.",
+         "example": "",
+         "translations": {
+          "zh-Hans": "紧张",
+          "zh-Hant": "緊繃",
+          "ja": "緊張",
+          "ko": "긴장",
+          "vi": "sự căng thẳng",
+          "ar": "توتّر",
+          "fa": "تنش",
+          "ur": "تناؤ",
+          "am": "ውጥረት",
+          "ml": "പിരിമുറുക്കം",
+          "ta": "இறுக்கம்",
+          "tl": "tensiyon",
+          "ps": "کشش",
+          "ro": "tensiune",
+          "ru": "напряжение",
+          "fr": "tension",
+          "hi": "तनाव",
+          "es": "tensión"
+         }
+        },
+        {
+         "word": "chronic",
+         "parts": [
+          {
+           "surface": "chron",
+           "type": "root",
+           "meaning": "time",
+           "translations": {
+            "zh-Hans": "时间",
+            "zh-Hant": "時間",
+            "ja": "時間",
+            "ko": "시간",
+            "vi": "thời gian",
+            "ar": "وقت",
+            "fa": "زمان",
+            "ur": "وقت",
+            "am": "ጊዜ",
+            "ml": "സമയം",
+            "ta": "நேரம்",
+            "tl": "oras",
+            "ps": "وخت",
+            "ro": "timp",
+            "ru": "время",
+            "fr": "temps",
+            "hi": "समय",
+            "es": "tiempo"
+           }
+          },
+          {
+           "surface": "ic",
+           "type": "suffix",
+           "meaning": "relating to",
+           "translations": {
+            "zh-Hans": "……的",
+            "zh-Hant": "……的",
+            "ja": "～の",
+            "ko": "관련된",
+            "vi": "thuộc về",
+            "ar": "متعلّق بـ",
+            "fa": "مربوط به",
+            "ur": "متعلق",
+            "am": "ተያያዥ",
+            "ml": "ബന്ധപ്പെട്ട",
+            "ta": "தொடர்பான",
+            "tl": "kaugnay sa",
+            "ps": "اړوند",
+            "ro": "legat de",
+            "ru": "относящийся",
+            "fr": "relatif à",
+            "hi": "संबंधी",
+            "es": "relativo a"
+           }
+          }
+         ],
+         "root": "chron",
+         "meaning": "Lasting a long time or keeps coming back.",
+         "example": "",
+         "translations": {
+          "zh-Hans": "慢性的",
+          "zh-Hant": "慢性的",
+          "ja": "慢性の",
+          "ko": "만성적",
+          "vi": "mãn tính",
+          "ar": "مزمن",
+          "fa": "مزمن",
+          "ur": "دائمی",
+          "am": "ሥር የሰደደ",
+          "ml": "വിട്ടുമാറാത്ത",
+          "ta": "நாள்பட்ட",
+          "tl": "pangmatagalan",
+          "ps": "اوږدمهاله",
+          "ro": "cronic",
+          "ru": "хронический",
+          "fr": "chronique",
+          "hi": "दीर्घकालिक",
+          "es": "crónico"
+         }
+        },
+        {
+         "word": "cardiovascular",
+         "parts": [
+          {
+           "surface": "cardio",
+           "type": "root",
+           "meaning": "heart",
+           "translations": {
+            "zh-Hans": "心",
+            "zh-Hant": "心",
+            "ja": "心",
+            "ko": "마음",
+            "vi": "trái tim",
+            "ar": "قلب",
+            "fa": "قلب",
+            "ur": "دل",
+            "am": "ልብ",
+            "ml": "ഹൃദയം",
+            "ta": "இதயம்",
+            "tl": "puso",
+            "ps": "زړه",
+            "ro": "inimă",
+            "ru": "сердце",
+            "fr": "cœur",
+            "hi": "हृदय",
+            "es": "corazón"
+           }
+          },
+          {
+           "surface": "vascul",
+           "type": "root",
+           "meaning": "small vessel",
+           "translations": {
+            "zh-Hans": "小血管",
+            "zh-Hant": "小血管",
+            "ja": "小さな血管",
+            "ko": "작은 혈관",
+            "vi": "mạch nhỏ",
+            "ar": "وعاء صغير",
+            "fa": "رگ کوچک",
+            "ur": "چھوٹی نالی",
+            "am": "ትንሽ ቧንቧ",
+            "ml": "ചെറിയ കുഴൽ",
+            "ta": "சிறு நாளம்",
+            "tl": "maliit na daluyan",
+            "ps": "کوچنی رګ",
+            "ro": "vas mic",
+            "ru": "маленький сосуд",
+            "fr": "petit vaisseau",
+            "hi": "छोटी नली",
+            "es": "vaso pequeño"
+           }
+          },
+          {
+           "surface": "ar",
+           "type": "suffix",
+           "meaning": "relating to",
+           "translations": {
+            "zh-Hans": "与…有关的",
+            "zh-Hant": "與…有關的",
+            "ja": "～の",
+            "ko": "관련된",
+            "vi": "thuộc về",
+            "ar": "متعلق بـ",
+            "fa": "مربوط",
+            "ur": "سے متعلق",
+            "am": "የሚመለከት",
+            "ml": "സംബന്ധിച്ച",
+            "ta": "தொடர்பான",
+            "tl": "may kaugnayan sa",
+            "ps": "اړوند",
+            "ro": "referitor la",
+            "ru": "относящийся к",
+            "fr": "relatif à",
+            "hi": "से संबंधित",
+            "es": "relacionado con"
+           }
+          }
+         ],
+         "root": "cardio",
+         "meaning": "To do with the heart and blood vessels.",
+         "example": "",
+         "translations": {
+          "zh-Hans": "心血管的",
+          "zh-Hant": "心血管的",
+          "ja": "心血管の",
+          "ko": "심혈관의",
+          "vi": "tim mạch",
+          "ar": "قلبي وعائي",
+          "fa": "قلبی‌عروقی",
+          "ur": "قلبی و عروقی",
+          "am": "የልብና የደም ቧንቧ",
+          "ml": "ഹൃദയ രക്തക്കുഴൽ സംബന്ധമായ",
+          "ta": "இதய இரத்தநாள",
+          "tl": "ng puso at mga daluyan ng dugo",
+          "ps": "د زړه او رګونو",
+          "ro": "cardiovascular",
+          "ru": "сердечно-сосудистый",
+          "fr": "cardiovasculaire",
+          "hi": "हृदय-संवहनी",
+          "es": "cardiovascular"
+         }
+        },
+        {
+         "word": "immune",
+         "parts": [
+          {
+           "surface": "im",
+           "type": "prefix",
+           "meaning": "not",
+           "translations": {
+            "zh-Hans": "不/非",
+            "zh-Hant": "不/非",
+            "ja": "不",
+            "ko": "비-",
+            "vi": "không",
+            "ar": "غير",
+            "fa": "غیر",
+            "ur": "غیر",
+            "am": "ያልሆነ",
+            "ml": "അല്ലാത്ത",
+            "ta": "இல்லாத",
+            "tl": "hindi",
+            "ps": "نه",
+            "ro": "ne-",
+            "ru": "не-",
+            "fr": "non",
+            "hi": "अ-",
+            "es": "no / opuesto"
+           }
+          },
+          {
+           "surface": "mune",
+           "type": "root",
+           "meaning": "duty",
+           "translations": {
+            "zh-Hans": "义务",
+            "zh-Hant": "義務",
+            "ja": "義務",
+            "ko": "의무",
+            "vi": "nghĩa vụ",
+            "ar": "واجب",
+            "fa": "وظیفه",
+            "ur": "فرض",
+            "am": "ግዴታ",
+            "ml": "കടമ",
+            "ta": "கடமை",
+            "tl": "tungkulin",
+            "ps": "دنده",
+            "ro": "datorie",
+            "ru": "обязанность",
+            "fr": "devoir",
+            "hi": "कर्तव्य",
+            "es": "deber"
+           }
+          }
+         ],
+         "root": "mune",
+         "meaning": "Protected from something, especially illness.",
+         "example": "",
+         "translations": {
+          "zh-Hans": "免疫的",
+          "zh-Hant": "免疫的",
+          "ja": "免疫の",
+          "ko": "면역의",
+          "vi": "miễn dịch",
+          "ar": "مناعي",
+          "fa": "ایمنی",
+          "ur": "مدافعتی",
+          "am": "የበሽታ የመከላከል",
+          "ml": "രോഗപ്രതിരോധ",
+          "ta": "நோய் எதிர்ப்பு",
+          "tl": "imyune",
+          "ps": "معافیتي",
+          "ro": "imun",
+          "ru": "иммунный",
+          "fr": "immunitaire",
+          "hi": "प्रतिरक्षा",
+          "es": "inmune"
+         }
+        },
+        {
+         "word": "symptom",
+         "parts": [
+          {
+           "surface": "sym",
+           "type": "prefix",
+           "meaning": "together",
+           "translations": {
+            "zh-Hans": "一起",
+            "zh-Hant": "一起",
+            "ja": "共に",
+            "ko": "함께",
+            "vi": "cùng",
+            "ar": "معاً",
+            "fa": "باهم",
+            "ur": "اکٹھے",
+            "am": "አንድ ላይ",
+            "ml": "ഒരുമിച്ച്",
+            "ta": "ஒன்றாக",
+            "tl": "magkasama",
+            "ps": "يوځای",
+            "ro": "împreună",
+            "ru": "вместе",
+            "fr": "ensemble",
+            "hi": "एक साथ",
+            "es": "juntos"
+           }
+          },
+          {
+           "surface": "ptom",
+           "type": "root",
+           "meaning": "fall",
+           "translations": {
+            "zh-Hans": "落下",
+            "zh-Hant": "落下",
+            "ja": "落ちる",
+            "ko": "떨어지다",
+            "vi": "rơi",
+            "ar": "سقوط",
+            "fa": "افتادن",
+            "ur": "گرنا",
+            "am": "መውደቅ",
+            "ml": "വീഴുക",
+            "ta": "விழு",
+            "tl": "mahulog",
+            "ps": "راپریوتل",
+            "ro": "a cădea",
+            "ru": "падать",
+            "fr": "tomber",
+            "hi": "गिरना",
+            "es": "caer"
+           }
+          }
+         ],
+         "root": "ptom",
+         "meaning": "A sign that something is going on in your body or mind.",
+         "example": "",
+         "translations": {
+          "zh-Hans": "症状",
+          "zh-Hant": "症狀",
+          "ja": "症状",
+          "ko": "증상",
+          "vi": "triệu chứng",
+          "ar": "عَرَض مرضي",
+          "fa": "علامت بیماری",
+          "ur": "علامت",
+          "am": "ምልክት",
+          "ml": "രോഗലക്ഷണം",
+          "ta": "அறிகுறி",
+          "tl": "sintomas",
+          "ps": "د ناروغۍ نښه",
+          "ro": "simptom",
+          "ru": "симптом",
+          "fr": "symptôme",
+          "hi": "लक्षण",
+          "es": "síntoma"
+         }
+        },
+        {
+         "word": "procrastinate",
+         "parts": [
+          {
+           "surface": "pro",
+           "type": "prefix",
+           "meaning": "forward",
+           "translations": {
+            "zh-Hans": "在前 / 向前",
+            "zh-Hant": "在前 / 向前",
+            "ja": "前に / 前方へ",
+            "ko": "이전에 / 앞으로",
+            "vi": "trước / về phía trước",
+            "ar": "قبل / إلى الأمام",
+            "fa": "پیش / جلو",
+            "ur": "پہلے / آگے",
+            "am": "በፊት / ወደፊት",
+            "ml": "മുമ്പ് / മുന്നോട്ട്",
+            "ta": "முன் / முன்னோக்கி",
+            "tl": "bago / pasulong",
+            "ps": "مخکې / وړاندې",
+            "ro": "înainte",
+            "ru": "перед / вперёд",
+            "fr": "avant / en avant",
+            "hi": "पहले / आगे",
+            "es": "antes / adelante"
+           }
+          },
+          {
+           "surface": "crastin",
+           "type": "root",
+           "meaning": "tomorrow",
+           "translations": {
+            "zh-Hans": "明天",
+            "zh-Hant": "明天",
+            "ja": "明日",
+            "ko": "내일",
+            "vi": "ngày mai",
+            "ar": "غدًا",
+            "fa": "فردا",
+            "ur": "کل",
+            "am": "ነገ",
+            "ml": "നാളെ",
+            "ta": "நாளை",
+            "tl": "bukas",
+            "ps": "سبا",
+            "ro": "mâine",
+            "ru": "завтра",
+            "fr": "demain",
+            "hi": "कल",
+            "es": "mañana"
+           }
+          },
+          {
+           "surface": "ate",
+           "type": "suffix",
+           "meaning": "to make or do",
+           "translations": {
+            "zh-Hans": "使…化",
+            "zh-Hant": "使…化",
+            "ja": "〜化する",
+            "ko": "만들다",
+            "vi": "làm",
+            "ar": "جعل",
+            "fa": "ساختن",
+            "ur": "بنانا",
+            "am": "ማድረግ",
+            "ml": "ഉണ്ടാക്കുക",
+            "ta": "செய்தல்",
+            "tl": "gumawa",
+            "ps": "لرونکی/جوړونکی",
+            "ro": "a face",
+            "ru": "делать",
+            "fr": "rendre",
+            "hi": "बनाना",
+            "es": "tener/hacer"
+           }
+          }
+         ],
+         "root": "crastin",
+         "meaning": "To keep putting something off until later.",
+         "example": "",
+         "translations": {
+          "zh-Hans": "拖延",
+          "zh-Hant": "拖延",
+          "ja": "先延ばしにする",
+          "ko": "미루다",
+          "vi": "trì hoãn",
+          "ar": "يُسوِّف",
+          "fa": "اهمال‌کاری کردن",
+          "ur": "ٹال مٹول کرنا",
+          "am": "ማጓተት",
+          "ml": "നീട്ടിവയ്ക്കുക",
+          "ta": "தள்ளிப்போடு",
+          "tl": "magpaliban",
+          "ps": "ځنډول",
+          "ro": "a amâna",
+          "ru": "откладывать на потом",
+          "fr": "procrastiner",
+          "hi": "टालमटोल करना",
+          "es": "procrastinar"
+         }
+        },
+        {
+         "word": "perspective",
+         "parts": [
+          {
+           "surface": "per",
+           "type": "prefix",
+           "meaning": "through",
+           "translations": {
+            "zh-Hans": "穿过／彻底",
+            "zh-Hant": "穿過／徹底",
+            "ja": "通して／徹底的に",
+            "ko": "~을 통하여 / 철저히",
+            "vi": "xuyên qua / triệt để",
+            "ar": "عبر / تمامًا",
+            "fa": "از میان / کاملاً",
+            "ur": "کے ذریعے / مکمل طور پر",
+            "am": "በ...በኩል / ሙሉ በሙሉ",
+            "ml": "വഴി / പൂർണ്ണമായി",
+            "ta": "வழியாக / முழுமையாக",
+            "tl": "sa pamamagitan / lubusan",
+            "ps": "له لارې / بشپړ",
+            "ro": "prin / complet",
+            "ru": "через / полностью",
+            "fr": "à travers / complètement",
+            "hi": "के माध्यम से / पूरी तरह",
+            "es": "a través de/completamente"
+           }
+          },
+          {
+           "surface": "spect",
+           "type": "root",
+           "meaning": "look",
+           "translations": {
+            "zh-Hans": "看/观察",
+            "zh-Hant": "看/觀察",
+            "ja": "見る",
+            "ko": "보다",
+            "vi": "nhìn / xem",
+            "ar": "نظر / رؤية",
+            "fa": "نگاه کردن / دیدن",
+            "ur": "دیکھنا",
+            "am": "መመልከት",
+            "ml": "നോക്കുക/കാണുക",
+            "ta": "பார்/காண்",
+            "tl": "tumingin/makakita",
+            "ps": "کتل/لیدل",
+            "ro": "a privi / a vedea",
+            "ru": "смотреть / видеть",
+            "fr": "regarder / voir",
+            "hi": "देखना",
+            "es": "mirar / ver"
+           }
+          },
+          {
+           "surface": "ive",
+           "type": "suffix",
+           "meaning": "tending to",
+           "translations": {
+            "zh-Hans": "有…性质的",
+            "zh-Hant": "有…性質的",
+            "ja": "的な",
+            "ko": "경향",
+            "vi": "có xu hướng",
+            "ar": "ذو",
+            "fa": "گرایش به",
+            "ur": "رجحان",
+            "am": "ዝንባሌ",
+            "ml": "പ്രവണത",
+            "ta": "போக்கு",
+            "tl": "hilig",
+            "ps": "لرونکی",
+            "ro": "care are",
+            "ru": "склонный к",
+            "fr": "tendance à",
+            "hi": "प्रवृत्ति",
+            "es": "que tiende a"
+           }
+          }
+         ],
+         "root": "spect",
+         "meaning": "A way of seeing a situation, including how big or small it really is.",
+         "example": "",
+         "translations": {
+          "zh-Hans": "视角",
+          "zh-Hant": "觀點",
+          "ja": "物事の見方",
+          "ko": "관점",
+          "vi": "góc nhìn",
+          "ar": "منظور",
+          "fa": "دیدگاه",
+          "ur": "نقطۂ نظر",
+          "am": "አመለካከት",
+          "ml": "കാഴ്ചപ്പാട്",
+          "ta": "கண்ணோட்டம்",
+          "tl": "pananaw",
+          "ps": "لیدلوری",
+          "ro": "perspectivă",
+          "ru": "трезвый взгляд",
+          "fr": "prise de recul",
+          "hi": "दृष्टिकोण",
+          "es": "perspectiva"
+         }
+        },
+        {
+         "word": "acceptance",
+         "parts": [
+          {
+           "surface": "ac",
+           "type": "prefix",
+           "meaning": "toward",
+           "translations": {
+            "zh-Hans": "向",
+            "zh-Hant": "向",
+            "ja": "～へ",
+            "ko": "향하여",
+            "vi": "hướng",
+            "ar": "نحو / إلى",
+            "fa": "به",
+            "ur": "کی طرف",
+            "am": "ወደ",
+            "ml": "നേരെ",
+            "ta": "நோக்கி",
+            "tl": "patungo",
+            "ps": "پر لور",
+            "ro": "spre",
+            "ru": "к",
+            "fr": "vers",
+            "hi": "की ओर",
+            "es": "hacia"
+           }
+          },
+          {
+           "surface": "cept",
+           "type": "root",
+           "meaning": "take/seize",
+           "translations": {
+            "zh-Hans": "拿;接受",
+            "zh-Hant": "拿;接受",
+            "ja": "取る・受け取る",
+            "ko": "가지다/받다",
+            "vi": "lấy / nhận",
+            "ar": "أخذ / استقبال",
+            "fa": "گرفتن / دریافت کردن",
+            "ur": "لینا / وصول کرنا",
+            "am": "መውሰድ / መቀበል",
+            "ml": "എടുക്കുക / സ്വീകരിക്കുക",
+            "ta": "எடுத்தல் / பெறுதல்",
+            "tl": "kumuha / tumanggap",
+            "ps": "اخیستل / ترلاسه کول",
+            "ro": "a lua / a primi",
+            "ru": "брать / получать",
+            "fr": "prendre / recevoir",
+            "hi": "लेना / प्राप्त करना",
+            "es": "tomar/recibir"
+           }
+          },
+          {
+           "surface": "ance",
+           "type": "suffix",
+           "meaning": "state of",
+           "translations": {
+            "zh-Hans": "状态",
+            "zh-Hant": "狀態",
+            "ja": "状態",
+            "ko": "상태",
+            "vi": "trạng thái",
+            "ar": "حالة",
+            "fa": "حالت",
+            "ur": "حالت",
+            "am": "ሁኔታ",
+            "ml": "അവസ്ഥ",
+            "ta": "நிலை",
+            "tl": "kalagayan",
+            "ps": "حالت",
+            "ro": "stare",
+            "ru": "состояние",
+            "fr": "état",
+            "hi": "अवस्था",
+            "es": "estado de"
+           }
+          }
+         ],
+         "root": "cept",
+         "meaning": "Recognising that something has happened and can't be changed, then focusing on what you can do next.",
+         "example": "",
+         "translations": {
+          "zh-Hans": "接纳",
+          "zh-Hant": "接納",
+          "ja": "受容",
+          "ko": "수용",
+          "vi": "sự chấp nhận",
+          "ar": "قبول",
+          "fa": "پذیرش",
+          "ur": "قبولیت",
+          "am": "መቀበል",
+          "ml": "അംഗീകാരം",
+          "ta": "ஏற்றுக்கொள்ளல்",
+          "tl": "pagtanggap",
+          "ps": "منل",
+          "ro": "acceptare",
+          "ru": "принятие",
+          "fr": "acceptation",
+          "hi": "स्वीकृति",
+          "es": "aceptación"
+         }
+        },
+        {
+         "word": "resilience",
+         "parts": [
+          {
+           "surface": "re",
+           "type": "prefix",
+           "meaning": "back",
+           "translations": {
+            "zh-Hans": "回",
+            "zh-Hant": "回",
+            "ja": "後ろ",
+            "ko": "뒤로",
+            "vi": "lùi",
+            "ar": "إلى الخلف",
+            "fa": "دوباره",
+            "ur": "پیچھے",
+            "am": "ወደኋላ",
+            "ml": "പിന്നിൽ",
+            "ta": "பின்னால்",
+            "tl": "pabalik",
+            "ps": "شاته",
+            "ro": "înapoi",
+            "ru": "назад",
+            "fr": "arrière",
+            "hi": "पीछे",
+            "es": "atrás"
+           }
+          },
+          {
+           "surface": "sil",
+           "type": "root",
+           "meaning": "jump/spring",
+           "translations": {
+            "zh-Hans": "跳跃",
+            "zh-Hant": "跳躍",
+            "ja": "跳ぶ",
+            "ko": "뛰다",
+            "vi": "nhảy",
+            "ar": "قفز",
+            "fa": "پرش",
+            "ur": "چھلانگ",
+            "am": "መዝለል",
+            "ml": "ചാടുക",
+            "ta": "குதித்தல்",
+            "tl": "tumalon",
+            "ps": "ټوپ وهل",
+            "ro": "a sări",
+            "ru": "прыгать",
+            "fr": "sauter",
+            "hi": "कूदना",
+            "es": "saltar"
+           }
+          },
+          {
+           "surface": "ience",
+           "type": "suffix",
+           "meaning": "state of",
+           "translations": {
+            "zh-Hans": "状态",
+            "zh-Hant": "狀態",
+            "ja": "状態",
+            "ko": "상태",
+            "vi": "trạng thái",
+            "ar": "حالة",
+            "fa": "حالت",
+            "ur": "حالت",
+            "am": "ሁኔታ",
+            "ml": "അവസ്ഥ",
+            "ta": "நிலை",
+            "tl": "kalagayan",
+            "ps": "حالت",
+            "ro": "stare de",
+            "ru": "состояние",
+            "fr": "état de",
+            "hi": "अवस्था",
+            "es": "estado de"
+           }
+          }
+         ],
+         "root": "sil",
+         "meaning": "Being able to cope with hard things and recover from them.",
+         "example": "",
+         "translations": {
+          "zh-Hans": "心理韧性",
+          "zh-Hant": "心理韌性",
+          "ja": "レジリエンス",
+          "ko": "회복탄력성",
+          "vi": "khả năng phục hồi",
+          "ar": "المرونة النفسية",
+          "fa": "تاب‌آوری",
+          "ur": "نفسیاتی لچک",
+          "am": "የመቋቋም አቅም",
+          "ml": "പ്രതിരോധശേഷി",
+          "ta": "மீள்திறன்",
+          "tl": "katatagan",
+          "ps": "د زغم وړتیا",
+          "ro": "reziliență",
+          "ru": "резильентность",
+          "fr": "résilience",
+          "hi": "प्रत्यास्थता",
+          "es": "resiliencia"
+         }
+        }
+       ],
+       "path": "year-10/work-life-education/stress"
+      },
+      {
+       "id": "study-smarter",
+       "name": "Session 12 · Study smarter",
+       "interactive": true,
+       "words": [
+        {
+         "word": "retrieve",
+         "parts": [
+          {
+           "surface": "re",
+           "type": "prefix",
+           "meaning": "again",
+           "translations": {
+            "zh-Hans": "再次；回",
+            "zh-Hant": "再次；回",
+            "ja": "再び / 戻る",
+            "ko": "다시 / 뒤로",
+            "vi": "lại",
+            "ar": "مرة أخرى",
+            "fa": "دوباره/باز",
+            "ur": "دوبارہ / واپس",
+            "am": "እንደገና",
+            "ml": "വീണ്ടും",
+            "ta": "மீண்டும் / பின்",
+            "tl": "muli / pabalik",
+            "ps": "بیا / شاته",
+            "ro": "din nou / înapoi",
+            "ru": "снова / назад",
+            "fr": "de nouveau / en arrière",
+            "hi": "फिर से / वापस",
+            "es": "de nuevo / atrás"
+           }
+          },
+          {
+           "surface": "trieve",
+           "type": "root",
+           "meaning": "find",
+           "translations": {
+            "zh-Hans": "找到",
+            "zh-Hant": "找到",
+            "ja": "見つける",
+            "ko": "찾다",
+            "vi": "tìm",
+            "ar": "إيجاد",
+            "fa": "یافتن",
+            "ur": "ڈھونڈنا",
+            "am": "ማግኘት",
+            "ml": "കണ്ടെത്തുക",
+            "ta": "கண்டுபிடி",
+            "tl": "hanapin",
+            "ps": "موندل",
+            "ro": "a găsi",
+            "ru": "найти",
+            "fr": "trouver",
+            "hi": "ढूँढना",
+            "es": "encontrar"
+           }
+          }
+         ],
+         "root": "trieve",
+         "meaning": "To find something and bring it back. In learning: to bring something back out of your memory.",
+         "example": "",
+         "translations": {
+          "zh-Hans": "提取",
+          "zh-Hant": "提取",
+          "ja": "想起する",
+          "ko": "인출하다",
+          "vi": "truy xuất",
+          "ar": "يسترجع",
+          "fa": "بازیابی کردن",
+          "ur": "بازیافت کرنا",
+          "am": "መልሶ ማውጣት",
+          "ml": "വീണ്ടെടുക്കുക",
+          "ta": "மீட்டெடு",
+          "tl": "alalahanin",
+          "ps": "بیا رایادول",
+          "ro": "a recupera",
+          "ru": "извлекать",
+          "fr": "récupérer",
+          "hi": "पुनःप्राप्त करना",
+          "es": "recuperar"
+         }
+        },
+        {
+         "word": "retention",
+         "parts": [
+          {
+           "surface": "re",
+           "type": "prefix",
+           "meaning": "back",
+           "translations": {
+            "zh-Hans": "回",
+            "zh-Hant": "回",
+            "ja": "後ろ",
+            "ko": "뒤로",
+            "vi": "lùi",
+            "ar": "إلى الخلف",
+            "fa": "دوباره",
+            "ur": "پیچھے",
+            "am": "ወደኋላ",
+            "ml": "പിന്നിൽ",
+            "ta": "பின்னால்",
+            "tl": "pabalik",
+            "ps": "شاته",
+            "ro": "înapoi",
+            "ru": "назад",
+            "fr": "arrière",
+            "hi": "पीछे",
+            "es": "atrás"
+           }
+          },
+          {
+           "surface": "ten",
+           "type": "root",
+           "meaning": "hold",
+           "translations": {
+            "zh-Hans": "持",
+            "zh-Hant": "持",
+            "ja": "持つ",
+            "ko": "잡다",
+            "vi": "giữ",
+            "ar": "مسك",
+            "fa": "گرفتن",
+            "ur": "پکڑنا",
+            "am": "መያዝ",
+            "ml": "പിടിക്കുക",
+            "ta": "பிடி",
+            "tl": "hawak",
+            "ps": "نيول",
+            "ro": "a ține",
+            "ru": "держать",
+            "fr": "tenir",
+            "hi": "पकड़ना",
+            "es": "sostener"
+           }
+          },
+          {
+           "surface": "tion",
+           "type": "suffix",
+           "meaning": "act/process",
+           "translations": {
+            "zh-Hans": "行为",
+            "zh-Hant": "行為",
+            "ja": "〜すること",
+            "ko": "행위",
+            "vi": "hành động",
+            "ar": "فعل",
+            "fa": "عمل",
+            "ur": "عمل",
+            "am": "ተግባር",
+            "ml": "പ്രവൃത്തി",
+            "ta": "செயல்",
+            "tl": "kilos ng",
+            "ps": "عمل",
+            "ro": "acțiune de",
+            "ru": "действие",
+            "fr": "action de",
+            "hi": "क्रिया",
+            "es": "acción de"
+           }
+          }
+         ],
+         "root": "ten",
+         "meaning": "How much you keep hold of, especially in your memory.",
+         "example": "",
+         "translations": {
+          "zh-Hans": "保持",
+          "zh-Hant": "保留",
+          "ja": "保持",
+          "ko": "유지",
+          "vi": "sự lưu giữ",
+          "ar": "الاحتفاظ",
+          "fa": "ماندگاری",
+          "ur": "برقراری",
+          "am": "ማቆየት",
+          "ml": "നിലനിർത്തൽ",
+          "ta": "தக்கவைத்தல்",
+          "tl": "pagpapanatili",
+          "ps": "ساتنه",
+          "ro": "reținere",
+          "ru": "удержание",
+          "fr": "rétention",
+          "hi": "अवधारण",
+          "es": "retención"
+         }
+        },
+        {
+         "word": "metacognition",
+         "parts": [
+          {
+           "surface": "meta",
+           "type": "prefix",
+           "meaning": "about/beyond",
+           "translations": {
+            "zh-Hans": "超越",
+            "zh-Hant": "超越",
+            "ja": "超",
+            "ko": "초월",
+            "vi": "vượt qua",
+            "ar": "ما وراء",
+            "fa": "فرا",
+            "ur": "ماورا",
+            "am": "ባሻገር",
+            "ml": "അപ്പുറം",
+            "ta": "அப்பால்",
+            "tl": "higit pa",
+            "ps": "هاخوا",
+            "ro": "dincolo de",
+            "ru": "за пределами",
+            "fr": "au-delà de",
+            "hi": "परे",
+            "es": "más allá/cambio"
+           }
+          },
+          {
+           "surface": "cogn",
+           "type": "root",
+           "meaning": "know",
+           "translations": {
+            "zh-Hans": "知道",
+            "zh-Hant": "知道",
+            "ja": "知る",
+            "ko": "알다",
+            "vi": "biết",
+            "ar": "يعرف",
+            "fa": "دانستن",
+            "ur": "جاننا",
+            "am": "ማወቅ",
+            "ml": "അറിയുക",
+            "ta": "அறிதல்",
+            "tl": "malaman",
+            "ps": "پوهېدل",
+            "ro": "a ști",
+            "ru": "знать",
+            "fr": "connaître",
+            "hi": "जानना",
+            "es": "saber / conocer"
+           }
+          },
+          {
+           "surface": "ition",
+           "type": "suffix",
+           "meaning": "act/process",
+           "translations": {
+            "zh-Hans": "行为或状态",
+            "zh-Hant": "行為或狀態",
+            "ja": "〜する行為や状態",
+            "ko": "~하는 행위나 상태",
+            "vi": "hành động hoặc trạng thái",
+            "ar": "فعل أو حالة",
+            "fa": "عمل یا حالت",
+            "ur": "عمل یا حالت",
+            "am": "የማድረግ ተግባር ወይም ሁኔታ",
+            "ml": "പ്രവൃത്തി അല്ലെങ്കിൽ അവസ്ഥ",
+            "ta": "செயல் அல்லது நிலை",
+            "tl": "ang kilos o kalagayan ng",
+            "ps": "کړنه یا حالت",
+            "ro": "acțiunea sau starea",
+            "ru": "действие или состояние",
+            "fr": "action ou état de",
+            "hi": "क्रिया या अवस्था",
+            "es": "la acción o estado de"
+           }
+          }
+         ],
+         "root": "cogn",
+         "meaning": "Thinking about your own thinking: knowing what you know and what you don't.",
+         "example": "",
+         "translations": {
+          "zh-Hans": "元认知",
+          "zh-Hant": "後設認知",
+          "ja": "メタ認知",
+          "ko": "메타인지",
+          "vi": "siêu nhận thức",
+          "ar": "ما وراء المعرفة",
+          "fa": "فراشناخت",
+          "ur": "مابعد ادراک",
+          "am": "ስለ አስተሳሰብ ማሰብ",
+          "ml": "ചിന്തയെക്കുറിച്ചുള്ള ചിന്ത",
+          "ta": "மேல்நிலை அறிதல்",
+          "tl": "metakognisyon",
+          "ps": "د فکر په اړه فکر",
+          "ro": "metacogniție",
+          "ru": "метапознание",
+          "fr": "métacognition",
+          "hi": "अधिसंज्ञान",
+          "es": "metacognición"
+         }
+        },
+        {
+         "word": "interleave",
+         "parts": [
+          {
+           "surface": "inter",
+           "type": "prefix",
+           "meaning": "between",
+           "translations": {
+            "zh-Hans": "之间",
+            "zh-Hant": "之間",
+            "ja": "間",
+            "ko": "사이",
+            "vi": "giữa",
+            "ar": "بين",
+            "fa": "میان",
+            "ur": "درمیان",
+            "am": "በ…መካከል",
+            "ml": "ഇടയിൽ",
+            "ta": "இடையே",
+            "tl": "pagitan",
+            "ps": "ترمنځ",
+            "ro": "între",
+            "ru": "между",
+            "fr": "entre",
+            "hi": "बीच में",
+            "es": "entre"
+           }
+          },
+          {
+           "surface": "leave",
+           "type": "root",
+           "meaning": "leaf",
+           "translations": {
+            "zh-Hans": "叶",
+            "zh-Hant": "葉",
+            "ja": "葉",
+            "ko": "잎",
+            "vi": "lá",
+            "ar": "ورقة",
+            "fa": "برگ",
+            "ur": "پتّا",
+            "am": "ቅጠል",
+            "ml": "ഇല",
+            "ta": "இலை",
+            "tl": "dahon",
+            "ps": "پاڼه",
+            "ro": "frunză",
+            "ru": "лист",
+            "fr": "feuille",
+            "hi": "पत्ती",
+            "es": "hoja"
+           }
+          }
+         ],
+         "root": "leave",
+         "meaning": "To mix things together in layers. In study: mixing different topics or question types in one session.",
+         "example": "",
+         "translations": {
+          "zh-Hans": "交错",
+          "zh-Hant": "交錯",
+          "ja": "交互に混ぜる",
+          "ko": "교차하다",
+          "vi": "xen kẽ",
+          "ar": "يُداخِل",
+          "fa": "درهم‌آمیختن",
+          "ur": "آپس میں ملانا",
+          "am": "እያፈራረቁ መቀላቀል",
+          "ml": "ഇടകലർത്തുക",
+          "ta": "இடைக்கலத்தல்",
+          "tl": "pagsalit-salitin",
+          "ps": "سره ګډول",
+          "ro": "a intercala",
+          "ru": "чередовать",
+          "fr": "entrelacer",
+          "hi": "बारी-बारी से मिलाना",
+          "es": "intercalar"
+         }
+        },
+        {
+         "word": "consolidate",
+         "parts": [
+          {
+           "surface": "con",
+           "type": "prefix",
+           "meaning": "together",
+           "translations": {
+            "zh-Hans": "共同",
+            "zh-Hant": "共同",
+            "ja": "共に",
+            "ko": "함께",
+            "vi": "cùng",
+            "ar": "معًا",
+            "fa": "باهم",
+            "ur": "اکٹھا",
+            "am": "አብሮ",
+            "ml": "ഒരുമിച്ച്",
+            "ta": "ஒன்றாக",
+            "tl": "magkasama",
+            "ps": "يوځای",
+            "ro": "împreună",
+            "ru": "вместе",
+            "fr": "ensemble",
+            "hi": "साथ",
+            "es": "juntos"
+           }
+          },
+          {
+           "surface": "solid",
+           "type": "root",
+           "meaning": "firm",
+           "translations": {
+            "zh-Hans": "坚固",
+            "zh-Hant": "堅固",
+            "ja": "硬い／堅固な",
+            "ko": "단단한",
+            "vi": "vững chắc",
+            "ar": "صلب / ثابت",
+            "fa": "محکم",
+            "ur": "مضبوط",
+            "am": "ጠንካራ",
+            "ml": "ഉറച്ച",
+            "ta": "உறுதியான",
+            "tl": "matatag",
+            "ps": "کلک",
+            "ro": "ferm",
+            "ru": "твёрдый",
+            "fr": "ferme",
+            "hi": "दृढ़",
+            "es": "firme"
+           }
+          },
+          {
+           "surface": "ate",
+           "type": "suffix",
+           "meaning": "to make or do",
+           "translations": {
+            "zh-Hans": "使…化",
+            "zh-Hant": "使…化",
+            "ja": "〜化する",
+            "ko": "만들다",
+            "vi": "làm",
+            "ar": "جعل",
+            "fa": "ساختن",
+            "ur": "بنانا",
+            "am": "ማድረግ",
+            "ml": "ഉണ്ടാക്കുക",
+            "ta": "செய்தல்",
+            "tl": "gumawa",
+            "ps": "لرونکی/جوړونکی",
+            "ro": "a face",
+            "ru": "делать",
+            "fr": "rendre",
+            "hi": "बनाना",
+            "es": "tener/hacer"
+           }
+          }
+         ],
+         "root": "solid",
+         "meaning": "To make something firm and lasting. Your brain consolidates memories, a lot of it while you sleep.",
+         "example": "",
+         "translations": {
+          "zh-Hans": "巩固",
+          "zh-Hant": "鞏固",
+          "ja": "定着させる",
+          "ko": "공고히 하다",
+          "vi": "củng cố",
+          "ar": "يُرسِّخ",
+          "fa": "تثبیت کردن",
+          "ur": "پختہ کرنا",
+          "am": "ማጠናከር",
+          "ml": "ദൃഢീകരിക്കുക",
+          "ta": "உறுதிப்படுத்து",
+          "tl": "patibayin",
+          "ps": "ټینګول",
+          "ro": "a consolida",
+          "ru": "закреплять",
+          "fr": "consolider",
+          "hi": "समेकित करना",
+          "es": "consolidar"
+         }
+        },
+        {
+         "word": "elaborate",
+         "parts": [
+          {
+           "surface": "e",
+           "type": "prefix",
+           "meaning": "out",
+           "translations": {
+            "zh-Hans": "向外",
+            "zh-Hant": "向外",
+            "ja": "外へ",
+            "ko": "밖으로",
+            "vi": "ra",
+            "ar": "خارج",
+            "fa": "بیرون",
+            "ur": "باہر",
+            "am": "ውጭ",
+            "ml": "പുറത്തേക്ക്",
+            "ta": "வெளியே",
+            "tl": "palabas",
+            "ps": "بهر",
+            "ro": "afară",
+            "ru": "из",
+            "fr": "hors de",
+            "hi": "बाहर",
+            "es": "fuera"
+           }
+          },
+          {
+           "surface": "labor",
+           "type": "root",
+           "meaning": "work",
+           "translations": {
+            "zh-Hans": "工作",
+            "zh-Hant": "工作",
+            "ja": "働く",
+            "ko": "노동",
+            "vi": "lao động",
+            "ar": "عمل",
+            "fa": "کار",
+            "ur": "کام",
+            "am": "ስራ",
+            "ml": "ജോലി",
+            "ta": "வேலை",
+            "tl": "trabaho",
+            "ps": "کار",
+            "ro": "muncă",
+            "ru": "труд",
+            "fr": "travail",
+            "hi": "काम",
+            "es": "trabajo"
+           }
+          },
+          {
+           "surface": "ate",
+           "type": "suffix",
+           "meaning": "to make or do",
+           "translations": {
+            "zh-Hans": "使…化",
+            "zh-Hant": "使…化",
+            "ja": "〜化する",
+            "ko": "만들다",
+            "vi": "làm",
+            "ar": "جعل",
+            "fa": "ساختن",
+            "ur": "بنانا",
+            "am": "ማድረግ",
+            "ml": "ഉണ്ടാക്കുക",
+            "ta": "செய்தல்",
+            "tl": "gumawa",
+            "ps": "لرونکی/جوړونکی",
+            "ro": "a face",
+            "ru": "делать",
+            "fr": "rendre",
+            "hi": "बनाना",
+            "es": "tener/hacer"
+           }
+          }
+         ],
+         "root": "labor",
+         "meaning": "To work an idea out in more detail, adding reasons and connections.",
+         "example": "",
+         "translations": {
+          "zh-Hans": "详细阐述",
+          "zh-Hant": "詳細闡述",
+          "ja": "詳しく説明する",
+          "ko": "자세히 설명하다",
+          "vi": "trình bày chi tiết",
+          "ar": "يُفصّل",
+          "fa": "به‌تفصیل شرح دادن",
+          "ur": "تفصیل سے بیان کرنا",
+          "am": "በዝርዝር ማብራራት",
+          "ml": "വിശദീകരിക്കുക",
+          "ta": "விரிவாக விளக்கு",
+          "tl": "palawakin",
+          "ps": "تفصیل ورکول",
+          "ro": "a detalia",
+          "ru": "детализировать",
+          "fr": "détailler",
+          "hi": "विस्तार से बताना",
+          "es": "elaborar"
+         }
+        },
+        {
+         "word": "fluency",
+         "parts": [
+          {
+           "surface": "flu",
+           "type": "root",
+           "meaning": "flow",
+           "translations": {
+            "zh-Hans": "流动",
+            "zh-Hant": "流動",
+            "ja": "流れ",
+            "ko": "흐름",
+            "vi": "dòng chảy",
+            "ar": "تدفق",
+            "fa": "جریان",
+            "ur": "بہاؤ",
+            "am": "ፍሰት",
+            "ml": "ഒഴുക്ക്",
+            "ta": "ஓட்டம்",
+            "tl": "daloy",
+            "ps": "جریان",
+            "ro": "curgere",
+            "ru": "поток",
+            "fr": "flux",
+            "hi": "प्रवाह",
+            "es": "flujo"
+           }
+          },
+          {
+           "surface": "ency",
+           "type": "suffix",
+           "meaning": "state of",
+           "translations": {
+            "zh-Hans": "状态",
+            "zh-Hant": "狀態",
+            "ja": "状態",
+            "ko": "상태",
+            "vi": "trạng thái",
+            "ar": "حالة",
+            "fa": "حالت",
+            "ur": "حالت",
+            "am": "ሁኔታ",
+            "ml": "അവസ്ഥ",
+            "ta": "நிலை",
+            "tl": "kalagayan",
+            "ps": "حالت",
+            "ro": "stare de",
+            "ru": "состояние",
+            "fr": "état de",
+            "hi": "स्थिति",
+            "es": "estado de"
+           }
+          }
+         ],
+         "root": "flu",
+         "meaning": "How easily something flows. When notes feel easy to read, that's fluency, which isn't the same as remembering them.",
+         "example": "",
+         "translations": {
+          "zh-Hans": "流畅性",
+          "zh-Hant": "流暢性",
+          "ja": "流暢性",
+          "ko": "유창성",
+          "vi": "sự trôi chảy",
+          "ar": "السلاسة",
+          "fa": "روانی",
+          "ur": "روانی",
+          "am": "ቅልጥፍና",
+          "ml": "ഒഴുക്ക്",
+          "ta": "சரளம்",
+          "tl": "katatasan",
+          "ps": "روانی",
+          "ro": "fluență",
+          "ru": "беглость",
+          "fr": "fluidité",
+          "hi": "प्रवाह",
+          "es": "fluidez"
+         }
+        },
+        {
+         "word": "mnemonic",
+         "parts": [
+          {
+           "surface": "mnem",
+           "type": "root",
+           "meaning": "memory",
+           "translations": {
+            "zh-Hans": "记忆",
+            "zh-Hant": "記憶",
+            "ja": "記憶",
+            "ko": "기억",
+            "vi": "ký ức / trí nhớ",
+            "ar": "الذاكرة",
+            "fa": "حافظه",
+            "ur": "یادداشت",
+            "am": "ትውስታ",
+            "ml": "സ്മരണ",
+            "ta": "நினைவு",
+            "tl": "memorya / alaala",
+            "ps": "حافظه",
+            "ro": "memorie",
+            "ru": "память",
+            "fr": "mémoire",
+            "hi": "स्मृति",
+            "es": "memoria"
+           }
+          },
+          {
+           "surface": "onic",
+           "type": "suffix",
+           "meaning": "relating to",
+           "translations": {
+            "zh-Hans": "……的",
+            "zh-Hant": "……的",
+            "ja": "～の",
+            "ko": "관련된",
+            "vi": "thuộc về",
+            "ar": "متعلق بـ",
+            "fa": "مربوط به",
+            "ur": "متعلق",
+            "am": "ተያያዥ",
+            "ml": "ബന്ധപ്പെട്ട",
+            "ta": "தொடர்பான",
+            "tl": "may kaugnayan sa",
+            "ps": "اړوند",
+            "ro": "legat de",
+            "ru": "относящийся к",
+            "fr": "relatif à",
+            "hi": "संबंधी",
+            "es": "relativo a"
+           }
+          }
+         ],
+         "root": "mnem",
+         "meaning": "A trick to help you remember, like a rhyme or the first letters of a list.",
+         "example": "",
+         "translations": {
+          "zh-Hans": "记忆术",
+          "zh-Hant": "記憶術",
+          "ja": "記憶術",
+          "ko": "기억술",
+          "vi": "phương pháp ghi nhớ",
+          "ar": "تقنية الحفظ",
+          "fa": "تکنیک یادآوری",
+          "ur": "یادداشت کا طریقہ",
+          "am": "የማስታወሻ ዘዴ",
+          "ml": "ഓർമ്മസഹായി",
+          "ta": "நினைவூட்டும் உத்தி",
+          "tl": "pamamaraan sa pag-alala",
+          "ps": "د یادولو میتود",
+          "ro": "mnemotehnică",
+          "ru": "мнемоника",
+          "fr": "mnémotechnique",
+          "hi": "स्मृति-सहायक तकनीक",
+          "es": "mnemotecnia"
+         }
+        }
+       ],
+       "path": "year-10/work-life-education/study-smarter"
+      }
+     ]
     }
    ]
   },
@@ -983906,6 +987961,11 @@
      "acceleration",
      "year-9/science/physics",
      "ac"
+    ],
+    [
+     "acceptance",
+     "year-10/work-life-education/stress",
+     "ac"
     ]
    ]
   },
@@ -984311,6 +988371,16 @@
     [
      "adaptation",
      "year-9/science/photosynthesis",
+     "ad"
+    ],
+    [
+     "adolescence",
+     "year-10/work-life-education/sleep",
+     "ad"
+    ],
+    [
+     "adrenaline",
+     "year-10/work-life-education/stress",
      "ad"
     ]
    ]
@@ -988940,6 +993010,11 @@
      "survival",
      "year-9/science/reproduction",
      "al"
+    ],
+    [
+     "adrenaline",
+     "year-10/work-life-education/stress",
+     "al"
     ]
    ]
   },
@@ -990164,6 +994239,11 @@
      "air resistance",
      "year-9/science/forces",
      "ance"
+    ],
+    [
+     "acceptance",
+     "year-10/work-life-education/stress",
+     "ance"
     ]
    ]
   },
@@ -991363,6 +995443,11 @@
     [
      "median",
      "year-9/mathematics/y9m-statistics",
+     "an"
+    ],
+    [
+     "circadian",
+     "year-10/work-life-education/sleep",
      "an"
     ]
    ]
@@ -993667,6 +997752,11 @@
      "perpendicular",
      "year-9/mathematics/y9m-pythag-trig-6-2-6-3",
      "ar"
+    ],
+    [
+     "cardiovascular",
+     "year-10/work-life-education/stress",
+     "ar"
     ]
    ]
   },
@@ -995504,6 +999594,21 @@
     [
      "stimulate",
      "year-9/science/homeostasis-neuroscience",
+     "ate"
+    ],
+    [
+     "procrastinate",
+     "year-10/work-life-education/stress",
+     "ate"
+    ],
+    [
+     "consolidate",
+     "year-10/work-life-education/study-smarter",
+     "ate"
+    ],
+    [
+     "elaborate",
+     "year-10/work-life-education/study-smarter",
      "ate"
     ]
    ]
@@ -999471,6 +1003576,16 @@
      "propagation",
      "year-9/science/reproduction",
      "ation"
+    ],
+    [
+     "consolidation",
+     "year-10/work-life-education/sleep",
+     "ation"
+    ],
+    [
+     "deprivation",
+     "year-10/work-life-education/sleep",
+     "ation"
     ]
    ]
   },
@@ -1000973,6 +1005088,16 @@
      "asexual",
      "year-9/science/reproduction",
      "a"
+    ],
+    [
+     "asexual",
+     "year-10/work-life-education/wear-it-purple",
+     "a"
+    ],
+    [
+     "aromantic",
+     "year-10/work-life-education/wear-it-purple",
+     "a"
     ]
    ]
   },
@@ -1002445,6 +1006570,11 @@
     [
      "binomial",
      "year-9/mathematics/algebra",
+     "bi"
+    ],
+    [
+     "bisexual",
+     "year-10/work-life-education/wear-it-purple",
      "bi"
     ]
    ]
@@ -1005003,6 +1009133,11 @@
      "y-intercept",
      "year-9/mathematics/y9m-quadratics",
      "cept"
+    ],
+    [
+     "acceptance",
+     "year-10/work-life-education/stress",
+     "cept"
     ]
    ]
   },
@@ -1005897,6 +1010032,11 @@
      "chronology",
      "year-8/humanities/medieval-dark-ages",
      "chrono"
+    ],
+    [
+     "chronotype",
+     "year-10/work-life-education/sleep",
+     "chrono"
     ]
    ]
   },
@@ -1005933,6 +1010073,16 @@
     [
      "chronological",
      "year-7/humanities-civics/aus-3-2",
+     "chron"
+    ],
+    [
+     "synchronise",
+     "year-10/work-life-education/sleep",
+     "chron"
+    ],
+    [
+     "chronic",
+     "year-10/work-life-education/stress",
      "chron"
     ]
    ]
@@ -1007299,6 +1011449,11 @@
     [
      "cognitive stage",
      "year-10/sports-science/vocab-list",
+     "cogn"
+    ],
+    [
+     "metacognition",
+     "year-10/work-life-education/study-smarter",
      "cogn"
     ]
    ]
@@ -1011444,6 +1015599,16 @@
     [
      "non-contact force",
      "year-9/science/forces",
+     "con"
+    ],
+    [
+     "consolidation",
+     "year-10/work-life-education/sleep",
+     "con"
+    ],
+    [
+     "consolidate",
+     "year-10/work-life-education/study-smarter",
      "con"
     ]
    ]
@@ -1016600,6 +1020765,11 @@
      "decay",
      "year-9/science/radioactivity",
      "de"
+    ],
+    [
+     "deprivation",
+     "year-10/work-life-education/sleep",
+     "de"
     ]
    ]
   },
@@ -1018630,6 +1022800,11 @@
     [
      "ultradian rhythm",
      "vce/psychology/unit-4-aos-1",
+     "di"
+    ],
+    [
+     "circadian",
+     "year-10/work-life-education/sleep",
      "di"
     ]
    ]
@@ -1023611,6 +1027786,11 @@
      "circumference",
      "year-9/mathematics/y9m-measurement-length",
      "ence"
+    ],
+    [
+     "adolescence",
+     "year-10/work-life-education/sleep",
+     "ence"
     ]
    ]
   },
@@ -1023817,6 +1027997,16 @@
     [
      "frequency table",
      "year-9/mathematics/y9m-statistics",
+     "ency"
+    ],
+    [
+     "latency",
+     "year-10/work-life-education/sleep",
+     "ency"
+    ],
+    [
+     "fluency",
+     "year-10/work-life-education/study-smarter",
      "ency"
     ]
    ]
@@ -1029868,6 +1034058,11 @@
      "event",
      "year-9/mathematics/y9m-probability",
      "e"
+    ],
+    [
+     "elaborate",
+     "year-10/work-life-education/study-smarter",
+     "e"
     ]
    ]
   },
@@ -1032781,6 +1036976,11 @@
     [
      "six traits (sentence fluency)",
      "year-8/english/y8-writing-stories-structure",
+     "flu"
+    ],
+    [
+     "fluency",
+     "year-10/work-life-education/study-smarter",
      "flu"
     ]
    ]
@@ -1037848,6 +1042048,11 @@
      "heterozygous",
      "year-10/biology/genetics",
      "hetero"
+    ],
+    [
+     "heterosexual",
+     "year-10/work-life-education/wear-it-purple",
+     "hetero"
     ]
    ]
   },
@@ -1038346,6 +1042551,11 @@
     [
      "homophone",
      "year-8/english/y8-literacy-punctuation-spelling",
+     "homo"
+    ],
+    [
+     "homophobia",
+     "year-10/work-life-education/wear-it-purple",
      "homo"
     ]
    ]
@@ -1039733,6 +1043943,11 @@
     [
      "inertia",
      "year-9/science/physics",
+     "ia"
+    ],
+    [
+     "insomnia",
+     "year-10/work-life-education/sleep",
      "ia"
     ]
    ]
@@ -1042510,6 +1046725,11 @@
      "atomic number",
      "year-9/science/radioactivity",
      "ic"
+    ],
+    [
+     "chronic",
+     "year-10/work-life-education/stress",
+     "ic"
     ]
    ]
   },
@@ -1044620,6 +1048840,11 @@
     [
      "imbalance",
      "year-9/science/homeostasis-neuroscience",
+     "im"
+    ],
+    [
+     "immune",
+     "year-10/work-life-education/stress",
      "im"
     ]
    ]
@@ -1047904,6 +1052129,16 @@
      "interaction",
      "year-9/science/physics",
      "inter"
+    ],
+    [
+     "intersex",
+     "year-10/work-life-education/wear-it-purple",
+     "inter"
+    ],
+    [
+     "interleave",
+     "year-10/work-life-education/study-smarter",
+     "inter"
     ]
    ]
   },
@@ -1049555,6 +1053790,11 @@
     [
      "inverse operation",
      "year-9/mathematics/y9m-foundations-equations",
+     "in"
+    ],
+    [
+     "insomnia",
+     "year-10/work-life-education/sleep",
      "in"
     ]
    ]
@@ -1054073,6 +1058313,11 @@
      "dissection",
      "year-9/science/reproduction",
      "ion"
+    ],
+    [
+     "tension",
+     "year-10/work-life-education/stress",
+     "ion"
     ]
    ]
   },
@@ -1055328,6 +1059573,11 @@
     [
      "fertilisation",
      "year-9/science/reproduction",
+     "ise"
+    ],
+    [
+     "synchronise",
+     "year-10/work-life-education/sleep",
      "ise"
     ]
    ]
@@ -1057520,6 +1061770,11 @@
     [
      "munitions worker",
      "year-9/humanities/wwi-set-3",
+     "ition"
+    ],
+    [
+     "metacognition",
+     "year-10/work-life-education/study-smarter",
      "ition"
     ]
    ]
@@ -1061236,6 +1065491,11 @@
      "reactivity series",
      "year-9/science/chemical-reactions",
      "ive"
+    ],
+    [
+     "perspective",
+     "year-10/work-life-education/stress",
+     "ive"
     ]
    ]
   },
@@ -1062618,6 +1066878,11 @@
     [
      "elaborate",
      "year-9/english/curious-incident-core",
+     "labor"
+    ],
+    [
+     "elaborate",
+     "year-10/work-life-education/study-smarter",
      "labor"
     ]
    ]
@@ -1071127,6 +1075392,11 @@
     [
      "metacognition",
      "year-9/humanities/political-systems",
+     "meta"
+    ],
+    [
+     "metacognition",
+     "year-10/work-life-education/study-smarter",
      "meta"
     ]
    ]
@@ -1080128,6 +1084398,11 @@
      "pandemic",
      "year-9/humanities/wwi-set-4",
      "pan"
+    ],
+    [
+     "pansexual",
+     "year-10/work-life-education/wear-it-purple",
+     "pan"
     ]
    ]
   },
@@ -1082749,6 +1087024,11 @@
     [
      "perpendicular",
      "year-9/mathematics/y9m-pythag-trig-6-2-6-3",
+     "per"
+    ],
+    [
+     "perspective",
+     "year-10/work-life-education/stress",
      "per"
     ]
    ]
@@ -1088489,6 +1092769,11 @@
      "Decree on the Abolition of Private Trade",
      "vce/history/unit-3-4-aos-2",
      "priv"
+    ],
+    [
+     "deprivation",
+     "year-10/work-life-education/sleep",
+     "priv"
     ]
    ]
   },
@@ -1090093,6 +1094378,11 @@
     [
      "propagation",
      "year-9/science/reproduction",
+     "pro"
+    ],
+    [
+     "procrastinate",
+     "year-10/work-life-education/stress",
      "pro"
     ]
    ]
@@ -1094140,6 +1098430,16 @@
      "reproduction",
      "year-9/science/reproduction",
      "re"
+    ],
+    [
+     "restorative",
+     "year-10/work-life-education/sleep",
+     "re"
+    ],
+    [
+     "retrieve",
+     "year-10/work-life-education/study-smarter",
+     "re"
     ]
    ]
   },
@@ -1095348,6 +1099648,16 @@
     [
      "repel",
      "year-9/science/magnetism",
+     "re"
+    ],
+    [
+     "resilience",
+     "year-10/work-life-education/stress",
+     "re"
+    ],
+    [
+     "retention",
+     "year-10/work-life-education/study-smarter",
      "re"
     ]
    ]
@@ -1100926,6 +1105236,16 @@
      "consolidation",
      "vce/math-methods/unit-2-aos-2",
      "solid"
+    ],
+    [
+     "consolidation",
+     "year-10/work-life-education/sleep",
+     "solid"
+    ],
+    [
+     "consolidate",
+     "year-10/work-life-education/study-smarter",
+     "solid"
     ]
    ]
   },
@@ -1102191,6 +1106511,11 @@
     [
      "perspective",
      "year-9/humanities/y9-hum-skills-inquiry",
+     "spect"
+    ],
+    [
+     "perspective",
+     "year-10/work-life-education/stress",
      "spect"
     ]
    ]
@@ -1104252,6 +1108577,11 @@
     [
      "Meiji Restoration",
      "year-8/humanities/shogunate-set-2",
+     "stor"
+    ],
+    [
+     "restorative",
+     "year-10/work-life-education/sleep",
      "stor"
     ]
    ]
@@ -1106490,6 +1110820,11 @@
      "axis of symmetry",
      "year-9/mathematics/y9m-quadratics",
      "sym"
+    ],
+    [
+     "symptom",
+     "year-10/work-life-education/stress",
+     "sym"
     ]
    ]
   },
@@ -1106631,6 +1110966,11 @@
     [
      "photosynthesis",
      "year-9/science/photosynthesis",
+     "syn"
+    ],
+    [
+     "synchronise",
+     "year-10/work-life-education/sleep",
      "syn"
     ]
    ]
@@ -1109136,6 +1113476,11 @@
      "labour-intensive",
      "year-9/humanities/y9-economics-trade",
      "tens"
+    ],
+    [
+     "tension",
+     "year-10/work-life-education/stress",
+     "tens"
     ]
    ]
   },
@@ -1109448,6 +1113793,11 @@
     [
      "tenant farmer",
      "year-9/humanities/industrial-revolution",
+     "ten"
+    ],
+    [
+     "retention",
+     "year-10/work-life-education/study-smarter",
      "ten"
     ]
    ]
@@ -1111234,6 +1115584,11 @@
      "reproduction",
      "year-9/science/reproduction",
      "tion"
+    ],
+    [
+     "retention",
+     "year-10/work-life-education/study-smarter",
+     "tion"
     ]
    ]
   },
@@ -1112468,6 +1116823,11 @@
      "translation",
      "year-9/mathematics/y9m-everyday-1",
      "trans"
+    ],
+    [
+     "transgender",
+     "year-10/work-life-education/wear-it-purple",
+     "trans"
     ]
    ]
   },
@@ -1113675,6 +1118035,11 @@
     [
      "stereotype",
      "year-9/humanities/y9-civics-national-identity",
+     "type"
+    ],
+    [
+     "chronotype",
+     "year-10/work-life-education/sleep",
      "type"
     ]
    ]
@@ -1121569,6 +1125934,374 @@
      "zyme"
     ]
    ]
+  },
+  "circa|around/about": {
+   "surface": "circa",
+   "meaning": "around / about",
+   "type": "prefix",
+   "words": [
+    [
+     "circadian",
+     "year-10/work-life-education/sleep",
+     "circa"
+    ]
+   ]
+  },
+  "homeo|same/constant": {
+   "surface": "homeo",
+   "meaning": "same / constant",
+   "type": "prefix",
+   "words": [
+    [
+     "homeostasis",
+     "year-10/work-life-education/sleep",
+     "homeo"
+    ]
+   ]
+  },
+  "stasis|stand": {
+   "surface": "stasis",
+   "meaning": "stand",
+   "type": "root",
+   "words": [
+    [
+     "homeostasis",
+     "year-10/work-life-education/sleep",
+     "stasis"
+    ]
+   ]
+  },
+  "olesc|grow": {
+   "surface": "olesc",
+   "meaning": "grow",
+   "type": "root",
+   "words": [
+    [
+     "adolescence",
+     "year-10/work-life-education/sleep",
+     "olesc"
+    ]
+   ]
+  },
+  "somn|sleep": {
+   "surface": "somn",
+   "meaning": "sleep",
+   "type": "root",
+   "words": [
+    [
+     "insomnia",
+     "year-10/work-life-education/sleep",
+     "somn"
+    ]
+   ]
+  },
+  "lat|hidden": {
+   "surface": "lat",
+   "meaning": "hidden",
+   "type": "root",
+   "words": [
+    [
+     "latency",
+     "year-10/work-life-education/sleep",
+     "lat"
+    ]
+   ]
+  },
+  "ative|tending to": {
+   "surface": "ative",
+   "meaning": "tending to",
+   "type": "suffix",
+   "words": [
+    [
+     "restorative",
+     "year-10/work-life-education/sleep",
+     "ative"
+    ]
+   ]
+  },
+  "gender|gender": {
+   "surface": "gender",
+   "meaning": "gender",
+   "type": "root",
+   "words": [
+    [
+     "transgender",
+     "year-10/work-life-education/wear-it-purple",
+     "gender"
+    ],
+    [
+     "cisgender",
+     "year-10/work-life-education/wear-it-purple",
+     "gender"
+    ]
+   ]
+  },
+  "cis|on this side": {
+   "surface": "cis",
+   "meaning": "on this side",
+   "type": "prefix",
+   "words": [
+    [
+     "cisgender",
+     "year-10/work-life-education/wear-it-purple",
+     "cis"
+    ]
+   ]
+  },
+  "sexual|sexual attraction": {
+   "surface": "sexual",
+   "meaning": "sexual attraction",
+   "type": "root",
+   "words": [
+    [
+     "heterosexual",
+     "year-10/work-life-education/wear-it-purple",
+     "sexual"
+    ],
+    [
+     "bisexual",
+     "year-10/work-life-education/wear-it-purple",
+     "sexual"
+    ],
+    [
+     "pansexual",
+     "year-10/work-life-education/wear-it-purple",
+     "sexual"
+    ],
+    [
+     "asexual",
+     "year-10/work-life-education/wear-it-purple",
+     "sexual"
+    ]
+   ]
+  },
+  "phobia|fear": {
+   "surface": "phobia",
+   "meaning": "fear",
+   "type": "root",
+   "words": [
+    [
+     "homophobia",
+     "year-10/work-life-education/wear-it-purple",
+     "phobia"
+    ]
+   ]
+  },
+  "romantic|romantic attraction": {
+   "surface": "romantic",
+   "meaning": "romantic attraction",
+   "type": "root",
+   "words": [
+    [
+     "aromantic",
+     "year-10/work-life-education/wear-it-purple",
+     "romantic"
+    ]
+   ]
+  },
+  "sex|physical sex": {
+   "surface": "sex",
+   "meaning": "physical sex",
+   "type": "root",
+   "words": [
+    [
+     "intersex",
+     "year-10/work-life-education/wear-it-purple",
+     "sex"
+    ]
+   ]
+  },
+  "de|undo/reverse": {
+   "surface": "de",
+   "meaning": "undo, reverse",
+   "type": "prefix",
+   "words": [
+    [
+     "decriminalise",
+     "year-10/work-life-education/wear-it-purple",
+     "de"
+    ]
+   ]
+  },
+  "crimin|crime": {
+   "surface": "crimin",
+   "meaning": "crime",
+   "type": "root",
+   "words": [
+    [
+     "decriminalise",
+     "year-10/work-life-education/wear-it-purple",
+     "crimin"
+    ]
+   ]
+  },
+  "alise|to make": {
+   "surface": "alise",
+   "meaning": "to make",
+   "type": "suffix",
+   "words": [
+    [
+     "decriminalise",
+     "year-10/work-life-education/wear-it-purple",
+     "alise"
+    ]
+   ]
+  },
+  "ren|kidney": {
+   "surface": "ren",
+   "meaning": "kidney",
+   "type": "root",
+   "words": [
+    [
+     "adrenaline",
+     "year-10/work-life-education/stress",
+     "ren"
+    ]
+   ]
+  },
+  "ine|chemical substance": {
+   "surface": "ine",
+   "meaning": "chemical substance",
+   "type": "suffix",
+   "words": [
+    [
+     "adrenaline",
+     "year-10/work-life-education/stress",
+     "ine"
+    ]
+   ]
+  },
+  "cardio|heart": {
+   "surface": "cardio",
+   "meaning": "heart",
+   "type": "root",
+   "words": [
+    [
+     "cardiovascular",
+     "year-10/work-life-education/stress",
+     "cardio"
+    ]
+   ]
+  },
+  "vascul|small vessel": {
+   "surface": "vascul",
+   "meaning": "small vessel",
+   "type": "root",
+   "words": [
+    [
+     "cardiovascular",
+     "year-10/work-life-education/stress",
+     "vascul"
+    ]
+   ]
+  },
+  "mune|duty": {
+   "surface": "mune",
+   "meaning": "duty",
+   "type": "root",
+   "words": [
+    [
+     "immune",
+     "year-10/work-life-education/stress",
+     "mune"
+    ]
+   ]
+  },
+  "ptom|fall": {
+   "surface": "ptom",
+   "meaning": "fall",
+   "type": "root",
+   "words": [
+    [
+     "symptom",
+     "year-10/work-life-education/stress",
+     "ptom"
+    ]
+   ]
+  },
+  "crastin|tomorrow": {
+   "surface": "crastin",
+   "meaning": "tomorrow",
+   "type": "root",
+   "words": [
+    [
+     "procrastinate",
+     "year-10/work-life-education/stress",
+     "crastin"
+    ]
+   ]
+  },
+  "sil|jump/spring": {
+   "surface": "sil",
+   "meaning": "jump/spring",
+   "type": "root",
+   "words": [
+    [
+     "resilience",
+     "year-10/work-life-education/stress",
+     "sil"
+    ]
+   ]
+  },
+  "ience|state of": {
+   "surface": "ience",
+   "meaning": "state of",
+   "type": "suffix",
+   "words": [
+    [
+     "resilience",
+     "year-10/work-life-education/stress",
+     "ience"
+    ]
+   ]
+  },
+  "trieve|find": {
+   "surface": "trieve",
+   "meaning": "find",
+   "type": "root",
+   "words": [
+    [
+     "retrieve",
+     "year-10/work-life-education/study-smarter",
+     "trieve"
+    ]
+   ]
+  },
+  "leave|leaf": {
+   "surface": "leave",
+   "meaning": "leaf",
+   "type": "root",
+   "words": [
+    [
+     "interleave",
+     "year-10/work-life-education/study-smarter",
+     "leave"
+    ]
+   ]
+  },
+  "mnem|memory": {
+   "surface": "mnem",
+   "meaning": "memory",
+   "type": "root",
+   "words": [
+    [
+     "mnemonic",
+     "year-10/work-life-education/study-smarter",
+     "mnem"
+    ]
+   ]
+  },
+  "onic|relating to": {
+   "surface": "onic",
+   "meaning": "relating to",
+   "type": "suffix",
+   "words": [
+    [
+     "mnemonic",
+     "year-10/work-life-education/study-smarter",
+     "onic"
+    ]
+   ]
   }
  },
  "morpheme_dictionary": {
@@ -1125297,6 +1130030,21 @@
      "assimilation",
      "year-7/humanities-civics/rome-1-4",
      "as"
+    ],
+    [
+     "adolescence",
+     "year-10/work-life-education/sleep",
+     "ad"
+    ],
+    [
+     "adrenaline",
+     "year-10/work-life-education/stress",
+     "ad"
+    ],
+    [
+     "acceptance",
+     "year-10/work-life-education/stress",
+     "ac"
     ]
    ],
    "extras": [
@@ -1130483,6 +1135231,11 @@
      "professional",
      "year-7/humanities-civics/rome-4-3",
      "al"
+    ],
+    [
+     "adrenaline",
+     "year-10/work-life-education/stress",
+     "al"
     ]
    ],
    "extras": [
@@ -1131721,6 +1136474,11 @@
     [
      "alliance",
      "year-7/humanities-civics/rome-1-3",
+     "ance"
+    ],
+    [
+     "acceptance",
+     "year-10/work-life-education/stress",
      "ance"
     ]
    ],
@@ -1133126,6 +1137884,11 @@
     [
      "veteran",
      "elc/humanities/hist-war",
+     "an"
+    ],
+    [
+     "circadian",
+     "year-10/work-life-education/sleep",
      "an"
     ]
    ],
@@ -1135395,6 +1140158,11 @@
      "secularism",
      "vce/history/unit-1-aos-1",
      "ar"
+    ],
+    [
+     "cardiovascular",
+     "year-10/work-life-education/stress",
+     "ar"
     ]
    ],
    "extras": []
@@ -1137131,6 +1141899,21 @@
     [
      "tolerate",
      "year-7/humanities-civics/rome-3-2",
+     "ate"
+    ],
+    [
+     "procrastinate",
+     "year-10/work-life-education/stress",
+     "ate"
+    ],
+    [
+     "consolidate",
+     "year-10/work-life-education/study-smarter",
+     "ate"
+    ],
+    [
+     "elaborate",
+     "year-10/work-life-education/study-smarter",
      "ate"
     ]
    ],
@@ -1142794,6 +1147577,16 @@
      "incarceration",
      "year-7/english/bs-0",
      "ation"
+    ],
+    [
+     "consolidation",
+     "year-10/work-life-education/sleep",
+     "ation"
+    ],
+    [
+     "deprivation",
+     "year-10/work-life-education/sleep",
+     "ation"
     ]
    ],
    "extras": [
@@ -1144726,6 +1149519,16 @@
     [
      "agnosia",
      "vce/psychology/unit-2-aos-2",
+     "a"
+    ],
+    [
+     "asexual",
+     "year-10/work-life-education/wear-it-purple",
+     "a"
+    ],
+    [
+     "aromantic",
+     "year-10/work-life-education/wear-it-purple",
      "a"
     ]
    ],
@@ -1146965,6 +1151768,11 @@
     [
      "bisection method",
      "vce/math-methods/unit-1-aos-2",
+     "bi"
+    ],
+    [
+     "bisexual",
+     "year-10/work-life-education/wear-it-purple",
      "bi"
     ]
    ],
@@ -1149798,6 +1154606,11 @@
     [
      "intercept",
      "elc/science/l2",
+     "cept"
+    ],
+    [
+     "acceptance",
+     "year-10/work-life-education/stress",
      "cept"
     ]
    ],
@@ -1152706,6 +1157519,11 @@
      "chronology",
      "year-7/humanities-civics/china-1-1",
      "chrono"
+    ],
+    [
+     "chronotype",
+     "year-10/work-life-education/sleep",
+     "chrono"
     ]
    ]
   },
@@ -1152746,6 +1157564,16 @@
     [
      "chronological",
      "year-7/humanities-civics/aus-3-2",
+     "chron"
+    ],
+    [
+     "synchronise",
+     "year-10/work-life-education/sleep",
+     "chron"
+    ],
+    [
+     "chronic",
+     "year-10/work-life-education/stress",
      "chron"
     ]
    ],
@@ -1153073,6 +1157901,11 @@
      "circadian rhythm",
      "vce/psychology/unit-4-aos-1",
      "circa"
+    ],
+    [
+     "circadian",
+     "year-10/work-life-education/sleep",
+     "circa"
     ]
    ],
    "extras": []
@@ -1153323,6 +1158156,11 @@
     [
      "cisgender",
      "year-8/english/barbie-gender-glossary",
+     "cis"
+    ],
+    [
+     "cisgender",
+     "year-10/work-life-education/wear-it-purple",
      "cis"
     ]
    ]
@@ -1154565,6 +1159403,11 @@
      "cognitive development",
      "vce/psychology/unit-1-aos-1",
      "cognit"
+    ],
+    [
+     "metacognition",
+     "year-10/work-life-education/study-smarter",
+     "cogn"
     ]
    ],
    "extras": []
@@ -1159691,6 +1164534,16 @@
      "collapse",
      "year-7/humanities-civics/rome-5-1",
      "col"
+    ],
+    [
+     "consolidation",
+     "year-10/work-life-education/sleep",
+     "con"
+    ],
+    [
+     "consolidate",
+     "year-10/work-life-education/study-smarter",
+     "con"
     ]
    ],
    "extras": [
@@ -1166203,6 +1171056,11 @@
      "delivery",
      "year-7/english/bs-8-10",
      "de"
+    ],
+    [
+     "deprivation",
+     "year-10/work-life-education/sleep",
+     "de"
     ]
    ],
    "extras": [
@@ -1166250,6 +1171108,11 @@
     [
      "development",
      "year-7/humanities-civics/china-4-1",
+     "de"
+    ],
+    [
+     "decriminalise",
+     "year-10/work-life-education/wear-it-purple",
      "de"
     ]
    ]
@@ -1168661,6 +1173524,11 @@
     [
      "ultradian rhythm",
      "vce/psychology/unit-4-aos-1",
+     "di"
+    ],
+    [
+     "circadian",
+     "year-10/work-life-education/sleep",
      "di"
     ]
    ],
@@ -1175938,6 +1180806,11 @@
      "evidence",
      "year-7/humanities-civics/china-2-5",
      "ence"
+    ],
+    [
+     "adolescence",
+     "year-10/work-life-education/sleep",
+     "ence"
     ]
    ],
    "extras": [
@@ -1176156,6 +1181029,16 @@
     [
      "agency",
      "vce/media/unit-4-aos-2",
+     "ency"
+    ],
+    [
+     "latency",
+     "year-10/work-life-education/sleep",
+     "ency"
+    ],
+    [
+     "fluency",
+     "year-10/work-life-education/study-smarter",
      "ency"
     ]
    ],
@@ -1182973,6 +1187856,11 @@
      "escape",
      "year-7/english/bs-15-17",
      "es"
+    ],
+    [
+     "elaborate",
+     "year-10/work-life-education/study-smarter",
+     "e"
     ]
    ],
    "extras": [
@@ -1187493,6 +1192381,11 @@
     [
      "influence",
      "vce/literature/unit-1-aos-1",
+     "flu"
+    ],
+    [
+     "fluency",
+     "year-10/work-life-education/study-smarter",
      "flu"
     ]
    ],
@@ -1195202,6 +1200095,11 @@
      "heterotroph",
      "elc/science/ecology",
      "hetero"
+    ],
+    [
+     "heterosexual",
+     "year-10/work-life-education/wear-it-purple",
+     "hetero"
     ]
    ],
    "extras": [
@@ -1195766,6 +1200664,11 @@
      "homeostasis",
      "year-9/science/homeostasis-neuroscience",
      "homeo"
+    ],
+    [
+     "homeostasis",
+     "year-10/work-life-education/sleep",
+     "homeo"
     ]
    ],
    "extras": []
@@ -1195880,6 +1200783,11 @@
     [
      "homologous series",
      "vce/chemistry/unit-4-aos-1",
+     "homo"
+    ],
+    [
+     "homophobia",
+     "year-10/work-life-education/wear-it-purple",
      "homo"
     ]
    ],
@@ -1197745,6 +1202653,11 @@
     [
      "phobia",
      "vce/psychology/unit-4-aos-2",
+     "ia"
+    ],
+    [
+     "insomnia",
+     "year-10/work-life-education/sleep",
      "ia"
     ]
    ],
@@ -1200754,6 +1205667,11 @@
     [
      "civic",
      "year-7/humanities-civics/rome-2-2",
+     "ic"
+    ],
+    [
+     "chronic",
+     "year-10/work-life-education/stress",
      "ic"
     ]
    ],
@@ -1206434,6 +1211352,16 @@
      "interpretation",
      "year-7/humanities-civics/china-2-1",
      "inter"
+    ],
+    [
+     "intersex",
+     "year-10/work-life-education/wear-it-purple",
+     "inter"
+    ],
+    [
+     "interleave",
+     "year-10/work-life-education/study-smarter",
+     "inter"
     ]
    ],
    "extras": [
@@ -1208868,6 +1213796,16 @@
      "inequality",
      "year-7/humanities-civics/rome-2-3",
      "in"
+    ],
+    [
+     "insomnia",
+     "year-10/work-life-education/sleep",
+     "in"
+    ],
+    [
+     "immune",
+     "year-10/work-life-education/stress",
+     "im"
     ]
    ],
    "extras": [
@@ -1213399,6 +1218337,11 @@
     [
      "Kulin Nation",
      "elc/humanities/ancient-australia-dreaming",
+     "ion"
+    ],
+    [
+     "tension",
+     "year-10/work-life-education/stress",
      "ion"
     ]
    ],
@@ -1219410,6 +1224353,11 @@
      "enlightenment",
      "year-7/humanities-civics/china-2-4",
      "en"
+    ],
+    [
+     "synchronise",
+     "year-10/work-life-education/sleep",
+     "ise"
     ]
    ],
    "extras": [
@@ -1221991,6 +1226939,11 @@
     [
      "composition",
      "year-7/english/film",
+     "ition"
+    ],
+    [
+     "metacognition",
+     "year-10/work-life-education/study-smarter",
      "ition"
     ]
    ],
@@ -1225978,6 +1230931,11 @@
      "perspective",
      "year-7/humanities-civics/china-2-1",
      "ive"
+    ],
+    [
+     "perspective",
+     "year-10/work-life-education/stress",
+     "ive"
     ]
    ],
    "extras": [
@@ -1227913,6 +1232871,11 @@
      "collaboration",
      "vce/visual-communication-design/unit-1-aos-1",
      "labor"
+    ],
+    [
+     "elaborate",
+     "year-10/work-life-education/study-smarter",
+     "labor"
     ]
    ],
    "extras": [
@@ -1228602,6 +1233565,11 @@
     [
      "latent",
      "year-10/forensic-science/prints",
+     "lat"
+    ],
+    [
+     "latency",
+     "year-10/work-life-education/sleep",
      "lat"
     ]
    ],
@@ -1238752,6 +1243720,11 @@
     [
      "metaphor",
      "year-7/english/narrative",
+     "meta"
+    ],
+    [
+     "metacognition",
+     "year-10/work-life-education/study-smarter",
      "meta"
     ]
    ],
@@ -1251098,6 +1256071,11 @@
      "pandemic",
      "year-8/humanities/medieval-black-death",
      "pan"
+    ],
+    [
+     "pansexual",
+     "year-10/work-life-education/wear-it-purple",
+     "pan"
     ]
    ],
    "origin": "Greek",
@@ -1254497,6 +1259475,11 @@
     [
      "persecution",
      "year-7/humanities-civics/rome-3-2",
+     "per"
+    ],
+    [
+     "perspective",
+     "year-10/work-life-education/stress",
      "per"
     ]
    ],
@@ -1261811,6 +1266794,11 @@
      "Decree on the Abolition of Private Trade",
      "vce/history/unit-3-4-aos-2",
      "priv"
+    ],
+    [
+     "deprivation",
+     "year-10/work-life-education/sleep",
+     "priv"
     ]
    ],
    "extras": []
@@ -1263779,6 +1268767,11 @@
      "professional",
      "year-7/humanities-civics/rome-4-3",
      "pro"
+    ],
+    [
+     "procrastinate",
+     "year-10/work-life-education/stress",
+     "pro"
     ]
    ],
    "extras": [
@@ -1263983,6 +1268976,11 @@
     [
      "symptom",
      "year-8/humanities/medieval-black-death",
+     "ptom"
+    ],
+    [
+     "symptom",
+     "year-10/work-life-education/stress",
      "ptom"
     ]
    ]
@@ -1267667,6 +1272665,11 @@
      "adrenaline",
      "year-8/english/two-wolves-1",
      "ren"
+    ],
+    [
+     "adrenaline",
+     "year-10/work-life-education/stress",
+     "ren"
     ]
    ]
   },
@@ -1269212,6 +1274215,16 @@
      "recruit",
      "year-7/humanities-civics/rome-4-3",
      "re"
+    ],
+    [
+     "restorative",
+     "year-10/work-life-education/sleep",
+     "re"
+    ],
+    [
+     "retrieve",
+     "year-10/work-life-education/study-smarter",
+     "re"
     ]
    ],
    "extras": [
@@ -1270452,6 +1275465,16 @@
     [
      "reject",
      "year-7/humanities-civics/aus-4-3",
+     "re"
+    ],
+    [
+     "resilience",
+     "year-10/work-life-education/stress",
+     "re"
+    ],
+    [
+     "retention",
+     "year-10/work-life-education/study-smarter",
      "re"
     ]
    ],
@@ -1278532,6 +1283555,16 @@
      "solidarity",
      "vce/english/u3-protest-defining",
      "solid"
+    ],
+    [
+     "consolidation",
+     "year-10/work-life-education/sleep",
+     "solid"
+    ],
+    [
+     "consolidate",
+     "year-10/work-life-education/study-smarter",
+     "solid"
     ]
    ],
    "extras": [
@@ -1280270,6 +1285303,11 @@
     [
      "perspective",
      "year-7/humanities-civics/china-2-1",
+     "spect"
+    ],
+    [
+     "perspective",
+     "year-10/work-life-education/stress",
      "spect"
     ]
    ],
@@ -1283196,6 +1288234,11 @@
     [
      "Meiji Restoration",
      "year-8/humanities/shogunate-set-2",
+     "stor"
+    ],
+    [
+     "restorative",
+     "year-10/work-life-education/sleep",
      "stor"
     ]
    ]
@@ -1286215,6 +1291258,16 @@
      "symbol",
      "year-7/humanities-civics/china-3-2",
      "sym"
+    ],
+    [
+     "synchronise",
+     "year-10/work-life-education/sleep",
+     "syn"
+    ],
+    [
+     "symptom",
+     "year-10/work-life-education/stress",
+     "sym"
     ]
    ],
    "extras": [
@@ -1289108,6 +1294161,11 @@
      "tension",
      "year-7/english/narrative",
      "tens"
+    ],
+    [
+     "tension",
+     "year-10/work-life-education/stress",
+     "tens"
     ]
    ],
    "extras": [
@@ -1289620,6 +1294678,11 @@
      "sustainable",
      "year-7/humanities-civics/aus-3-3",
      "tain"
+    ],
+    [
+     "retention",
+     "year-10/work-life-education/study-smarter",
+     "ten"
     ]
    ],
    "extras": [
@@ -1292119,6 +1297182,11 @@
      "persecution",
      "year-7/humanities-civics/rome-3-2",
      "tion"
+    ],
+    [
+     "retention",
+     "year-10/work-life-education/study-smarter",
+     "tion"
     ]
    ],
    "extras": []
@@ -1293754,6 +1298822,11 @@
     [
      "transferred",
      "year-7/english/bs-18-20",
+     "trans"
+    ],
+    [
+     "transgender",
+     "year-10/work-life-education/wear-it-purple",
      "trans"
     ]
    ],
@@ -1295484,6 +1300557,11 @@
     [
      "phenotype",
      "year-10/biology/build-biology",
+     "type"
+    ],
+    [
+     "chronotype",
+     "year-10/work-life-education/sleep",
      "type"
     ]
    ],
@@ -1305900,6 +1310978,400 @@
      "état"
     ]
    ]
+  },
+  "stasis|stand": {
+   "surface": "stasis",
+   "variants": [
+    "stasis"
+   ],
+   "type": "root",
+   "gloss": "stand",
+   "aka": [],
+   "words": [
+    [
+     "homeostasis",
+     "year-10/work-life-education/sleep",
+     "stasis"
+    ]
+   ],
+   "extras": []
+  },
+  "olesc|grow": {
+   "surface": "olesc",
+   "variants": [
+    "olesc"
+   ],
+   "type": "root",
+   "gloss": "grow",
+   "aka": [],
+   "words": [
+    [
+     "adolescence",
+     "year-10/work-life-education/sleep",
+     "olesc"
+    ]
+   ],
+   "extras": []
+  },
+  "somn|sleep": {
+   "surface": "somn",
+   "variants": [
+    "somn"
+   ],
+   "type": "root",
+   "gloss": "sleep",
+   "aka": [],
+   "words": [
+    [
+     "insomnia",
+     "year-10/work-life-education/sleep",
+     "somn"
+    ]
+   ],
+   "extras": []
+  },
+  "ative|tending to": {
+   "surface": "ative",
+   "variants": [
+    "ative"
+   ],
+   "type": "suffix",
+   "gloss": "tending to",
+   "aka": [],
+   "words": [
+    [
+     "restorative",
+     "year-10/work-life-education/sleep",
+     "ative"
+    ]
+   ],
+   "extras": []
+  },
+  "gender|gender": {
+   "surface": "gender",
+   "variants": [
+    "gender"
+   ],
+   "type": "root",
+   "gloss": "gender",
+   "aka": [],
+   "words": [
+    [
+     "transgender",
+     "year-10/work-life-education/wear-it-purple",
+     "gender"
+    ],
+    [
+     "cisgender",
+     "year-10/work-life-education/wear-it-purple",
+     "gender"
+    ]
+   ],
+   "extras": []
+  },
+  "sexual|sexual attraction": {
+   "surface": "sexual",
+   "variants": [
+    "sexual"
+   ],
+   "type": "root",
+   "gloss": "sexual attraction",
+   "aka": [],
+   "words": [
+    [
+     "heterosexual",
+     "year-10/work-life-education/wear-it-purple",
+     "sexual"
+    ],
+    [
+     "bisexual",
+     "year-10/work-life-education/wear-it-purple",
+     "sexual"
+    ],
+    [
+     "pansexual",
+     "year-10/work-life-education/wear-it-purple",
+     "sexual"
+    ],
+    [
+     "asexual",
+     "year-10/work-life-education/wear-it-purple",
+     "sexual"
+    ]
+   ],
+   "extras": []
+  },
+  "phobia|fear": {
+   "surface": "phobia",
+   "variants": [
+    "phobia"
+   ],
+   "type": "root",
+   "gloss": "fear",
+   "aka": [],
+   "words": [
+    [
+     "homophobia",
+     "year-10/work-life-education/wear-it-purple",
+     "phobia"
+    ]
+   ],
+   "extras": []
+  },
+  "romantic|romantic attraction": {
+   "surface": "romantic",
+   "variants": [
+    "romantic"
+   ],
+   "type": "root",
+   "gloss": "romantic attraction",
+   "aka": [],
+   "words": [
+    [
+     "aromantic",
+     "year-10/work-life-education/wear-it-purple",
+     "romantic"
+    ]
+   ],
+   "extras": []
+  },
+  "sex|physical sex": {
+   "surface": "sex",
+   "variants": [
+    "sex"
+   ],
+   "type": "root",
+   "gloss": "physical sex",
+   "aka": [],
+   "words": [
+    [
+     "intersex",
+     "year-10/work-life-education/wear-it-purple",
+     "sex"
+    ]
+   ],
+   "extras": []
+  },
+  "crimin|crime": {
+   "surface": "crimin",
+   "variants": [
+    "crimin"
+   ],
+   "type": "root",
+   "gloss": "crime",
+   "aka": [],
+   "words": [
+    [
+     "decriminalise",
+     "year-10/work-life-education/wear-it-purple",
+     "crimin"
+    ]
+   ],
+   "extras": []
+  },
+  "alise|to make": {
+   "surface": "alise",
+   "variants": [
+    "alise"
+   ],
+   "type": "suffix",
+   "gloss": "to make",
+   "aka": [],
+   "words": [
+    [
+     "decriminalise",
+     "year-10/work-life-education/wear-it-purple",
+     "alise"
+    ]
+   ],
+   "extras": []
+  },
+  "ine|chemical substance": {
+   "surface": "ine",
+   "variants": [
+    "ine"
+   ],
+   "type": "suffix",
+   "gloss": "chemical substance",
+   "aka": [],
+   "words": [
+    [
+     "adrenaline",
+     "year-10/work-life-education/stress",
+     "ine"
+    ]
+   ],
+   "extras": []
+  },
+  "cardio|heart": {
+   "surface": "cardio",
+   "variants": [
+    "cardio"
+   ],
+   "type": "root",
+   "gloss": "heart",
+   "aka": [],
+   "words": [
+    [
+     "cardiovascular",
+     "year-10/work-life-education/stress",
+     "cardio"
+    ]
+   ],
+   "extras": []
+  },
+  "vascul|small vessel": {
+   "surface": "vascul",
+   "variants": [
+    "vascul"
+   ],
+   "type": "root",
+   "gloss": "small vessel",
+   "aka": [],
+   "words": [
+    [
+     "cardiovascular",
+     "year-10/work-life-education/stress",
+     "vascul"
+    ]
+   ],
+   "extras": []
+  },
+  "mune|duty": {
+   "surface": "mune",
+   "variants": [
+    "mune"
+   ],
+   "type": "root",
+   "gloss": "duty",
+   "aka": [],
+   "words": [
+    [
+     "immune",
+     "year-10/work-life-education/stress",
+     "mune"
+    ]
+   ],
+   "extras": []
+  },
+  "crastin|tomorrow": {
+   "surface": "crastin",
+   "variants": [
+    "crastin"
+   ],
+   "type": "root",
+   "gloss": "tomorrow",
+   "aka": [],
+   "words": [
+    [
+     "procrastinate",
+     "year-10/work-life-education/stress",
+     "crastin"
+    ]
+   ],
+   "extras": []
+  },
+  "sil|jump/spring": {
+   "surface": "sil",
+   "variants": [
+    "sil"
+   ],
+   "type": "root",
+   "gloss": "jump/spring",
+   "aka": [],
+   "words": [
+    [
+     "resilience",
+     "year-10/work-life-education/stress",
+     "sil"
+    ]
+   ],
+   "extras": []
+  },
+  "ience|state of": {
+   "surface": "ience",
+   "variants": [
+    "ience"
+   ],
+   "type": "suffix",
+   "gloss": "state of",
+   "aka": [],
+   "words": [
+    [
+     "resilience",
+     "year-10/work-life-education/stress",
+     "ience"
+    ]
+   ],
+   "extras": []
+  },
+  "trieve|find": {
+   "surface": "trieve",
+   "variants": [
+    "trieve"
+   ],
+   "type": "root",
+   "gloss": "find",
+   "aka": [],
+   "words": [
+    [
+     "retrieve",
+     "year-10/work-life-education/study-smarter",
+     "trieve"
+    ]
+   ],
+   "extras": []
+  },
+  "leave|leaf": {
+   "surface": "leave",
+   "variants": [
+    "leave"
+   ],
+   "type": "root",
+   "gloss": "leaf",
+   "aka": [],
+   "words": [
+    [
+     "interleave",
+     "year-10/work-life-education/study-smarter",
+     "leave"
+    ]
+   ],
+   "extras": []
+  },
+  "mnem|memory": {
+   "surface": "mnem",
+   "variants": [
+    "mnem"
+   ],
+   "type": "root",
+   "gloss": "memory",
+   "aka": [],
+   "words": [
+    [
+     "mnemonic",
+     "year-10/work-life-education/study-smarter",
+     "mnem"
+    ]
+   ],
+   "extras": []
+  },
+  "onic|relating to": {
+   "surface": "onic",
+   "variants": [
+    "onic"
+   ],
+   "type": "suffix",
+   "gloss": "relating to",
+   "aka": [],
+   "words": [
+    [
+     "mnemonic",
+     "year-10/work-life-education/study-smarter",
+     "onic"
+    ]
+   ],
+   "extras": []
   }
  }
 }
